@@ -9342,7 +9342,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Under the bilateral agreement in force since March 6, 2024, holders of ordinary passports valid for at least six months may stay up to 30 days for non-profit activities. Obtain a visa in advance for a longer stay. Use ports open to international travelers."
       },
       "documents": {
         "passport": {
@@ -9362,8 +9362,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The bilateral agreement also exempts qualifying transit through ports open to international travelers."
       },
       "meta": {
         "riskLevel": "medium",
@@ -9371,7 +9371,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:51.005396"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://treaty.mofa.gov.vn/content/api/files/attachment/e60fe291-b19f-41a5-98a5-f37274281e1f#page=4",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Vietnam Ministry of Foreign Affairs > Treaties Database > Mongolia visa exemption agreement > Articles 3 and 4",
+        "notes": "The signed agreement defines the ordinary-passport stay limit, validity and transit conditions in both directions."
+      }
     },
     {
       "to": {
