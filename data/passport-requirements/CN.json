@@ -5441,7 +5441,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Montenegro requires an advance visa from November 1, 2026. A qualifying visa or residence permit for the Schengen area, Australia, Canada, Ireland, Japan, New Zealand, the UK or the US allows entry and transit for up to 30 days, limited by the document's expiry."
       },
       "documents": {
         "passport": {
@@ -5462,7 +5462,7 @@
       },
       "transit": {
         "visaRequired": true,
-        "notes": null
+        "notes": "A qualifying visa or residence permit for the Schengen area, Australia, Canada, Ireland, Japan, New Zealand, the UK or the US allows entry and transit for up to 30 days, limited by the document's expiry."
       },
       "meta": {
         "riskLevel": "medium",
@@ -5470,7 +5470,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.809922"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Montenegro Ministry of Foreign Affairs > November 2026 visa regime notice",
+        "notes": "The foreign ministry gives the effective date, the five affected nationalities and the foreign visa or residence permit exceptions."
+      }
     },
     {
       "to": {

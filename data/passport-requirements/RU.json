@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 78,
+    "visa_free": 77,
     "evisa": 25,
     "visa_on_arrival": 33,
-    "visa_required": 62,
+    "visa_required": 63,
     "total": 198
   },
   "routes": [
@@ -5482,15 +5482,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "visa_free",
+        "required": true,
+        "policy": "visa_required",
         "type": null,
-        "freeDays": 30,
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Montenegro requires an advance visa from November 1, 2026. A qualifying visa or residence permit for the Schengen area, Australia, Canada, Ireland, Japan, New Zealand, the UK or the US allows entry and transit for up to 30 days, limited by the document's expiry."
       },
       "documents": {
         "passport": {
@@ -5510,8 +5510,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": true,
+        "notes": "A qualifying visa or residence permit for the Schengen area, Australia, Canada, Ireland, Japan, New Zealand, the UK or the US allows entry and transit for up to 30 days, limited by the document's expiry."
       },
       "meta": {
         "riskLevel": "medium",
@@ -5519,7 +5519,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:56.227174"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Montenegro Ministry of Foreign Affairs > November 2026 visa regime notice",
+        "notes": "The foreign ministry gives the effective date, the five affected nationalities and the foreign visa or residence permit exceptions."
+      }
     },
     {
       "to": {

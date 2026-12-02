@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 80,
+    "visa_free": 79,
     "evisa": 40,
     "visa_on_arrival": 34,
-    "visa_required": 44,
+    "visa_required": 45,
     "total": 198
   },
   "routes": [
@@ -1298,15 +1298,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "visa_free",
+        "required": true,
+        "policy": "visa_required",
         "type": null,
-        "freeDays": 30,
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Belarus requires an entry visa for Montenegrin nationals from November 1, 2026, as communicated by the Belarusian Embassy."
       },
       "documents": {
         "passport": {
@@ -1335,7 +1335,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:16.803248"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://www.gov.me/clanak/saopstenje-ministarstva-vanjskih-poslova-povodom-primjene-novog-viznog-rezima",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Montenegro Ministry of Foreign Affairs > November 2026 visa regime notice",
+        "notes": "Montenegro's foreign ministry reports the Belarusian Embassy's formal notice of the date and new entry visa requirement."
+      }
     },
     {
       "to": {
