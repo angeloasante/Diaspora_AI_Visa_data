@@ -9361,7 +9361,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "45 days visa-free stay"
+        "notes": "Under Resolution 44/NQ-CP, eligible travelers may stay visa-free for up to 45 days from entry. The waiver runs from March 15, 2025 through March 14, 2028, subject to Vietnam's entry requirements."
       },
       "documents": {
         "passport": {
@@ -9390,7 +9390,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:56.39993"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://vnembassy-beijing.mofa.gov.vn/web/guest/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Vietnam Ministry of Foreign Affairs > Visa exemption list > Notes on Resolution 44/NQ-CP",
+        "notes": "The entry guidance lists qualifying nationalities, the stay limit, and the waiver dates."
+      }
     },
     {
       "to": {
