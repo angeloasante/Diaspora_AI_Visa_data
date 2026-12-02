@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-10-20",
-  "totalUnlocked": 30,
+  "totalUnlocked": 31,
   "unlocks": [
     {
       "country": "MX",
@@ -1120,6 +1120,33 @@
       },
       "destinationType": "territory",
       "lastUpdated": "2026-10-20"
+    },
+    {
+      "country": "AI",
+      "countryName": "Anguilla",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "accessType": "visa_free",
+      "conditions": "Visitors who would normally need an Anguilla visitor visa may use a valid US Permanent Resident Card (Green Card) with a valid passport to visit without that visa.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://evisa.gov.ai/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "confidence": "verified",
+        "verificationPath": "Anguilla eVisa > Who should apply? > You do NOT need to apply for a visa if",
+        "exactQuote": "A valid UK, US or Canada visa or residence permit can be used to enter Anguilla."
+      },
+      "staySource": {
+        "url": "https://www.gov.ai/document/immigration/PRESS%20RELEASE%20-%20CHANGES%20TO%20THE%20IMMIGRATION%20POLICY%20EFFECTIVE%20JUNE%201ST%202017.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Ministry of Home Affairs > Changes to Immigration Policy > page 1, paragraph (1)",
+        "exactQuote": "such persons may be allowed to remain for up to three months."
+      },
+      "notes": "An immigration officer decides whether to admit the visitor and may grant a stay of up to three months."
     },
     {
       "country": "SG",
