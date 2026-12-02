@@ -7,8 +7,8 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 19,
-    "evisa": 47,
+    "visa_free": 20,
+    "evisa": 46,
     "visa_on_arrival": 28,
     "visa_required": 104,
     "total": 198
@@ -541,14 +541,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "From November 22, 2026, eligible ordinary passport holders may stay visa-free for up to 90 days in any 180-day period. Passports must be valid for at least 180 days at entry. The waiver applies to ordinary permanent Jordanian passports bearing a National Number. Visitors staying in Azerbaijan for more than 15 days must register at their place of stay."
       },
       "documents": {
         "passport": {
@@ -568,8 +568,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Visa-free transit is included in the bilateral ordinary-passport waiver."
       },
       "meta": {
         "riskLevel": "medium",
@@ -577,7 +577,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:22.229632"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://www.migration.gov.az/az/news_detail/16941",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Azerbaijan State Migration Service > Announcement on the Jordan visa-free regime",
+        "notes": "The announcement confirms the reciprocal start date, stay limit and transit. The Azerbaijani Embassy in Amman published the additional passport conditions."
+      }
     },
     {
       "to": {
