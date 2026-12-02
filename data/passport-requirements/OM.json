@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 45,
+    "visa_free": 46,
     "evisa": 32,
-    "visa_on_arrival": 34,
+    "visa_on_arrival": 33,
     "visa_required": 86,
     "total": 198,
     "eta": 1
@@ -535,14 +535,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 30,
         "maxStay": null,
         "evisa": false,
-        "onArrival": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "From February 15, 2026 to February 15, 2027, ordinary passport holders may enter visa-free for tourism up to three times, for 30 days per visit. Obtain an appropriate visa before entry for other purposes or longer stays. Register at the place of stay if staying in Azerbaijan for more than 15 days."
       },
       "documents": {
         "passport": {
@@ -571,7 +571,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:21.317937"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://www.migration.gov.az/en/news_detail/16753",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Azerbaijan State Migration Service > Visa-free regime for citizens of certain states",
+        "notes": "The announcement specifies the four nationalities, ordinary passport eligibility, waiver dates, visit limits and purpose."
+      }
     },
     {
       "to": {
