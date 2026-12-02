@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions and conditional eVisa access, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-10-06",
-  "totalUnlocked": 11,
+  "totalUnlocked": 14,
   "unlocks": [
     {
       "country": "MX",
@@ -234,6 +234,33 @@
       "notes": "This records the Canadian permanent-residence route, not Canadian citizenship or a Canadian visitor visa. No fixed maximum stay is asserted by this entry; the permitted duration and admission are determined by local immigration authorities. Working requires a work permit."
     },
     {
+      "country": "AI",
+      "countryName": "Anguilla",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "accessType": "visa_free",
+      "conditions": "Visitors who would normally need an Anguilla visitor visa may use a valid Canadian permanent resident card with a valid passport to visit without that visa.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://evisa.gov.ai/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "confidence": "verified",
+        "verificationPath": "Anguilla eVisa > Who should apply? > You do NOT need to apply for a visa if",
+        "exactQuote": "A valid UK, US or Canada visa or residence permit can be used to enter Anguilla."
+      },
+      "staySource": {
+        "url": "https://www.gov.ai/document/immigration/PRESS%20RELEASE%20-%20CHANGES%20TO%20THE%20IMMIGRATION%20POLICY%20EFFECTIVE%20JUNE%201ST%202017.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Ministry of Home Affairs > Changes to Immigration Policy > page 1, paragraph (1)",
+        "exactQuote": "such persons may be allowed to remain for up to three months."
+      },
+      "notes": "An immigration officer decides whether to admit the visitor and may grant a stay of up to three months."
+    },
+    {
       "country": "MA",
       "countryName": "Morocco",
       "region": "africa",
@@ -255,6 +282,52 @@
       },
       "additionalRequirements": "At border checks, residence evidence, a return ticket, proof of means and hospital/repatriation insurance may be requested. Applicants under 18 must enter with a parent or legal representative.",
       "notes": "This is conditional eVisa eligibility, not visa-free entry or a visa on arrival. The approved eVisa allows a single entry, up to 30 days of stay and at most 180 days of validity from issue. Approval and admission are not guaranteed. Tourism/business only, not Moroccan residence; successive eVisas cannot extend one uninterrupted stay."
+    },
+    {
+      "country": "PH",
+      "countryName": "Philippines",
+      "region": "asia",
+      "conditions": "Indian nationals visiting for tourism may enter at any Philippine port for up to 30 days with a valid Canadian permanent resident card. Their Indian passport must remain valid for at least six months beyond the intended stay. They must have a return or onward ticket and have no derogatory record with the Philippine Bureau of Immigration.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://evisa.gov.ph/page/policy",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "confidence": "verified",
+        "verificationPath": "Philippine Department of Foreign Affairs > PH Visa Policy > Visa Policy for Indian Nationals > second bullet and following paragraphs",
+        "exactQuote": "Canadian, Schengen, Singapore or United Kingdom (AJACSSUK) visas or residence permits"
+      },
+      "notes": "The stay cannot be extended or converted to another immigration status. Indian nationals who enter for transit need a Philippine visa. Arriving tourists subject to eTravel registration must register or update their details within 72 hours before arrival.",
+      "registrationSource": {
+        "url": "https://etravel.gov.ph/frequently-asked-questions",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "confidence": "verified",
+        "verificationPath": "Philippine Travel Information System > Frequently Asked Questions > Who are required to register or update in the eTravel? and Can I register in eTravel few days before flight (before I travel)?",
+        "exactQuote": "You may register within 72 hours (3 days) prior to your arrival into or departure from the Philippines."
+      }
+    },
+    {
+      "country": "OM",
+      "countryName": "Oman",
+      "region": "middle_east",
+      "conditions": "For a tourist holding a valid Canadian permanent resident card, the principal visitor must be a national of an Omani Foreign Ministry second-group country: Algeria, Azerbaijan, Bhutan, Costa Rica, Cuba, Egypt, El Salvador, Guatemala, Honduras, India, Jordan, Kyrgyzstan, Laos, Maldives, Mauritania, Mexico, Morocco, Nicaragua, Panama, Peru, Tajikistan, Tunisia, Turkmenistan or Vietnam. For the visa-free stay of up to 14 days, the visitor needs a passport valid for at least six months, a return ticket, a confirmed hotel reservation, health insurance and sufficient funds for the stay.",
+      "maxStayDays": 14,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "confidence": "verified",
+        "verificationPath": "Oman Foreign Ministry > Visitors > Entry visas > Second group and Full text of the regulations, controls 1–5",
+        "exactQuote": "citizens of the second list countries are required to be either residents or have a valid entry visa"
+      },
+      "notes": "The stay cannot be extended or converted to a residence visa. Under control 5, the qualifying visitor’s spouse and children may also benefit even when they have a different nationality."
     }
   ]
 }
