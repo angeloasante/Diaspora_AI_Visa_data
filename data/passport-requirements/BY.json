@@ -9356,12 +9356,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 45,
+        "freeDays": 30,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "45 days visa-free stay"
+        "notes": "Since January 30, 2025, holders of valid ordinary passports may stay up to 30 days from each entry, with a total limit of 90 days per calendar year under the Belarus-Vietnam bilateral agreement."
       },
       "documents": {
         "passport": {
@@ -9381,8 +9381,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Article 1 of the bilateral agreement also exempts transit for eligible holders of valid ordinary passports."
       },
       "meta": {
         "riskLevel": "medium",
@@ -9390,7 +9390,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:13.809686"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://treaty.mofa.gov.vn/en-us/treaties/recent-treaties-in-force/HB5663/agreement-between-the-government-of-the-socialist-republic-of-viet-nam-and-the-government-of-the-republic-of-belarus-on-visa-exemption-for-holders-of-ordinary-passports",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Vietnam Ministry of Foreign Affairs > Treaties Database > Belarus ordinary-passport agreement > Article 1",
+        "notes": "The treaty database gives the effective date. Article 1 covers both directions and confirms the stay limits and visa exemption for transit."
+      }
     },
     {
       "to": {
