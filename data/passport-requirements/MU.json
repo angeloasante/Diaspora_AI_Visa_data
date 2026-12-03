@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 95,
-    "evisa": 36,
+    "evisa": 35,
     "visa_on_arrival": 27,
     "visa_required": 40,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -2984,11 +2985,11 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorisation (ETA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
         "notes": null
@@ -3020,7 +3021,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:42.007139"
+      "lastUpdated": "2026-12-03",
+      "source": {
+        "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-03",
+        "pageSection": "Who can apply now",
+        "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Mauritius",
+        "exactQuote": "Mauritius",
+        "confidence": "verified",
+        "notes": "Verification covers only the ETA classification for short visits. Other pre-existing route fields were not reverified."
+      }
     },
     {
       "to": {
