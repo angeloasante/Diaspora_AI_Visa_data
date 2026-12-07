@@ -1294,6 +1294,6 @@
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 3
+    "transitOnlyDestinationCount": 4
   }
 }
