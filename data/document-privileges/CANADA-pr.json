@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-26",
-  "totalUnlocked": 15,
+  "totalUnlocked": 16,
   "unlocks": [
     {
       "country": "MX",
@@ -367,6 +367,26 @@
       ],
       "notes": "The Canadian permanent resident card is supporting evidence for the TAC application. The 14-day stay starts the day after entry. Apply through the National Immigration Agency's TAC portal: https://niaspeedy.immigration.gov.tw/nia_southeast/",
       "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "BS",
+      "countryName": "The Bahamas",
+      "region": "caribbean",
+      "conditions": "For visits of up to 30 days, present a valid passport from your country of origin and your original Canadian permanent resident card. Both documents must have at least three months of validity remaining after the return date for direct travel or six months when transiting through another country.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://www.bahighco.ca/visa-requirements/",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "The Bahamas High Commission > eVisa Requirements > Canadian Permanent Residents",
+        "exactQuote": "may stay in The Bahamas for 30 days without a visa."
+      },
+      "additionalRequirements": "Carry a return ticket and a confirmed hotel or cruise reservation or a letter of invitation from your host. Check any transit-country entry requirements separately.",
+      "notes": "The 30-day limit applies to the Canadian permanent resident card exemption. Contact Bahamas Immigration to request a longer stay."
     }
   ]
 }
