@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "CW",
@@ -487,6 +487,26 @@
       },
       "additionalRequirements": "Arrive and depart by air, stay airside, and hold the documents required at the onward destination. Airside transit to Ireland or elsewhere in the Common Travel Area is unavailable.",
       "notes": "This limited route is for ADS group tourism visas. A general short-stay Schengen visa is insufficient for this exemption."
+    },
+    {
+      "country": "AR",
+      "countryName": "Argentina",
+      "region": "south_america",
+      "conditions": "Nationals listed in Annex I of Resolución N° 416/18 holding a valid Schengen category C visa issued by an EU/Schengen state may obtain Argentina's Electronic Travel Authorization (AVE) for tourism instead of a consular visa. The Schengen visa must remain valid through the AVE decision period and the three months that follow, and the passport must be valid for at least six months on the date of entry.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "lastUpdated": "2026-12-06",
+      "source": {
+        "url": "https://www.argentina.gob.ar/normativa/nacional/disposición-650-2019-319709/texto",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-06",
+        "confidence": "verified",
+        "verificationPath": "Argentina.gob.ar (Infoleg) > Normativa nacional > Disposición 650/2019, Dirección Nacional de Migraciones > Anexo I, sections 1 (Alcance), 2 (Documentación necesaria) and 6 (Validez)",
+        "pageSection": "Anexo I — Reglamento para la Tramitación de la Autorización de Viaje Electrónica, sections 1, 2 and 6",
+        "exactQuote": "Será requisito excluyente que posean una visa vigente categoría B2 emitida por los ESTADOS UNIDOS DE AMERICA o un visado categoría C emitido por alguno de los Estados integrantes de la UNIÓN EUROPEA que conforman el espacio Schengen de libre circulación de personas u otros Estados que formen parte del espacio Schengen"
+      },
+      "notes": "The AVE is valid for three months from issuance and allows a tourist stay of up to three months from the first entry, with multiple entries and exits. Tourism subcategory only (Ley 25.871, art. 24 inc. a). The same regulation also accepts a valid US category B2 visa as the anchor document."
     }
   ]
 }
