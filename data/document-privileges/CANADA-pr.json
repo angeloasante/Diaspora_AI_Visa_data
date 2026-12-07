@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-26",
-  "totalUnlocked": 18,
+  "totalUnlocked": 19,
   "unlocks": [
     {
       "country": "MX",
@@ -430,6 +430,52 @@
       },
       "additionalRequirements": "Carry the original Canadian permanent resident card and a confirmed onward flight departing Korea within 30 days. Any prior transit or stopover must be within three days. Returning to the immediately preceding departure point is excluded. Unlawful stay, entry refusals in the previous three years, and specified immigration or criminal penalties can disqualify a traveler.",
       "notes": "B-2 admission depends on the confirmed itinerary and the immigration officer's assessment. A round trip that starts and ends in the same country with Korea as the sole destination does not qualify."
+    },
+    {
+      "country": "SG",
+      "countryName": "Singapore",
+      "region": "asia",
+      "accessType": "transit_only",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "conditions": "Indian nationals transiting to or from a third country may use Singapore's 96-hour Visa Free Transit Facility with a Canadian permanent resident card valid for at least one month from entry into Singapore.",
+      "maxStayHours": 96,
+      "maxStayDays": 4,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "additionalRequirements": "Enter by any mode and depart by air or sea. Carry a confirmed onward air, ferry or cruise ticket departing within 96 hours, a passport valid for at least six months and documents needed for the onward destination. Have sufficient funds and submit the SG Arrival Card within three days including the arrival day. Check the yellow-fever certificate rules if arriving from or transiting through a risk country.",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Singapore Immigration & Checkpoints Authority",
+        "verificationPath": "Visa Free Transit Facility > Nationals of India > transport and onward ticket; valid visa or long-term pass > Canada; single-journey visa exception",
+        "exactQuote": "valid for at least 1 month from your date of entry into Singapore"
+      },
+      "notes": "Admission is discretionary and the VFTF cannot be extended. ICA specifies the supporting-document requirement for Indian nationals. Holders of certain Chinese, Hong Kong and Macau travel documents have a separate VFTF basis.",
+      "lastUpdated": "2026-11-26",
+      "additionalSources": [
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Immigration, Refugees and Citizenship Canada",
+          "verificationPath": "Travelling outside Canada as a permanent resident > proof of permanent residence and return travel",
+          "exactQuote": "Your permanent resident (PR) card can be used to show that you have permanent resident status in Canada."
+        },
+        {
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Singapore Immigration & Checkpoints Authority",
+          "verificationPath": "Entering Singapore > Entry Requirements > general requirements for travelers seeking immigration clearance"
+        }
+      ]
     }
   ]
 }
