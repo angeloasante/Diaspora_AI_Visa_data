@@ -3242,21 +3242,21 @@
         "lastChecked": null,
         "source": null
       },
-      "lastUpdated": "2026-11-10",
+      "lastUpdated": "2026-12-06",
       "source": {
         "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
         "governmentDomain": true,
-        "accessedDate": "2026-10-05",
+        "accessedDate": "2026-12-06",
         "pageSection": "Visa fees; How long it takes to get a decision",
         "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees / How long it takes to get a decision",
         "exactQuote": "Standard Visitor visa | £135 | 6 months",
         "confidence": "verified",
-        "notes": "Verification covers only the six-month Standard Visitor fee and usual decision time. Other existing route facts, including document and transit requirements, have not been reverified.",
+        "notes": "Verification covers only the six-month Standard Visitor fee and usual decision time. Other existing route facts, including document and transit requirements, have not been reverified. Re-verified on 2026-12-06 against the same GOV.UK pages: the Standard Visitor visa fee is still GBP 135 for six months and the outside-UK Standard Visitor processing time is still 3 weeks, so no data values changed; only the access dates and this route's lastUpdated were refreshed.",
         "supportingSources": [
           {
             "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
             "governmentDomain": true,
-            "accessedDate": "2026-10-05",
+            "accessedDate": "2026-12-06",
             "pageSection": "Visit visas; When your application processing time starts; When you might wait longer",
             "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas",
             "exactQuote": "Standard Visitor | 3 weeks",
