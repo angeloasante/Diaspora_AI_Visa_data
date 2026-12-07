@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-26",
-  "totalUnlocked": 16,
+  "totalUnlocked": 17,
   "unlocks": [
     {
       "country": "CW",
