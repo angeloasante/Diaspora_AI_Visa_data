@@ -431,6 +431,26 @@
       ],
       "notes": "Verify whether the 2026 Order's Schedule covers the passport and any applicable exceptions. The 180-day visitor limit is cumulative in a 12-month period. Previous visits can reduce the stay available on entry.",
       "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "OM",
+      "countryName": "Oman",
+      "region": "middle_east",
+      "conditions": "Nationals of DZ, AZ, BT, CR, CU, EG, SV, GT, HN, IN, JO, KG, LA, MV, MR, MX, MA, NI, PA, PE, TJ, TN, TM, VN holding a valid US entry visa qualify for the 14-day visa exemption.",
+      "maxStayDays": 14,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Passport valid at least six months; return ticket; confirmed hotel reservation; health insurance; sufficient funds.",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "accessedDate": "2026-12-07",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "verificationPath": "Visitors > Entry visas > Second group > Full text of the regulations",
+        "pageSection": "Second group; controls 1-4"
+      },
+      "notes": "The 14-day stay cannot be extended or converted to a residence visa. Other nationalities and family-member exceptions are outside this entry.",
+      "lastUpdated": "2026-12-07"
     }
   ]
 }
