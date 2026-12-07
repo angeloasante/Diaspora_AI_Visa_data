@@ -7,8 +7,8 @@
   "lastUpdated": "2026-10-07",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 118,
-    "evisa": 28,
+    "visa_free": 119,
+    "evisa": 27,
     "visa_on_arrival": 34,
     "visa_required": 18,
     "total": 198
@@ -9363,14 +9363,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 45,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Vietnam's tourism visa exemption under Resolution 229/NQ-CP allows eligible visitors up to 45 days from entry, from August 15, 2025 through August 14, 2028. Travelers whose plans fall outside this waiver need the appropriate visa."
       },
       "documents": {
         "passport": {
@@ -9399,7 +9399,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:00.796951"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://vnembassy-praha.mofa.gov.vn/web/guest/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-172.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Vietnam Ministry of Foreign Affairs > Visa exemption list > Resolution 229/NQ-CP",
+        "notes": "Verified the ordinary-passport tourism waiver and its 45-day stay limit and effective dates."
+      }
     },
     {
       "to": {
