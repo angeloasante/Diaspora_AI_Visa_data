@@ -15,8 +15,8 @@
     ],
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
-  "lastUpdated": "2026-11-26",
-  "totalUnlocked": 23,
+  "lastUpdated": "2026-11-27",
+  "totalUnlocked": 28,
   "unlocks": [
     {
       "country": "KR",
@@ -87,15 +87,22 @@
       "country": "MK",
       "countryName": "North Macedonia",
       "region": "europe",
-      "conditions": "Valid multi-entry US, UK, Canada, or Schengen visa",
+      "accessType": "visa_free",
+      "conditions": "Third-country travelers must hold a valid multiple-entry U.S. visa affixed in their passport. The visa must remain valid for at least five days beyond the planned stay.",
       "maxStayDays": 15,
       "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
       "source": {
-        "url": "https://www.mfa.gov.mk/en/",
-        "accessedDate": "2026-03-01",
-        "confidence": "verified"
+        "url": "https://mfa.gov.mk/mk-MK/odnosi-so-javnost/soopstenija/soopstenie2",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "North Macedonia Ministry of Foreign Affairs > Public Relations > Announcements > Notice for holders of multiple-entry British, American or Canadian visas > English text",
+        "exactQuote": "the length of their stay in the Republic of North Macedonia may be up to 15 days",
+        "supportingQuote": "from 1 January 2026 to 31 December 2026"
       },
-      "notes": "Maximum 15 days per entry"
+      "notes": "The temporary exemption applies from January 1 through December 31, 2026. Verify any renewal before relying on the exemption for later travel."
     },
     {
       "country": "BA",
@@ -137,7 +144,19 @@
         "accessedDate": "2026-03-01",
         "confidence": "verified"
       },
-      "notes": "90 days per 180-day period"
+      "notes": "90 days per 180-day period",
+      "additionalRequirements": "From January 1, 2026, tourists must carry health and accident insurance covering their entire stay, including arrival and departure, with at least GEL 30,000 coverage. The policy must be available on paper or electronically in Georgian or English. The embassy notice lists exemptions.",
+      "supportingSources": [
+        {
+          "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod",
+          "accessedDate": "2026-11-27",
+          "verificationPath": "Embassy of Georgia in Switzerland > News > Mandatory Insurance for Tourists Entering Georgia > coverage, policy format, full stay and exemptions",
+          "exactQuote": "the insurance coverage amount must be no less than 30 000 GEL.",
+          "governmentDomain": true,
+          "confidence": "verified"
+        }
+      ],
+      "lastUpdated": "2026-11-27"
     },
     {
       "country": "PA",
@@ -249,15 +268,61 @@
       "country": "CO",
       "countryName": "Colombia",
       "region": "south_america",
-      "conditions": "Valid US visa",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "KH",
+        "IN",
+        "NI",
+        "MM",
+        "CN",
+        "TH",
+        "TW",
+        "VN"
+      ],
+      "conditions": "Nationals of Cambodia, India, Nicaragua, Myanmar, China, Thailand, Taiwan or Vietnam may qualify for visa-free short stays with a U.S. visa valid for at least 180 more days on arrival.",
       "maxStayDays": 90,
       "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Present a valid passport and the qualifying U.S. visa. Carry proof of onward or return travel and evidence of the purpose of the visit. Nicaraguan nationals are subject to the applicable migration control fee.",
       "source": {
-        "url": "https://www.migracioncolombia.gov.co/",
-        "accessedDate": "2026-03-01",
-        "confidence": "verified"
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_5488_2022.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Colombia Ministry of Foreign Affairs",
+        "verificationPath": "Consolidated Resolution 5488/2022 > current Article 3(C) as amended by Resolution 3717/2023 > conditional exemptions",
+        "exactQuote": "vigencia mínima de ciento ochenta (180) días al momento de ingreso"
       },
-      "notes": "Extendable to 180 days"
+      "additionalSources": [
+        {
+          "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Colombia Ministry of Foreign Affairs",
+          "verificationPath": "Necesito una visa > conditional exemption for U.S. and Schengen document holders",
+          "exactQuote": "vigente por al menos 180 días al momento de su ingreso"
+        },
+        {
+          "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Migración Colombia",
+          "verificationPath": "Permiso Temporal de Permanencia > permit types, tourism row and annual extension ceiling",
+          "exactQuote": "Hasta 90 días calendario"
+        },
+        {
+          "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tarifas/tarifas-vigentes",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Migración Colombia",
+          "verificationPath": "Tarifas vigentes > Ingreso a personas de Nicaragua"
+        }
+      ],
+      "notes": "The 180-day minimum applies to the remaining validity of the supporting visa. The initial tourism admission is up to 90 days. An approved extension may bring the total to 180 days within the same calendar year.",
+      "lastUpdated": "2026-11-26"
     },
     {
       "country": "PE",
@@ -451,6 +516,124 @@
       },
       "notes": "The 14-day stay cannot be extended or converted to a residence visa. Other nationalities and family-member exceptions are outside this entry.",
       "lastUpdated": "2026-12-07"
+    },
+    {
+      "country": "MA",
+      "countryName": "Morocco",
+      "region": "africa",
+      "accessType": "evisa",
+      "conditions": "A traveler who requires a visa for Morocco may apply for a Category C eVisa with a non-electronic, multiple-entry U.S. visa valid for at least 90 days from the Moroccan eVisa application date.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "applicationUrl": "https://www.acces-maroc.ma/",
+      "additionalRequirements": "Apply before travel with an ordinary passport valid for at least 90 days from application. Carry the approved eVisa, passport and qualifying visa. Be prepared to show a return ticket, proof of funds, and hospital and medical repatriation insurance for the stay. Minors must travel with a parent or legal representative.",
+      "source": {
+        "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Acces Maroc",
+        "verificationPath": "General Information > Presentation > Category C; General Conditions > single-entry validity and stay; Advice and Recommendations > border evidence",
+        "exactQuote": "This visa must be multiple-entries and valid for at least 90 days"
+      },
+      "notes": "The Moroccan eVisa covers a single tourism or business visit of up to 30 days. Its use-by period may be up to 180 days from issue. The 90-day requirement applies to the supporting foreign visa and is measured at application.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "SG",
+      "countryName": "Singapore",
+      "region": "asia",
+      "accessType": "transit_only",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "conditions": "Indian nationals transiting to or from a third country may use Singapore's 96-hour Visa Free Transit Facility with a U.S. visa valid for at least one month from entry into Singapore.",
+      "maxStayHours": 96,
+      "maxStayDays": 4,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "additionalRequirements": "Enter by any mode and depart by air or sea. Carry a confirmed onward air, ferry or cruise ticket departing within 96 hours, a passport valid for at least six months and documents needed for the onward destination. Have sufficient funds and submit the SG Arrival Card within three days including the arrival day. Check the yellow-fever certificate rules if arriving from or transiting through a risk country.",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Singapore Immigration & Checkpoints Authority",
+        "verificationPath": "Visa Free Transit Facility > Nationals of India > transport and onward ticket; valid visa or long-term pass > United States; single-journey visa exception",
+        "exactQuote": "valid for at least 1 month from your date of entry into Singapore"
+      },
+      "notes": "Admission is discretionary and the VFTF cannot be extended. A used single-journey visa can qualify on the direct return trip from the United States via Singapore to India, provided the traveler has not returned to India since using it.",
+      "lastUpdated": "2026-11-26",
+      "additionalSources": [
+        {
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Singapore Immigration & Checkpoints Authority",
+          "verificationPath": "Entering Singapore > Entry Requirements > general requirements for travelers seeking immigration clearance"
+        }
+      ]
+    },
+    {
+      "country": "JM",
+      "countryName": "Jamaica",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "Hold a valid U.S. visa and an eligible passport for a tourist visit of up to 30 days. Jamaica's Passport, Immigration and Citizenship Agency lists Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Honduras, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania and Serbia.",
+      "eligibleNationalities": [
+        "AL",
+        "BA",
+        "BG",
+        "BY",
+        "HN",
+        "HR",
+        "KZ",
+        "MD",
+        "ME",
+        "MK",
+        "RO",
+        "RS"
+      ],
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "Passport, Immigration and Citizenship Agency > Immigration > Entry VISA Requirements > Nationality table",
+        "exactQuote": "30 days or less as tourists",
+        "supportingQuote": "proof of vaccination against Measles, Rubella & Polio"
+      },
+      "additionalRequirements": "Bring proof of vaccination against measles, rubella and polio if traveling on a passport of Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania or Serbia. PICA's Honduras row lists the qualifying visa without that vaccination condition."
+    },
+    {
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "accessType": "transit_only",
+      "stayDeadline": "Before 23:59 on the day after arrival for landside transit; same-day onward flight for airside transit",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-11-27",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-11-27",
+        "verificationPath": "UK Home Office > UK visa requirements for international carriers > Transit without visa (TWOV), airside and landside > qualifying documents and onward flights",
+        "exactQuote": "have a confirmed onward flight that departs before 23:59 the following day",
+        "supportingQuote": "departing the same day from the same airport"
+      },
+      "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission. The carrier guidance excludes U.S. B1/B2 visas for Syrian passport holders.",
+      "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
+      "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for the United States, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from the United States. On a reasonable journey from the United States, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
     }
   ]
 }

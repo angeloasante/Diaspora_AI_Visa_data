@@ -6,10 +6,10 @@
     "categories": [
       "permanent_resident"
     ],
-    "description": "Canadian permanent resident card: verified visitor visa exemptions and conditional eVisa access, subject to destination-specific requirements. This is a partial destination list."
+    "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
-  "lastUpdated": "2026-10-06",
-  "totalUnlocked": 14,
+  "lastUpdated": "2026-11-27",
+  "totalUnlocked": 20,
   "unlocks": [
     {
       "country": "MX",
@@ -82,7 +82,7 @@
       "maxStayDays": 90,
       "visaOnArrival": false,
       "evisaRequired": false,
-      "lastUpdated": "2026-10-16",
+      "lastUpdated": "2026-11-27",
       "source": {
         "url": "https://www.matsne.gov.ge/en/document/view/2867377",
         "governmentDomain": true,
@@ -100,7 +100,18 @@
         "verificationPath": "MFA legal-act PDF > page 2, Canada (item 22); page 3, entry conditions 1-3",
         "language": "Georgian"
       },
-      "notes": "This entry covers Canadian permanent residence, separately from the Canadian visa route. The 90-day allowance is cumulative within any 180 days, not a fresh 90 days per entry. It does not establish permission to work, study or reside in Georgia; other entry requirements still apply."
+      "notes": "This entry covers Canadian permanent residence, separately from the Canadian visa route. The 90-day allowance is cumulative within any 180 days, not a fresh 90 days per entry. It does not establish permission to work, study or reside in Georgia; other entry requirements still apply.",
+      "additionalRequirements": "From January 1, 2026, tourists must carry health and accident insurance covering their entire stay, including arrival and departure, with at least GEL 30,000 coverage. The policy must be available on paper or electronically in Georgian or English. The embassy notice lists exemptions.",
+      "supportingSources": [
+        {
+          "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod",
+          "accessedDate": "2026-11-27",
+          "verificationPath": "Embassy of Georgia in Switzerland > News > Mandatory Insurance for Tourists Entering Georgia > coverage, policy format, full stay and exemptions",
+          "exactQuote": "the insurance coverage amount must be no less than 30 000 GEL.",
+          "governmentDomain": true,
+          "confidence": "verified"
+        }
+      ]
     },
     {
       "country": "KY",
@@ -328,6 +339,177 @@
         "exactQuote": "citizens of the second list countries are required to be either residents or have a valid entry visa"
       },
       "notes": "The stay cannot be extended or converted to a residence visa. Under control 5, the qualifying visitor’s spouse and children may also benefit even when they have a different nationality."
+    },
+    {
+      "country": "TW",
+      "countryName": "Taiwan",
+      "region": "asia",
+      "accessType": "travel_authorization",
+      "eligibleNationalities": [
+        "IN",
+        "ID",
+        "LA",
+        "MM",
+        "VN"
+      ],
+      "conditions": "Ordinary passport holders of India, Indonesia, Laos, Myanmar and Vietnam may use a valid Canadian permanent resident card as a qualifying document when applying for Taiwan's Travel Authorization Certificate (TAC).",
+      "maxStayDays": 14,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "travelAuthorizationRequired": true,
+      "additionalRequirements": "Apply before travel. Bring the approved TAC, the supporting residence card, an ordinary passport valid for at least six months on arrival, and a confirmed return or onward ticket. Previous employment as a foreign laborer in Taiwan disqualifies the applicant under the basic requirements.",
+      "source": {
+        "url": "https://www.immigration.gov.tw/media/37865/immigration-reference-guide-for-civil-carriers.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "National Immigration Agency > Immigration Reference Guide for Civil Carriers > Authorization Certificate for Nationals of Southeast Asian Countries > Additional Requirements and Notice",
+        "exactQuote": "The duration of stay is 14 days, starting from the next day of entry."
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.boca.gov.tw/cp-152-274-8c0e2-2.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "verificationPath": "Bureau of Consular Affairs > Online Application for Travel Authorization Certificate > eligible nationalities",
+          "exactQuote": "Citizens of India, Indonesia, Laos, Myanmar, and Vietnam"
+        }
+      ],
+      "notes": "The Canadian permanent resident card is supporting evidence for the TAC application. The 14-day stay starts the day after entry. Apply through the National Immigration Agency's TAC portal: https://niaspeedy.immigration.gov.tw/nia_southeast/",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "BS",
+      "countryName": "The Bahamas",
+      "region": "caribbean",
+      "conditions": "For visits of up to 30 days, present a valid passport from your country of origin and your original Canadian permanent resident card. Both documents must have at least three months of validity remaining after the return date for direct travel or six months when transiting through another country.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://www.bahighco.ca/visa-requirements/",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "The Bahamas High Commission > eVisa Requirements > Canadian Permanent Residents",
+        "exactQuote": "may stay in The Bahamas for 30 days without a visa."
+      },
+      "additionalRequirements": "Carry a return ticket and a confirmed hotel or cruise reservation or a letter of invitation from your host. Check any transit-country entry requirements separately.",
+      "notes": "The 30-day limit applies to the Canadian permanent resident card exemption. Contact Bahamas Immigration to request a longer stay."
+    },
+    {
+      "country": "AE",
+      "countryName": "United Arab Emirates",
+      "region": "middle_east",
+      "conditions": "Ordinary passport holders from India, Kenya, Indonesia, Vietnam, Thailand, the Philippines or South Africa who hold a valid Canadian permanent resident card may apply online through ICP Smart Services for the 60-day entry visa.",
+      "maxStayDays": 60,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "ICP > Issuance of a 60-day visa for nationals of certain countries residing abroad > Service Channels and Terms and Conditions",
+        "exactQuote": "a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore, or New Zealand"
+      },
+      "additionalRequirements": "Passport valid for at least six months, personal photo and a copy of the Canadian permanent resident card. ICP lists a 30-day window to enter and a 60-day stay from entry.",
+      "notes": "This entry describes the ICP advance application. It grants one stay and cannot be extended. Separate visa-on-arrival options may be available under the UAE's applicable rules."
+    },
+    {
+      "country": "KR",
+      "countryName": "South Korea",
+      "region": "asia",
+      "accessType": "transit_only",
+      "conditions": "Hold valid Canadian permanent residence and travel through South Korea on a qualifying itinerary to Canada, or from Canada to your home country or another country. The B-2 program applies to qualifying passport nationalities and excludes 23 nationalities listed by the Korean Embassy.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://overseas.mofa.go.kr/ca-en/brd/m_5238/view.do?seq=727682",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "Embassy of the Republic of Korea to Canada > Visa Categories > B-2 Visa Free Entry for Transfer Passengers > Eligibility and example itineraries",
+        "exactQuote": "including permanent residency) of Canada",
+        "supportingQuote": "B2, Max 30 days."
+      },
+      "additionalRequirements": "Carry the original Canadian permanent resident card and a confirmed onward flight departing Korea within 30 days. Any prior transit or stopover must be within three days. Returning to the immediately preceding departure point is excluded. Unlawful stay, entry refusals in the previous three years, and specified immigration or criminal penalties can disqualify a traveler.",
+      "notes": "B-2 admission depends on the confirmed itinerary and the immigration officer's assessment. A round trip that starts and ends in the same country with Korea as the sole destination does not qualify."
+    },
+    {
+      "country": "SG",
+      "countryName": "Singapore",
+      "region": "asia",
+      "accessType": "transit_only",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "conditions": "Indian nationals transiting to or from a third country may use Singapore's 96-hour Visa Free Transit Facility with a Canadian permanent resident card valid for at least one month from entry into Singapore.",
+      "maxStayHours": 96,
+      "maxStayDays": 4,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "additionalRequirements": "Enter by any mode and depart by air or sea. Carry a confirmed onward air, ferry or cruise ticket departing within 96 hours, a passport valid for at least six months and documents needed for the onward destination. Have sufficient funds and submit the SG Arrival Card within three days including the arrival day. Check the yellow-fever certificate rules if arriving from or transiting through a risk country.",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Singapore Immigration & Checkpoints Authority",
+        "verificationPath": "Visa Free Transit Facility > Nationals of India > transport and onward ticket; valid visa or long-term pass > Canada; single-journey visa exception",
+        "exactQuote": "valid for at least 1 month from your date of entry into Singapore"
+      },
+      "notes": "Admission is discretionary and the VFTF cannot be extended. ICA specifies the supporting-document requirement for Indian nationals. Holders of certain Chinese, Hong Kong and Macau travel documents have a separate VFTF basis.",
+      "lastUpdated": "2026-11-26",
+      "additionalSources": [
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Immigration, Refugees and Citizenship Canada",
+          "verificationPath": "Travelling outside Canada as a permanent resident > proof of permanent residence and return travel",
+          "exactQuote": "Your permanent resident (PR) card can be used to show that you have permanent resident status in Canada."
+        },
+        {
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Singapore Immigration & Checkpoints Authority",
+          "verificationPath": "Entering Singapore > Entry Requirements > general requirements for travelers seeking immigration clearance"
+        }
+      ]
+    },
+    {
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "accessType": "transit_only",
+      "stayDeadline": "Before 23:59 on the day after arrival for landside transit; same-day onward flight for airside transit",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-11-27",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-11-27",
+        "verificationPath": "UK Home Office > UK visa requirements for international carriers > Transit without visa (TWOV), airside and landside > qualifying documents and onward flights",
+        "exactQuote": "have a confirmed onward flight that departs before 23:59 the following day",
+        "supportingQuote": "departing the same day from the same airport"
+      },
+      "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
+      "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
+      "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
     }
   ]
 }

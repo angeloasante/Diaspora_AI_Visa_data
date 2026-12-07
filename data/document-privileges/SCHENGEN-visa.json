@@ -9,8 +9,8 @@
     ],
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
-  "lastUpdated": "2026-11-26",
-  "totalUnlocked": 16,
+  "lastUpdated": "2026-11-27",
+  "totalUnlocked": 22,
   "unlocks": [
     {
       "country": "CW",
@@ -225,7 +225,18 @@
       },
       "notes": "The 90 days are cumulative in any 180-day period.",
       "maxStayDays": 90,
-      "lastUpdated": "2026-11-16"
+      "lastUpdated": "2026-11-27",
+      "additionalRequirements": "From January 1, 2026, tourists must carry health and accident insurance covering their entire stay, including arrival and departure, with at least GEL 30,000 coverage. The policy must be available on paper or electronically in Georgian or English. The embassy notice lists exemptions.",
+      "supportingSources": [
+        {
+          "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod",
+          "accessedDate": "2026-11-27",
+          "verificationPath": "Embassy of Georgia in Switzerland > News > Mandatory Insurance for Tourists Entering Georgia > coverage, policy format, full stay and exemptions",
+          "exactQuote": "the insurance coverage amount must be no less than 30 000 GEL.",
+          "governmentDomain": true,
+          "confidence": "verified"
+        }
+      ]
     },
     {
       "country": "DO",
@@ -306,6 +317,176 @@
       },
       "notes": "Transit only; not an unrestricted tourist exemption. ICA decides admission and no extension is allowed. The separate used single-journey-visa return exception is not covered.",
       "lastUpdated": "2026-11-10"
+    },
+    {
+      "country": "GI",
+      "countryName": "Gibraltar",
+      "region": "europe",
+      "destinationType": "territory",
+      "conditions": "Hold a valid Schengen short-stay visa that covers Gibraltar. The visa's validity, authorized entries and any restriction excluding Gibraltar still apply.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Meet the applicable Schengen short-stay entry conditions. If Gibraltar is the main destination and you need a new visa, apply through the Spanish authorities.",
+      "source": {
+        "url": "https://www.gibraltar.gov.gi/press-releases/technical-notice-reminder-concerning-visa-arrangements-5582026-12201",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "HM Government of Gibraltar > Technical Notice 558/2026 > Short-stay visa recognition > New arrangements from 15 July 2026",
+        "exactQuote": "Gibraltar will recognise, as valid for entry into Gibraltar, Schengen short-stay visas issued by any of the Schengen States."
+      },
+      "staySource": {
+        "url": "https://www.gibraltarlaws.gov.gi/legislations/treaty-on-gibraltar-and-the-european-union-act-2026-8398/download",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "Treaty on Gibraltar and the European Union Act 2026 > Section 45(4), Short stay visas in respect of Gibraltar",
+        "exactQuote": "maximum period of 90 days in any 180-day period"
+      },
+      "notes": "Schengen visa recognition follows the treaty arrangements provisionally applied from 15 July 2026. The 90-day figure is a ceiling. Follow the conditions on the issued visa.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "CO",
+      "countryName": "Colombia",
+      "region": "south_america",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "KH",
+        "IN",
+        "NI",
+        "MM",
+        "CN",
+        "TH",
+        "TW",
+        "VN"
+      ],
+      "conditions": "Nationals of Cambodia, India, Nicaragua, Myanmar, China, Thailand, Taiwan or Vietnam may qualify for visa-free short stays with a Schengen visa valid for at least 180 more days on arrival.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Present a valid passport and the qualifying Schengen visa. Carry proof of onward or return travel and evidence of the purpose of the visit. Nicaraguan nationals are subject to the applicable migration control fee.",
+      "source": {
+        "url": "https://cancilleria.gov.co/sites/default/files/Normograma/docs/pdf/resolucion_minrelaciones_5488_2022.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Colombia Ministry of Foreign Affairs",
+        "verificationPath": "Consolidated Resolution 5488/2022 > current Article 3(C) as amended by Resolution 3717/2023 > conditional exemptions",
+        "exactQuote": "vigencia mínima de ciento ochenta (180) días al momento de ingreso"
+      },
+      "additionalSources": [
+        {
+          "url": "https://cancilleria.gov.co/atencion-y-servicio-al-ciudadano/tramites-y-servicios/visa/necesito-un-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Colombia Ministry of Foreign Affairs",
+          "verificationPath": "Necesito una visa > conditional exemption for U.S. and Schengen document holders",
+          "exactQuote": "vigente por al menos 180 días al momento de su ingreso"
+        },
+        {
+          "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tramites-generales/prorroga/permiso-temporal-de-permanencia-ptp-/-prorroga",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Migración Colombia",
+          "verificationPath": "Permiso Temporal de Permanencia > permit types, tourism row and annual extension ceiling",
+          "exactQuote": "Hasta 90 días calendario"
+        },
+        {
+          "url": "https://www.migracioncolombia.gov.co/tramites-y-servicios/tarifas/tarifas-vigentes",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Migración Colombia",
+          "verificationPath": "Tarifas vigentes > Ingreso a personas de Nicaragua"
+        }
+      ],
+      "notes": "The 180-day minimum applies to the remaining validity of the supporting visa. The initial tourism admission is up to 90 days. An approved extension may bring the total to 180 days within the same calendar year.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "MA",
+      "countryName": "Morocco",
+      "region": "africa",
+      "accessType": "evisa",
+      "conditions": "A traveler who requires a visa for Morocco may apply for a Category C eVisa with a non-electronic, multiple-entry Schengen visa valid for at least 90 days from the Moroccan eVisa application date.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "applicationUrl": "https://www.acces-maroc.ma/",
+      "additionalRequirements": "Apply before travel with an ordinary passport valid for at least 90 days from application. Carry the approved eVisa, passport and qualifying visa. Be prepared to show a return ticket, proof of funds, and hospital and medical repatriation insurance for the stay. Minors must travel with a parent or legal representative.",
+      "source": {
+        "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Acces Maroc",
+        "verificationPath": "General Information > Presentation > Category C; General Conditions > single-entry validity and stay; Advice and Recommendations > border evidence",
+        "exactQuote": "This visa must be multiple-entries and valid for at least 90 days"
+      },
+      "notes": "The Moroccan eVisa covers a single tourism or business visit of up to 30 days. Its use-by period may be up to 180 days from issue. The 90-day requirement applies to the supporting foreign visa and is measured at application.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "JM",
+      "countryName": "Jamaica",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "Hold a valid Schengen visa and an eligible passport for a tourist visit of up to 30 days. Jamaica's Passport, Immigration and Citizenship Agency lists Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Honduras, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania and Serbia.",
+      "eligibleNationalities": [
+        "AL",
+        "BA",
+        "BG",
+        "BY",
+        "HN",
+        "HR",
+        "KZ",
+        "MD",
+        "ME",
+        "MK",
+        "RO",
+        "RS"
+      ],
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "Passport, Immigration and Citizenship Agency > Immigration > Entry VISA Requirements > Nationality table",
+        "exactQuote": "30 days or less as tourists",
+        "supportingQuote": "proof of vaccination against Measles, Rubella & Polio"
+      },
+      "additionalRequirements": "Bring proof of vaccination against measles, rubella and polio if traveling on a passport of Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania or Serbia. PICA's Honduras row lists the qualifying visa without that vaccination condition."
+    },
+    {
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "accessType": "transit_only",
+      "stayDeadline": "Confirmed onward flight the same day from the same airport",
+      "conditions": "The airside transit exemption applies to holders of a valid Schengen Approved Destination Scheme (ADS) group tourism visa traveling to the country that issued it. It also applies on an onward ticket from the Schengen area if the traveler can show entry into the Schengen area no more than 30 days earlier on the basis of a valid Schengen ADS visa.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-11-27",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-27",
+        "confidence": "verified",
+        "verificationPath": "UK Home Office > UK visa requirements for international carriers > Transit without visa (TWOV) - airside > qualifying documents 7 and 8",
+        "exactQuote": "a valid Schengen Approved Destination Scheme (ADS) group tourism visa",
+        "supportingQuote": "departing the same day from the same airport"
+      },
+      "additionalRequirements": "Arrive and depart by air, stay airside, and hold the documents required at the onward destination. Airside transit to Ireland or elsewhere in the Common Travel Area is unavailable.",
+      "notes": "This limited route is for ADS group tourism visas. A general short-stay Schengen visa is insufficient for this exemption."
     }
   ]
 }

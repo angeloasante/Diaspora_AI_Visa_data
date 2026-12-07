@@ -11,8 +11,8 @@
     ],
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
-  "lastUpdated": "2026-11-26",
-  "totalUnlocked": 9,
+  "lastUpdated": "2026-11-27",
+  "totalUnlocked": 13,
   "unlocks": [
     {
       "country": "KR",
@@ -45,7 +45,7 @@
       "maxStayDays": 90,
       "visaOnArrival": false,
       "evisaRequired": false,
-      "lastUpdated": "2026-10-18",
+      "lastUpdated": "2026-11-27",
       "source": {
         "url": "https://www.matsne.gov.ge/en/document/view/2867377",
         "governmentDomain": true,
@@ -69,7 +69,18 @@
         "accessedDate": "2026-10-18",
         "verificationPath": "Ordinance No 122 of 17 April 2025 > Article 1, addition of condition 3"
       },
-      "notes": "This entry covers Canadian visas. The 90-day allowance is cumulative within any 180 days, not a fresh 90 days per entry. It does not establish permission to work, study or reside in Georgia; other entry requirements still apply."
+      "notes": "This entry covers Canadian visas. The 90-day allowance is cumulative within any 180 days, not a fresh 90 days per entry. It does not establish permission to work, study or reside in Georgia; other entry requirements still apply.",
+      "additionalRequirements": "From January 1, 2026, tourists must carry health and accident insurance covering their entire stay, including arrival and departure, with at least GEL 30,000 coverage. The policy must be available on paper or electronically in Georgian or English. The embassy notice lists exemptions.",
+      "supportingSources": [
+        {
+          "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod",
+          "accessedDate": "2026-11-27",
+          "verificationPath": "Embassy of Georgia in Switzerland > News > Mandatory Insurance for Tourists Entering Georgia > coverage, policy format, full stay and exemptions",
+          "exactQuote": "the insurance coverage amount must be no less than 30 000 GEL.",
+          "governmentDomain": true,
+          "confidence": "verified"
+        }
+      ]
     },
     {
       "country": "BZ",
@@ -219,6 +230,108 @@
       },
       "notes": "Transit only; not an unrestricted tourist exemption. ICA decides admission and no extension is allowed. The separate used single-journey-visa return exception is not covered.",
       "lastUpdated": "2026-11-10"
+    },
+    {
+      "country": "MA",
+      "countryName": "Morocco",
+      "region": "africa",
+      "accessType": "evisa",
+      "conditions": "A traveler who requires a visa for Morocco may apply for a Category C eVisa with a non-electronic, multiple-entry Canadian visa valid for at least 90 days from the Moroccan eVisa application date.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "applicationUrl": "https://www.acces-maroc.ma/",
+      "additionalRequirements": "Apply before travel with an ordinary passport valid for at least 90 days from application. Carry the approved eVisa, passport and qualifying visa. Be prepared to show a return ticket, proof of funds, and hospital and medical repatriation insurance for the stay. Minors must travel with a parent or legal representative.",
+      "source": {
+        "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Acces Maroc",
+        "verificationPath": "General Information > Presentation > Category C; General Conditions > single-entry validity and stay; Advice and Recommendations > border evidence",
+        "exactQuote": "This visa must be multiple-entries and valid for at least 90 days"
+      },
+      "notes": "The Moroccan eVisa covers a single tourism or business visit of up to 30 days. Its use-by period may be up to 180 days from issue. The 90-day requirement applies to the supporting foreign visa and is measured at application.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "MK",
+      "countryName": "North Macedonia",
+      "region": "europe",
+      "accessType": "visa_free",
+      "conditions": "Third-country travelers must hold a valid multiple-entry Canadian visa affixed in their passport. The visa must remain valid for at least five days beyond the planned stay.",
+      "maxStayDays": 15,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://mfa.gov.mk/mk-MK/odnosi-so-javnost/soopstenija/soopstenie2",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "North Macedonia Ministry of Foreign Affairs > Public Relations > Announcements > Notice for holders of multiple-entry British, American or Canadian visas > English text",
+        "exactQuote": "the length of their stay in the Republic of North Macedonia may be up to 15 days",
+        "supportingQuote": "from 1 January 2026 to 31 December 2026"
+      },
+      "notes": "The temporary exemption applies from January 1 through December 31, 2026. Verify any renewal before relying on the exemption for later travel."
+    },
+    {
+      "country": "JM",
+      "countryName": "Jamaica",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "Hold a valid Canadian visa and an eligible passport for a tourist visit of up to 30 days. Jamaica's Passport, Immigration and Citizenship Agency lists Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Honduras, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania and Serbia.",
+      "eligibleNationalities": [
+        "AL",
+        "BA",
+        "BG",
+        "BY",
+        "HN",
+        "HR",
+        "KZ",
+        "MD",
+        "ME",
+        "MK",
+        "RO",
+        "RS"
+      ],
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "Passport, Immigration and Citizenship Agency > Immigration > Entry VISA Requirements > Nationality table",
+        "exactQuote": "30 days or less as tourists",
+        "supportingQuote": "proof of vaccination against Measles, Rubella & Polio"
+      },
+      "additionalRequirements": "Bring proof of vaccination against measles, rubella and polio if traveling on a passport of Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania or Serbia. PICA's Honduras row lists the qualifying visa without that vaccination condition."
+    },
+    {
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "accessType": "transit_only",
+      "stayDeadline": "Before 23:59 on the day after arrival for landside transit; same-day onward flight for airside transit",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-11-27",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-11-27",
+        "verificationPath": "UK Home Office > UK visa requirements for international carriers > Transit without visa (TWOV), airside and landside > qualifying documents and onward flights",
+        "exactQuote": "have a confirmed onward flight that departs before 23:59 the following day",
+        "supportingQuote": "departing the same day from the same airport"
+      },
+      "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
+      "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
+      "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for Canada, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from Canada. On a reasonable journey from Canada, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
     }
   ]
 }

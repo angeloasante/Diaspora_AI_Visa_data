@@ -13,8 +13,8 @@
     ],
     "description": "Valid UK visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
-  "lastUpdated": "2026-11-26",
-  "totalUnlocked": 39,
+  "lastUpdated": "2026-11-27",
+  "totalUnlocked": 41,
   "unlocks": [
     {
       "country": "AL",
@@ -48,15 +48,22 @@
       "country": "MK",
       "countryName": "North Macedonia",
       "region": "europe",
-      "conditions": "Valid multi-entry UK, US, Canada, or Schengen visa",
+      "accessType": "visa_free",
+      "conditions": "Third-country travelers must hold a valid multiple-entry UK visa affixed in their passport. The visa must remain valid for at least five days beyond the planned stay.",
       "maxStayDays": 15,
       "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
       "source": {
-        "url": "https://www.mfa.gov.mk/en/",
-        "accessedDate": "2026-03-01",
-        "confidence": "verified"
+        "url": "https://mfa.gov.mk/mk-MK/odnosi-so-javnost/soopstenija/soopstenie2",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "North Macedonia Ministry of Foreign Affairs > Public Relations > Announcements > Notice for holders of multiple-entry British, American or Canadian visas > English text",
+        "exactQuote": "the length of their stay in the Republic of North Macedonia may be up to 15 days",
+        "supportingQuote": "from 1 January 2026 to 31 December 2026"
       },
-      "notes": "Maximum 15 days per entry"
+      "notes": "The temporary exemption applies from January 1 through December 31, 2026. Verify any renewal before relying on the exemption for later travel."
     },
     {
       "country": "RS",
@@ -119,7 +126,7 @@
       },
       "notes": "The 90-day allowance is cumulative within any 180-day period, not a new 90 days per entry. The visa/residence document must be valid at the Georgian border and evidenced by an appropriate document. This corrects the existing UK entry’s unsupported multiple-entry restriction; other Georgian admission requirements still apply and no right to work, study or reside is established.",
       "evisaRequired": false,
-      "lastUpdated": "2026-10-24",
+      "lastUpdated": "2026-11-27",
       "amendmentSource": {
         "url": "https://www.matsne.gov.ge/ka/document/view/6478000",
         "governmentDomain": true,
@@ -128,7 +135,18 @@
         "language": "Georgian",
         "verificationPath": "Ordinance No 122 of 17 April 2025 > Article 1, new Note 3 and Annex No 1; Article 2 effective 16 May 2025",
         "notes": "The added condition names documents from the UAE, Bahrain, Saudi Arabia, Qatar, Kuwait and Oman. It does not add a multiple-entry requirement for UK visas."
-      }
+      },
+      "additionalRequirements": "From January 1, 2026, tourists must carry health and accident insurance covering their entire stay, including arrival and departure, with at least GEL 30,000 coverage. The policy must be available on paper or electronically in Georgian or English. The embassy notice lists exemptions.",
+      "supportingSources": [
+        {
+          "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod",
+          "accessedDate": "2026-11-27",
+          "verificationPath": "Embassy of Georgia in Switzerland > News > Mandatory Insurance for Tourists Entering Georgia > coverage, policy format, full stay and exemptions",
+          "exactQuote": "the insurance coverage amount must be no less than 30 000 GEL.",
+          "governmentDomain": true,
+          "confidence": "verified"
+        }
+      ]
     },
     {
       "country": "MD",
@@ -347,15 +365,36 @@
       "country": "JM",
       "countryName": "Jamaica",
       "region": "caribbean",
-      "conditions": "Valid multi-entry UK visa or UK BRP",
+      "accessType": "visa_free",
+      "conditions": "Hold a valid UK visa and an eligible passport for a tourist visit of up to 30 days. Jamaica's Passport, Immigration and Citizenship Agency lists Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Honduras, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania and Serbia.",
+      "eligibleNationalities": [
+        "AL",
+        "BA",
+        "BG",
+        "BY",
+        "HN",
+        "HR",
+        "KZ",
+        "MD",
+        "ME",
+        "MK",
+        "RO",
+        "RS"
+      ],
       "maxStayDays": 30,
       "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-11-26",
       "source": {
-        "url": "https://www.pica.gov.jm/",
-        "accessedDate": "2026-03-10",
-        "confidence": "verified"
+        "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "Passport, Immigration and Citizenship Agency > Immigration > Entry VISA Requirements > Nationality table",
+        "exactQuote": "30 days or less as tourists",
+        "supportingQuote": "proof of vaccination against Measles, Rubella & Polio"
       },
-      "notes": "Many African/Asian nationals can visit visa-free with valid UK visa/BRP"
+      "additionalRequirements": "Bring proof of vaccination against measles, rubella and polio if traveling on a passport of Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania or Serbia. PICA's Honduras row lists the qualifying visa without that vaccination condition."
     },
     {
       "country": "AW",
@@ -500,8 +539,18 @@
         "MM",
         "VN"
       ],
-      "additionalRequirements": "Apply online and obtain approval before travel; print the TAC and present it with the qualifying UK document at entry. Ordinary passport must remain valid at least six months from arrival, and an onward/return air or ferry ticket is required. Applicant must never have been employed as a migrant worker in Taiwan and must have no record of immigration irregularities or legal violations in Taiwan. Work permits alone and visas stamped VOID, CANCELLED or CANCELLED WITHOUT PREJUDICE do not qualify.",
-      "lastUpdated": "2026-11-05"
+      "additionalRequirements": "Apply online and obtain approval before travel; print the TAC and present it with the qualifying UK document at entry. Ordinary passport must remain valid at least six months from arrival, and an onward/return air or ferry ticket is required. Applicant must never have been employed as a migrant worker in Taiwan and must have no record of immigration irregularities or legal violations in Taiwan. Work permits alone and visas stamped VOID, CANCELLED or CANCELLED WITHOUT PREJUDICE do not qualify. For repeat entry on the same Travel Authorization Certificate, complete the online Taiwan Arrival Card before immigration inspection. The National Immigration Agency opened filing to the seven days before arrival on July 15, 2026.",
+      "lastUpdated": "2026-11-27",
+      "supportingSources": [
+        {
+          "url": "https://www.immigration.gov.tw/5385/7229/7238/415735/cp_news",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-27",
+          "confidence": "verified",
+          "verificationPath": "Taiwan National Immigration Agency > July 15, 2026 announcement > lead paragraph and reminder to file before inspection",
+          "exactQuote": "放寬為抵臺前7天內即可上網填報"
+        }
+      ]
     },
     {
       "country": "BH",
@@ -699,6 +748,66 @@
       },
       "notes": "The 14-day stay cannot be extended or converted to a residence visa. Other nationalities and family-member exceptions are outside this entry.",
       "lastUpdated": "2026-12-07"
+    },
+    {
+      "country": "MA",
+      "countryName": "Morocco",
+      "region": "africa",
+      "accessType": "evisa",
+      "conditions": "A traveler who requires a visa for Morocco may apply for a Category C eVisa with a non-electronic, multiple-entry UK visa valid for at least 90 days from the Moroccan eVisa application date.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "applicationUrl": "https://www.acces-maroc.ma/",
+      "additionalRequirements": "Apply before travel with an ordinary passport valid for at least 90 days from application. Carry the approved eVisa, passport and qualifying visa. Be prepared to show a return ticket, proof of funds, and hospital and medical repatriation insurance for the stay. Minors must travel with a parent or legal representative.",
+      "source": {
+        "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Acces Maroc",
+        "verificationPath": "General Information > Presentation > Category C; General Conditions > single-entry validity and stay; Advice and Recommendations > border evidence",
+        "exactQuote": "This visa must be multiple-entries and valid for at least 90 days"
+      },
+      "notes": "The Moroccan eVisa covers a single tourism or business visit of up to 30 days. Its use-by period may be up to 180 days from issue. The 90-day requirement applies to the supporting foreign visa and is measured at application.",
+      "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "SG",
+      "countryName": "Singapore",
+      "region": "asia",
+      "accessType": "transit_only",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "conditions": "Indian nationals transiting to or from a third country may use Singapore's 96-hour Visa Free Transit Facility with a UK visa valid for at least one month from entry into Singapore.",
+      "maxStayHours": 96,
+      "maxStayDays": 4,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "additionalRequirements": "Enter by any mode and depart by air or sea. Carry a confirmed onward air, ferry or cruise ticket departing within 96 hours, a passport valid for at least six months and documents needed for the onward destination. Have sufficient funds and submit the SG Arrival Card within three days including the arrival day. Check the yellow-fever certificate rules if arriving from or transiting through a risk country.",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "authority": "Singapore Immigration & Checkpoints Authority",
+        "verificationPath": "Visa Free Transit Facility > Nationals of India > transport and onward ticket; valid visa or long-term pass > United Kingdom; single-journey visa exception",
+        "exactQuote": "valid for at least 1 month from your date of entry into Singapore"
+      },
+      "notes": "Admission is discretionary and the VFTF cannot be extended. A used single-journey visa can qualify on the direct return trip from the United Kingdom via Singapore to India, provided the traveler has not returned to India since using it.",
+      "lastUpdated": "2026-11-26",
+      "additionalSources": [
+        {
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore",
+          "governmentDomain": true,
+          "accessedDate": "2026-11-26",
+          "confidence": "verified",
+          "authority": "Singapore Immigration & Checkpoints Authority",
+          "verificationPath": "Entering Singapore > Entry Requirements > general requirements for travelers seeking immigration clearance"
+        }
+      ]
     }
   ]
 }
