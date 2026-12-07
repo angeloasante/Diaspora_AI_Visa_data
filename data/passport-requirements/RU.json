@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 78,
+    "visa_free": 79,
     "evisa": 25,
     "visa_on_arrival": 33,
-    "visa_required": 62,
+    "visa_required": 61,
     "total": 198
   },
   "routes": [
@@ -1807,15 +1807,15 @@
         "tourism"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
+        "required": false,
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 30,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary Russian passports qualify for a stay of up to 30 days for business, tourism, family or friends visits, exchanges or transit under the Chinese waiver extended through 31 December 2027. Activities outside the waiver or longer stays require the appropriate visa."
       },
       "documents": {
         "passport": {
@@ -1835,8 +1835,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The ordinary-passport waiver covers transit within the qualifying 30-day stay."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1844,7 +1844,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:55.843094"
+      "lastUpdated": "2026-12-03",
+      "source": {
+        "url": "https://www.mfa.gov.cn/eng/xw/fyrbt/202605/t20260520_11914528.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-03",
+        "pageSection": "Response to China News Service on the China–Russia visa-free policy",
+        "verificationPath": "Ministry of Foreign Affairs > Regular Press Conferences > May 20, 2026 > Question on extending visa-free travel for Russian citizens",
+        "exactQuote": "Ordinary passport holders from Russia can be exempted from visa to enter China and stay for no more than 30 days",
+        "confidence": "verified",
+        "notes": "Verification covers ordinary passports, eligible purposes, duration and the waiver expiry. Legacy document fields were not reverified."
+      }
     },
     {
       "to": {
