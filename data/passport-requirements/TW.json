@@ -9334,15 +9334,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Vietnam electronic visa (EV)",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For a typical tourist visit to Vietnam, arrange a visa before travel. Taiwan passport holders may apply through Vietnam's official e-visa portal. An e-visa may be granted for up to 90 days with single or multiple entry, depending on the approval. Travel within the visa's granted dates and use checkpoints authorized for e-visa entry and exit. A separate 30-day visa exemption can apply to eligible Phu Quoc-only itineraries."
       },
       "documents": {
         "passport": {
@@ -9359,7 +9359,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Use the passport from the application and present the approved e-visa at an eligible checkpoint."
       },
       "transit": {
         "visaRequired": null,
@@ -9371,7 +9371,14 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:43.74326"
+      "lastUpdated": "2026-11-27",
+      "source": {
+        "url": "https://evisa.gov.vn/",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-27",
+        "verificationPath": "Vietnam Immigration Department > National Electronic Visa System and entry/exit checkpoint instructions",
+        "notes": "Vietnam Resolution 127/NQ-CP and Taiwan MOFA confirm eligibility. Vietnamese immigration guidance confirms up to 90 days, single or multiple entry."
+      }
     },
     {
       "to": {
