@@ -16,7 +16,7 @@
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 28,
+  "totalUnlocked": 29,
   "unlocks": [
     {
       "country": "KR",
@@ -634,6 +634,23 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission. The carrier guidance excludes U.S. B1/B2 visas for Syrian passport holders.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for the United States, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from the United States. On a reasonable journey from the United States, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "BH",
+      "countryName": "Bahrain",
+      "region": "middle_east",
+      "conditions": "Valid US visa or residence permit",
+      "maxStayDays": 14,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.evisa.gov.bh/",
+        "accessedDate": "2026-12-08",
+        "governmentDomain": true,
+        "confidence": "verified"
+      },
+      "notes": "VOA/e-visa for many nationalities. The anchor visa is an explicit eligibility path in the NPRA eVisa portal's visa-on-arrival eligibility rules (same portal and rule already recorded for the UK-visa anchor in this dataset).",
+      "lastUpdated": "2026-12-08"
     }
   ]
 }
