@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-26",
-  "totalUnlocked": 16,
+  "totalUnlocked": 17,
   "unlocks": [
     {
       "country": "MX",
@@ -387,6 +387,26 @@
       },
       "additionalRequirements": "Carry a return ticket and a confirmed hotel or cruise reservation or a letter of invitation from your host. Check any transit-country entry requirements separately.",
       "notes": "The 30-day limit applies to the Canadian permanent resident card exemption. Contact Bahamas Immigration to request a longer stay."
+    },
+    {
+      "country": "AE",
+      "countryName": "United Arab Emirates",
+      "region": "middle_east",
+      "conditions": "Ordinary passport holders from India, Kenya, Indonesia, Vietnam, Thailand, the Philippines or South Africa who hold a valid Canadian permanent resident card may apply online through ICP Smart Services for the 60-day entry visa.",
+      "maxStayDays": 60,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "lastUpdated": "2026-11-26",
+      "source": {
+        "url": "https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5",
+        "governmentDomain": true,
+        "accessedDate": "2026-11-26",
+        "confidence": "verified",
+        "verificationPath": "ICP > Issuance of a 60-day visa for nationals of certain countries residing abroad > Service Channels and Terms and Conditions",
+        "exactQuote": "a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore, or New Zealand"
+      },
+      "additionalRequirements": "Passport valid for at least six months, personal photo and a copy of the Canadian permanent resident card. ICP lists a 30-day window to enter and a 60-day stay from entry.",
+      "notes": "This entry describes the ICP advance application. It grants one stay and cannot be extended. Separate visa-on-arrival options may be available under the UAE's applicable rules."
     }
   ]
 }
