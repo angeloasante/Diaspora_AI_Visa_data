@@ -78,14 +78,14 @@
       ],
       "visa": {
         "required": true,
-        "policy": "evisa",
-        "type": null,
+        "policy": "visa_required",
+        "type": "Tourist visa / entry visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "notes": "The UAE Ministry of Foreign Affairs lists the Federal Republic of Nigeria as Visa Required. Ordinary Nigerian passport holders require a visa before travel unless a specific exemption or eligibility provision applies. The UAE government describes tourist visa arrangements through eligible UAE-based airlines, hotels and licensed travel agents. The previous generic 3–7 business day estimate has been removed because these sources do not substantiate it for Nigerian applicants. Fees, processing times, individual eligibility, electronic visa availability and other pre-existing route fields are not reverified; confirm current requirements with the issuing authority before travel."
       },
       "documents": {
         "passport": {
@@ -111,10 +111,31 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-08",
+        "source": "UAE Ministry of Foreign Affairs and official UAE government tourist visa guidance"
       },
-      "lastUpdated": "2026-01-19T03:24:40.953"
+      "lastUpdated": "2026-12-08",
+      "source": {
+        "url": "https://www.mofa.gov.ae/en/Visa-Exemptions-For-Non-Citizen",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-08",
+        "pageSection": "Visa information to enter the country > Visa Exemptions > Federal Republic of Nigeria",
+        "verificationPath": "UAE Ministry of Foreign Affairs > The UAE > UAE Entry Requirements > Federal Republic of Nigeria",
+        "exactQuote": "Federal Republic of Nigeria\nVisa Required",
+        "confidence": "verified",
+        "notes": "Verification is limited to the general visa requirement and published tourist visa application channel. The retained evisa flag, multiplicity, passport, health, transit and other pre-existing fields are not independently verified. No guarantee of approval, fee, stay duration or processing time is asserted.",
+        "supportingSources": [
+          {
+            "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/tourist-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-08",
+            "pageSection": "Tourist visa",
+            "verificationPath": "UAE government portal > Visa and Emirates ID > Residence visas > Tourist visa",
+            "exactQuote": "You can apply for a tourist visa through airlines, hotels and travel agents.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
