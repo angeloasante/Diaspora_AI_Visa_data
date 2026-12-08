@@ -27,13 +27,13 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": "Tourist/Business Visa",
+        "type": "Schengen visa for access via France/Spain",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visa required for Ghanaian citizens. Apply at the Andorra embassy/consulate or authorized visa center in Accra."
+        "notes": "Andorra requires no visa. Check Schengen entry requirements with the French or Spanish consulate for travel through their territory. Ghanaian ordinary-passport holders normally need a Schengen visa, subject to applicable exemptions."
       },
       "documents": {
         "passport": {
@@ -54,7 +54,7 @@
       },
       "transit": {
         "visaRequired": null,
-        "notes": "Transit usually permitted. Check specific requirements."
+        "notes": "If a Schengen visa is required, obtain double or multiple entry for return from Andorra."
       },
       "meta": {
         "riskLevel": "medium",
@@ -62,7 +62,26 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:05:53.12"
+      "lastUpdated": "2026-12-08",
+      "source": {
+        "url": "https://www.govern.ad/en/ministries-and-secretaries-of-state/ministry-of-foreign-affairs/travel-to-andorra",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-08",
+        "pageSection": "Travel to Andorra: first three paragraphs",
+        "verificationPath": "Government of Andorra > Ministry of Foreign Affairs > Travel to Andorra",
+        "confidence": "verified",
+        "notes": "Scope: visa.type, visa.notes and transit.notes only. Existing visa.required/policy represent the baseline access requirement for this itinerary, not an Andorran visa. The nullable transit flag is retained because airport-transit rules are outside this correction. All other fields and legacy verification metadata remain unchanged and have not been reverified.",
+        "additionalSources": [
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-08",
+            "pageSection": "Annex I, point 1 (States)",
+            "verificationPath": "EUR-Lex > Regulation (EU) 2018/1806 > Consolidated version 30 December 2025 > Annex I > States",
+            "notes": "Ghana is listed in Annex I. Supports only the ordinary-passport baseline Schengen visa statement; individual exemptions and other itinerary requirements need separate checking."
+          }
+        ]
+      }
     },
     {
       "to": {
