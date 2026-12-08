@@ -6795,7 +6795,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -6820,7 +6820,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:43.479"
+      "lastUpdated": "2026-12-08",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-08",
+        "pageSection": "Documents you need > When you apply",
+        "verificationPath": "Immigration New Zealand > Visas > Visitor Visa > Documents you need > When you apply",
+        "exactQuote": "must be valid for at least 3 months after the date you plan to leave New Zealand.",
+        "confidence": "verified",
+        "notes": "For Visitor Visa applications the three months run from planned departure from New Zealand. Only passport validity was checked. The blank-page count and other route fields were not reverified."
+      }
     },
     {
       "to": {
