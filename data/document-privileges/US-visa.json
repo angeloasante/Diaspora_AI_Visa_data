@@ -96,13 +96,13 @@
       "maxStayDays": 30,
       "visaOnArrival": false,
       "source": {
-        "url": "https://www.gov.me/en/diplomatic-missions/embassies-and-consulates-of-montenegro/united-kingdom-of-great-britain-and-northern-ireland",
+        "url": "https://www.sluzbenilist.me/propisi/399550/download#page=2",
         "governmentDomain": true,
-        "accessedDate": "2026-11-16",
+        "accessedDate": "2026-12-12",
         "confidence": "verified",
-        "pageSection": "Introductory paragraph on visas and residence permits issued abroad",
-        "verificationPath": "Government of Montenegro > Embassies and consulates of Montenegro > United Kingdom > introductory paragraph above the Visa regime heading",
-        "exactQuote": "up to 30 days, but no longer than the expiration of their visa if the validity period is shorter than 30 days."
+        "pageSection": "Article 5 (Član 5), first paragraph",
+        "verificationPath": "Official Gazette of Montenegro No. 158/2026 > Uredba o viznom režimu > PDF page 2 > Član 5 > first paragraph",
+        "exactQuote": "do 30 dana, a najduže do isteka vize, ako je vrijeme važenja te vize kraće od 30 dana."
       },
       "notes": "This entry covers the visa issued by the named country.",
       "lastUpdated": "2026-11-16"
