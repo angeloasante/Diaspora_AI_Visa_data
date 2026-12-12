@@ -2985,13 +2985,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism/short visit)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The UK lists Kazakhstan under VN 1.1(a). Ordinary tourists need a visa before travel unless an exception applies. The £135 fee covers a Standard Visitor application for up to six months. Local currency charges may vary. UKVI starts processing after the online identity and document steps or the biometrics appointment.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks from the start of UKVI processing. Some applications take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -3020,7 +3026,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:51.89982"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "pageSection": "VN 1.1(a), Kazakhstan",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Kazakhstan",
+        "exactQuote": "Kazakhstan",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "pageSection": "Visa fees",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "pageSection": "When your application processing time starts and Visit visas",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas",
+            "exactQuote": "Standard Visitor | 3 weeks",
+            "confidence": "verified"
+          }
+        ],
+        "notes": "Verification covers ordinary tourism, the six-month application fee and the usual decision time only."
+      }
     },
     {
       "to": {
