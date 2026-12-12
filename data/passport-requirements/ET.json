@@ -2943,13 +2943,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism/short visit)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ethiopia is on the UK visitor visa-national list: advance entry clearance is required, subject to the published exceptions. The published GBP base fee for a Standard Visitor visa for a visit of up to 6 months is 135. Local-currency checkout amounts and optional service fees are not verified here. The usual overseas processing time is 3 weeks after UKVI starts processing, following the applicable identity and supporting-document steps; additional checks or other delays can make it longer. These fee and timing facts do not cover transit, employment, long-term study, longer-validity visitor visas, or extended academic or medical visits. Admission and a visa decision are not guaranteed. Other pre-existing route fields are preserved without re-verification.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks after UKVI processing starts following the required identity and supporting-document steps; may take longer",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -2978,7 +2984,38 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:32.95939"
+      "lastUpdated": "2026-12-10",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-10",
+        "pageSection": "VN 1.1(a), visa-national list: Ethiopia",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Ethiopia",
+        "exactQuote": "Ethiopia",
+        "confidence": "verified",
+        "notes": "Verified scope: visitor visa-national listing, published six-month Standard Visitor GBP base fee and usual overseas processing time only. Existing passport, document, transit, entry-multiplicity, eVisa and risk fields have not been independently reverified. The published GBP base fee is not a country-specific checkout total.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-10",
+            "pageSection": "Visa fees: Standard Visitor visa, maximum length of stay 6 months",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-10",
+            "pageSection": "When your application processing time starts; When you might wait longer; Visit visas",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "Standard Visitor | 3 weeks",
+            "confidence": "verified",
+            "notes": "UKVI starts after the applicable online identity/application/document steps or the biometric appointment. This is the usual timeframe, not a guaranteed decision date."
+          }
+        ]
+      }
     },
     {
       "to": {
