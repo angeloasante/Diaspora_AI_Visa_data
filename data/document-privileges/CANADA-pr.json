@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 25,
   "unlocks": [
     {
       "country": "MX",
@@ -270,6 +270,206 @@
         "exactQuote": "such persons may be allowed to remain for up to three months."
       },
       "notes": "An immigration officer decides whether to admit the visitor and may grant a stay of up to three months."
+    },
+    {
+      "country": "GP",
+      "countryName": "Guadeloupe",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The port call must not exceed 24 hours. To go ashore in Guadeloupe under this exemption, present a valid Canadian permanent resident card that permits readmission to Canada and a valid travel document recognized by France. Report at a designated border checkpoint.",
+      "maxStayDays": 1,
+      "maxStayHours": 24,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The travel document must have been issued less than 10 years ago and have at least two blank pages. It must normally remain valid for at least three months after planned departure. A duly justified emergency can allow an exception to this last condition.",
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Annexe II > 2 (territories including Guadeloupe) > e) > second bullet, Canada",
+        "pageSection": "Annexe II, 2 e), cruise passengers with a residence permit allowing readmission",
+        "exactQuote": "le Canada"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024403998",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Article 1, 1° a) and 2° > Annexe I, 1 > Guadeloupe > Frontières maritimes",
+          "exactQuote": "Pointe-à-Pitre"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "IRCC > Permanent residents > Travel outside Canada > Travelling in a commercial vehicle > boat"
+        }
+      ],
+      "notes": "Cruise passengers only. The port call must not exceed 24 hours. A listed maritime checkpoint is Pointe-à-Pitre. This provision does not cover ordinary arrivals by air or ferry, crew, or cruise calls longer than 24 hours. Other exemptions may apply independently."
+    },
+    {
+      "country": "GF",
+      "countryName": "French Guiana",
+      "region": "south_america",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The port call must not exceed 24 hours. To go ashore in French Guiana under this exemption, present a valid Canadian permanent resident card that permits readmission to Canada and a valid travel document recognized by France. Report at a designated border checkpoint.",
+      "maxStayDays": 1,
+      "maxStayHours": 24,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The travel document must have been issued less than 10 years ago and have at least two blank pages. It must normally remain valid for at least three months after planned departure. A duly justified emergency can allow an exception to this last condition.",
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Annexe II > 2 (territories including Guyane) > e) > second bullet, Canada",
+        "pageSection": "Annexe II, 2 e), cruise passengers with a residence permit allowing readmission",
+        "exactQuote": "le Canada"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024403998",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Article 1, 1° a) and 2° > Annexe I, 1 > Guyane > Frontières maritimes",
+          "exactQuote": "Degrad des Cannes"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "IRCC > Permanent residents > Travel outside Canada > Travelling in a commercial vehicle > boat"
+        }
+      ],
+      "notes": "Cruise passengers only. The port call must not exceed 24 hours. A listed maritime checkpoint is Degrad des Cannes, which opens as needed. Confirm arrangements with the cruise line. This provision does not cover ordinary arrivals by air or ferry, crew, or cruise calls longer than 24 hours. Other exemptions may apply independently."
+    },
+    {
+      "country": "MQ",
+      "countryName": "Martinique",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The port call must not exceed 24 hours. To go ashore in Martinique under this exemption, present a valid Canadian permanent resident card that permits readmission to Canada and a valid travel document recognized by France. Report at a designated border checkpoint.",
+      "maxStayDays": 1,
+      "maxStayHours": 24,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The travel document must have been issued less than 10 years ago and have at least two blank pages. It must normally remain valid for at least three months after planned departure. A duly justified emergency can allow an exception to this last condition.",
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Annexe II > 2 (territories including Martinique) > e) > second bullet, Canada",
+        "pageSection": "Annexe II, 2 e), cruise passengers with a residence permit allowing readmission",
+        "exactQuote": "le Canada"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024403998",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Article 1, 1° a) and 2° > Annexe I, 1 > Martinique > Frontières maritimes",
+          "exactQuote": "Fort-de-France"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "IRCC > Permanent residents > Travel outside Canada > Travelling in a commercial vehicle > boat"
+        }
+      ],
+      "notes": "Cruise passengers only. The port call must not exceed 24 hours. A listed maritime checkpoint is Fort-de-France. This provision does not cover ordinary arrivals by air or ferry, crew, or cruise calls longer than 24 hours. Other exemptions may apply independently."
+    },
+    {
+      "country": "RE",
+      "countryName": "Réunion",
+      "region": "africa",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The port call must not exceed 24 hours. To go ashore in Réunion under this exemption, present a valid Canadian permanent resident card that permits readmission to Canada and a valid travel document recognized by France. Report at a designated border checkpoint.",
+      "maxStayDays": 1,
+      "maxStayHours": 24,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The travel document must have been issued less than 10 years ago and have at least two blank pages. It must normally remain valid for at least three months after planned departure. A duly justified emergency can allow an exception to this last condition.",
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Annexe II > 2 (territories including La Réunion) > e) > second bullet, Canada",
+        "pageSection": "Annexe II, 2 e), cruise passengers with a residence permit allowing readmission",
+        "exactQuote": "le Canada"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024403998",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Article 1, 1° a) and 2° > Annexe I, 1 > La Réunion > Frontières maritimes",
+          "exactQuote": "Le port"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "IRCC > Permanent residents > Travel outside Canada > Travelling in a commercial vehicle > boat"
+        }
+      ],
+      "notes": "Cruise passengers only. The port call must not exceed 24 hours. A listed maritime checkpoint is Le Port. This provision does not cover ordinary arrivals by air or ferry, crew, or cruise calls longer than 24 hours. Other exemptions may apply independently."
+    },
+    {
+      "country": "PM",
+      "countryName": "Saint Pierre and Miquelon",
+      "region": "north_america",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The port call must not exceed 24 hours. To go ashore in Saint Pierre and Miquelon under this exemption, present a valid Canadian permanent resident card that permits readmission to Canada and a valid travel document recognized by France. Report at a designated border checkpoint.",
+      "maxStayDays": 1,
+      "maxStayHours": 24,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The travel document must have been issued less than 10 years ago and have at least two blank pages. It must normally remain valid for at least three months after planned departure. A duly justified emergency can allow an exception to this last condition.",
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Annexe II > 2 (territories including Saint-Pierre-et-Miquelon) > e) > second bullet, Canada",
+        "pageSection": "Annexe II, 2 e), cruise passengers with a residence permit allowing readmission",
+        "exactQuote": "le Canada"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000024403998",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "Légifrance > Arrêté du 26 juillet 2011 > Article 1, 1° a) and 2° > Annexe I, 1 > Saint-Pierre-et-Miquelon > Frontières maritimes",
+          "exactQuote": "Saint-Pierre"
+        },
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-12",
+          "confidence": "verified",
+          "verificationPath": "IRCC > Permanent residents > Travel outside Canada > Travelling in a commercial vehicle > boat"
+        }
+      ],
+      "notes": "Cruise passengers only. The port call must not exceed 24 hours. A listed maritime checkpoint is Saint-Pierre. This provision does not cover ordinary arrivals by air or ferry, crew, or cruise calls longer than 24 hours. Other exemptions may apply independently."
     },
     {
       "country": "MA",
