@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 45,
+    "visa_free": 46,
     "evisa": 32,
     "visa_on_arrival": 34,
-    "visa_required": 86,
+    "visa_required": 85,
     "total": 198,
     "eta": 1
   },
@@ -1808,19 +1808,19 @@
         "tourism"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
-        "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "required": false,
+        "policy": "visa_free",
+        "type": "Visa-free entry",
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Through 31 December 2028, ordinary passport holders may visit for business, tourism, family or friend visits, exchanges or transit. Each stay is limited to 30 calendar days, counted from the day after entry. Work, study and news coverage are excluded. Apply in advance for the appropriate visa for other purposes or planned longer stays."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -1833,11 +1833,11 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "An ordinary passport must be valid for the entire stay. Border officers may check the purpose of travel. Bring supporting documents such as an invitation, tickets or accommodation bookings."
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Transit is covered by the same 30-day ordinary passport waiver."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1845,7 +1845,25 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:21.317937"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://en.nia.gov.cn/n147418/n147463/c243290/content.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "China Extends Visa-Free Policy for 49 Countries to December 31, 2028",
+        "verificationPath": "National Immigration Administration > Open Government > Policy Interpretation > 1 December 2026 > Countries Covered by the Extended Unilateral Visa-Free Policy > Oman",
+        "exactQuote": "Holders of ordinary passports from the countries listed below may enter China without a visa for business, tourism, visiting relatives and friends, exchange visits, or transit, for stays of no more than 30 days.",
+        "supportingSources": [
+          {
+            "url": "https://en.nia.gov.cn/n147418/n147463/c243408/content.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Q&A on Unilateral Visa-Free Policy",
+            "verificationPath": "National Immigration Administration > Open Government > Policy Interpretation > 3 December 2026 > Q1, Q6-7, Q10-12",
+            "exactQuote": "For foreign nationals, an ordinary passport valid for at least the duration of intended stay in China is needed."
+          }
+        ]
+      }
     },
     {
       "to": {
