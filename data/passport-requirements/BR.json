@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 110,
+    "visa_free": 111,
     "evisa": 27,
     "visa_on_arrival": 36,
-    "visa_required": 24,
+    "visa_required": 23,
     "total": 198,
     "eta": 1
   },
@@ -1759,19 +1759,19 @@
         "tourism"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
+        "required": false,
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Through 31 December 2028, Brazilian ordinary passport holders may enter China without a visa for up to 30 calendar days per visit for business, tourism, visiting family or friends, exchanges or transit. Count from the day after entry. Multiple qualifying visits are permitted. Obtain the appropriate visa in advance for longer stays or other purposes."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -1784,19 +1784,29 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "An ordinary passport valid for the entire intended stay is required. Temporary and emergency travel documents do not qualify for this waiver."
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Transit is a permitted purpose under the same 30-day ordinary-passport waiver."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-12",
+        "source": "Embassy of China in Brazil"
       },
-      "lastUpdated": "2026-01-19T04:05:41.352221"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://br.china-embassy.gov.cn/por/lqfw/lqfw/202612/t20261202_12072113.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Aviso sobre a prorrogação da política de isenção unilateral de visto, opening paragraph (2 December 2026)",
+        "verificationPath": "Chinese Embassy in Brazil > Aviso sobre a prorrogação da política de isenção unilateral de visto > opening paragraph and list (Brasil)",
+        "exactQuote": "incluindo o Brasil até 31 de dezembro de 2028.",
+        "confidence": "verified",
+        "notes": "See also the Chinese embassy FAQ, questions 1, 2, 6, 7 and 10–12, for duration, passport rules and repeat entry. https://se.china-embassy.gov.cn/eng/lsyfw/202511/t20251110_11750037.htm"
+      }
     },
     {
       "to": {
