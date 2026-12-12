@@ -4237,8 +4237,8 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "15 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "For Indonesian ordinary passport holders, the 15-day Japanese short-stay waiver requires advance registration of an ICAO-compliant ePassport. A visa is needed without the applicable registration. Repeat short visits are allowed while registration is valid, for three years or until passport expiry, whichever is earlier."
       },
       "documents": {
         "passport": {
@@ -4267,7 +4267,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:58.595088"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Asia > Indonesia, stay periods and Note 1",
+        "exactQuote": "registered ICAO-compliant ePassport",
+        "verificationPath": "Japan MOFA > Visa > Visa Exemption Arrangements > Exemption of Visa (Short-Term Stay) > Asia > Indonesia, stay periods and Note 1",
+        "confidence": "verified",
+        "notes": "Scoped to ordinary-passport eligibility and stay under the Japanese short-stay waiver. The pre-existing document, transit and risk fields were not reverified.",
+        "supportingSources": [
+          {
+            "url": "https://www.id.emb-japan.go.jp/visa_waiver2018.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Bebas Visa, points 1–2, Tata Cara and notes on repeat travel and visa requirements",
+            "exactQuote": "Durasi masa tinggal : 15 hari",
+            "verificationPath": "Embassy of Japan in Indonesia > Informasi Visa > Registrasi Bebas Visa > points 1–2 and (3) on repeat travel"
+          }
+        ]
+      }
     },
     {
       "to": {
