@@ -4202,12 +4202,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 30,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "From 1 July 2025 the Japanese short-stay waiver for UAE nationals with a valid ICAO-compliant ordinary IC passport allows up to 90 days, including for tourism. Other passports are outside this waiver."
       },
       "documents": {
         "passport": {
@@ -4236,7 +4236,26 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:06:22.826204"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.mofa.go.jp/press/release/pressite_000001_01332.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Extension of period of stay, 2 June 2025, opening paragraph and points 1–2",
+        "exactQuote": "Duration of stay: 90 days",
+        "verificationPath": "Japan MOFA > Press Releases > 2 June 2025 > Relaxation of Visa requirements for Nationals of the United Arab Emirates",
+        "confidence": "verified",
+        "notes": "Scoped to ordinary-passport eligibility and stay under the Japanese short-stay waiver. The pre-existing document, transit and risk fields were not reverified.",
+        "supportingSources": [
+          {
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Middle East > United Arab Emirates, stay periods and Note 2",
+            "exactQuote": "United Arab Emirates"
+          }
+        ]
+      }
     },
     {
       "to": {

@@ -4275,8 +4275,8 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "Qatari nationals using ordinary passports must register an ICAO-compliant ePassport in advance to use this waiver. It covers repeat short visits of up to 30 days each. Registration lasts three years or until passport expiry, whichever comes first. A replacement passport needs new registration."
       },
       "documents": {
         "passport": {
@@ -4305,7 +4305,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:18.770758"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Middle East > Qatar, stay periods and Note 9",
+        "exactQuote": "nationals of Qatar",
+        "verificationPath": "Japan MOFA > Visa > Visa Exemption Arrangements > Exemption of Visa (Short-Term Stay) > Middle East > Qatar, stay periods and Note 9",
+        "confidence": "verified",
+        "notes": "Scoped to ordinary-passport eligibility and stay under the Japanese short-stay waiver. The pre-existing document, transit and risk fields were not reverified.",
+        "supportingSources": [
+          {
+            "url": "https://www.qa.emb-japan.go.jp/itpr_ja/11_000001_00495.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Section 2, What is Visa Waiver Passport Registration?, notes 1–4",
+            "exactQuote": "up to 30 days per visit, simply by registering their e-Passports",
+            "verificationPath": "Embassy of Japan in Qatar > Visa Waiver Passport Registration for Qatari Nationals > section 2"
+          }
+        ]
+      }
     },
     {
       "to": {

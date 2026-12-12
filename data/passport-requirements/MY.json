@@ -4275,7 +4275,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Japan's short-stay exemption for Malaysian nationals applies to ICAO-compliant biometric passports for eligible visits of up to 90 days. Paid activities are excluded. Japan advises travellers without the qualifying passport to get a visa in advance."
       },
       "documents": {
         "passport": {
@@ -4304,7 +4304,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:57.753356"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Asia > Malaysia, stay periods and Note 3",
+        "exactQuote": "advised to obtain a visa in advance",
+        "verificationPath": "Japan MOFA > Visa > Visa Exemption Arrangements > Exemption of Visa (Short-Term Stay) > Asia > Malaysia, stay periods and Note 3",
+        "confidence": "verified",
+        "notes": "Scoped to ordinary-passport eligibility and stay under the Japanese short-stay waiver. The pre-existing document, transit and risk fields were not reverified.",
+        "supportingSources": [
+          {
+            "url": "https://www.penang.my.emb-japan.go.jp/itpr_en/00_000313.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Visa Application, first two paragraphs on biometrics, duration and remunerative activities",
+            "exactQuote": "biometric ordinary passport compliance with ICAO standard",
+            "verificationPath": "Consulate-General of Japan in Penang > Visa Application > exemption for Malaysian nationals"
+          }
+        ]
+      }
     },
     {
       "to": {

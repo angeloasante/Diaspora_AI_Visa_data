@@ -4287,7 +4287,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "15 days visa-free stay"
+        "notes": "The short-stay exemption for Thai nationals visiting Japan applies only with an ICAO-compliant ePassport, for a visit of up to 15 days. Travellers without the qualifying passport or planning a longer stay need a visa in advance."
       },
       "documents": {
         "passport": {
@@ -4316,7 +4316,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:56.894784"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Asia > Thailand, stay periods and Note 2",
+        "exactQuote": "holders of ePassport in compliance with ICAO standards",
+        "verificationPath": "Japan MOFA > Visa > Visa Exemption Arrangements > Exemption of Visa (Short-Term Stay) > Asia > Thailand, stay periods and Note 2",
+        "confidence": "verified",
+        "notes": "Scoped to ordinary-passport eligibility and stay under the Japanese short-stay waiver. The pre-existing document, transit and risk fields were not reverified.",
+        "supportingSources": [
+          {
+            "url": "https://www.th.emb-japan.go.jp/itpr_en/visaindex.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Section 7, Visa exemption for Thai nationals, items (1) and (2)",
+            "exactQuote": "Temporary visitor within 15 days",
+            "verificationPath": "Embassy of Japan in Thailand > Consular Affairs > 7. Visa exemption for Thai nationals"
+          }
+        ]
+      }
     },
     {
       "to": {
