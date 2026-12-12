@@ -9170,13 +9170,13 @@
       "visa": {
         "required": false,
         "policy": "visa_free",
-        "type": null,
-        "freeDays": 10,
-        "maxStay": null,
+        "type": "Mutual visa exemption",
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "10 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "Since 1 June 2025, valid ordinary passport holders may visit visa-free for up to 30 days per stay, with a total of 90 days in any 180-day period. A shorter remaining allowance limits the next stay. Uzbekistan counts the date of arrival as day one. Obtain the appropriate visa in advance for longer stays, settlement, work, study, journalism or other activities requiring prior approval."
       },
       "documents": {
         "passport": {
@@ -9196,8 +9196,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The bilateral exemption covers transit under the same per-stay and cumulative limits."
       },
       "meta": {
         "riskLevel": "medium",
@@ -9205,7 +9205,25 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.993545"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://uz.china-embassy.gov.cn/chn/lsfw/lstz/202505/t20250523_11631123.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "中乌（兹别克斯坦）互免签证协定即将生效",
+        "verificationPath": "Chinese Embassy in Uzbekistan > 领事服务 > 重要通知 > 中乌（兹别克斯坦）互免签证协定即将生效 > paragraphs 1–2",
+        "exactQuote": "根据协定，持有效的中国公务、公务普通及普通护照的人员和乌兹别克斯坦普通护照的人员，在缔约另一方入境、出境或者过境，单次停留不超过30日、每180日累计停留不超过90日，免办签证。",
+        "supportingSources": [
+          {
+            "url": "https://uz.china-embassy.gov.cn/chn/lsfw/lstz/202505/t20250523_11631125.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "免签来乌问与答",
+            "verificationPath": "Chinese Embassy in Uzbekistan > 领事服务 > 重要通知 > 免签来乌问与答 > answers 2–4",
+            "exactQuote": "根据协定，入境次数不受限制。每次入境并非必须停留满30日，但请务必确保每180日内累计停留总天数不超过90日。"
+          }
+        ]
+      }
     },
     {
       "to": {
