@@ -3006,8 +3006,19 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "For Standard Visitors, the travel document must cover the full visit. Zero means no fixed extra months of validity beyond the stay. This check does not address blank pages or other visa categories.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor#check-you-meet-the-eligibility-requirements",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "confidence": "verified",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "You must have a passport or travel document to enter the UK. It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -3019,7 +3030,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For Standard Visitor travel, the passport or travel document must be valid throughout the stay. The UK does not specify an extra six months in this guidance."
       },
       "transit": {
         "visaRequired": true,
@@ -3062,7 +3073,7 @@
           }
         ]
       },
-      "lastUpdated": "2026-10-20"
+      "lastUpdated": "2026-12-12"
     },
     {
       "to": {
