@@ -2943,13 +2943,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism/short visit)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "This nationality is on the UK visitor visa-national list, subject to the published exceptions. The published base fee for a Standard Visitor visa for up to six months is GBP 135. The usual outside-UK processing time is three weeks, starting after the prescribed identity and document steps or visa application centre appointment; delays are possible. Country-specific currency checkout charges, other visa categories and other existing route fields are not reverified. A visa decision or admission is not guaranteed.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks after UKVI processing starts following identity and document steps; may take longer",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -2978,7 +2984,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:41.115554"
+      "lastUpdated": "2026-12-08",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-08",
+        "pageSection": "VN 1.1(a), visa-national list: Cameroon",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Cameroon",
+        "exactQuote": "Cameroon",
+        "confidence": "verified",
+        "notes": "Limited verification: visitor visa-national listing, published six-month visitor base fee and normal outside-UK processing time only. Existing documents, transit, eVisa, entry multiplicity and other fields remain unchanged.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-08",
+            "pageSection": "Visa fees",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-08",
+            "pageSection": "Visit visas; When your application processing time starts; When you might wait longer",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas",
+            "exactQuote": "Standard Visitor | 3 weeks",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
