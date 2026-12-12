@@ -9023,7 +9023,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Vietnam visa-free for up to 45 days. Ensure your passport is valid for at least 6 months."
+        "notes": "Under Resolution 44/NQ-CP, eligible travelers may stay visa-free for up to 45 days from entry. The waiver runs from March 15, 2025 through March 14, 2028, subject to Vietnam's entry requirements. British National (Overseas) passport holders need an appropriate visa."
       },
       "documents": {
         "passport": {
@@ -9052,7 +9052,14 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-02",
+      "source": {
+        "url": "https://vnembassy-beijing.mofa.gov.vn/web/guest/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-02",
+        "verificationPath": "Vietnam Ministry of Foreign Affairs > Visa exemption list > Notes on Resolution 44/NQ-CP",
+        "notes": "The entry guidance lists qualifying nationalities, the stay limit, and the waiver dates. Note 1 excludes British National (Overseas) passports."
+      }
     },
     {
       "to": {
