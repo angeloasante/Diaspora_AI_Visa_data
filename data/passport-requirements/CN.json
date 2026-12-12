@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 41,
+    "visa_free": 42,
     "evisa": 33,
     "visa_on_arrival": 38,
-    "visa_required": 86,
+    "visa_required": 85,
     "total": 198
   },
   "routes": [
@@ -1121,15 +1121,15 @@
         "tourism"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
+        "required": false,
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "From 11 May 2026, holders of valid ordinary PRC passports are exempt from a Brazilian visitor visa for tourism, business, transit, or artistic or sporting activities. The 2026 allowance is 30 days in total across entries, with no extension. Brazil announced reciprocal continuation through 31 December 2028. Check the applicable counting period for travel after 2026. Work and study are outside this waiver."
       },
       "documents": {
         "passport": {
@@ -1149,8 +1149,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "When transit involves entering Brazil, the ordinary-passport waiver covers it subject to the same conditions and remaining stay allowance. Connections entirely within the international transit area are governed separately."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1158,7 +1158,40 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.434098"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://aplicacao.itamaraty.gov.br/ApiConcordia/Documento/download/34167",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "Diário Oficial da União, 7 May 2026, Section 1, p. 131, Brazilian Embassy signed note No. 1, paragraph 2",
+        "exactQuote": "dispensados de visto de visita, para estadas de até 30 dias, não prorrogáveis",
+        "verificationPath": "Itamaraty > published exchange of notes on visa exemption for Chinese nationals > Nota Assinada nº 1 da Embaixada do Brasil > 2",
+        "confidence": "verified",
+        "notes": "The May instrument specifies the eligible passports, purposes and initial period. The embassy guidance describes cumulative stays and repeat entry for 2026. The later Brazil joint notice announces the extension. The 30 days must not be read as a new allowance on each entry. Other legacy document and risk fields have not been reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://br.china-embassy.gov.cn/lsfw/lqfw10/202605/t20260510_11907939.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Chinese Embassy in Brazil, ordinary passport guidance, opening paragraph and sections 1, 2 and 4",
+            "exactQuote": "可免签多次入境，累计停留最多30天，不可延期"
+          },
+          {
+            "url": "https://www.gov.br/turismo/pt-br/assuntos/noticias/extensao-da-isencao-reciproca-de-vistos-entre-brasil-e-china-nota-conjunta-mtur-mre",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Joint MTur/MRE announcement of 1 December 2026, opening paragraph on reciprocal extension",
+            "exactQuote": "por período de até 30 dias, com igual validade"
+          },
+          {
+            "url": "https://www.planalto.gov.br/ccivil_03/_ato2015-2018/2017/lei/l13445.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Brazilian Migration Law 13,445 of 2017, article 13, paragraph 3, on connections without leaving the international transit area",
+            "exactQuote": "de escala ou conexão em território nacional"
+          }
+        ]
+      }
     },
     {
       "to": {
