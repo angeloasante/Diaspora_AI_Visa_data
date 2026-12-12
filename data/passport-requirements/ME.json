@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 80,
+    "visa_free": 81,
     "evisa": 40,
     "visa_on_arrival": 34,
-    "visa_required": 44,
+    "visa_required": 43,
     "total": 198
   },
   "routes": [
@@ -4257,15 +4257,15 @@
         "tourism"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
+        "required": false,
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For nationals of Montenegro, the 90-day short-stay exemption applies only with an ICAO-compliant ePassport. Other passport holders must obtain a visa before travel."
       },
       "documents": {
         "passport": {
@@ -4294,7 +4294,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:16.982852"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "pageSection": "Short-term stay exemption table, period of stay and Note 2",
+        "verificationPath": "Ministry of Foreign Affairs of Japan > Visa > Exemption of Visa (Short-Term Stay) > Montenegro > Note 2",
+        "exactQuote": "visas are not required only for holders of ePassport in compliance with ICAO standards.",
+        "confidence": "verified",
+        "notes": "Verification covers the exemption, passport type and initial period of stay. Other document and transit fields are unchanged."
+      }
     },
     {
       "to": {

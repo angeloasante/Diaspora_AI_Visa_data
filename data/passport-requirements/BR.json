@@ -4250,7 +4250,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For nationals of Brazil, the 90-day short-stay exemption applies only with an ICAO-compliant ePassport. Other passport holders must obtain a visa before travel."
       },
       "documents": {
         "passport": {
@@ -4279,7 +4279,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:41.568732"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "pageSection": "Short-term stay exemption table, period of stay and Note 2",
+        "verificationPath": "Ministry of Foreign Affairs of Japan > Visa > Exemption of Visa (Short-Term Stay) > Brazil > Note 2",
+        "exactQuote": "visas are not required only for holders of ePassport in compliance with ICAO standards.",
+        "confidence": "verified",
+        "notes": "Verification covers the exemption, passport type and initial period of stay. Other document and transit fields are unchanged."
+      }
     },
     {
       "to": {
