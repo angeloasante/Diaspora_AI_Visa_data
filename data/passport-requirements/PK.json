@@ -2992,13 +2992,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism/short visit)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Pakistan is on the UK visa national list. Ordinary tourists need a visa before travelling unless a listed exception applies. The GBP 135 fee covers a Standard Visitor application for up to six months. Local checkout totals and optional services can differ. The overseas processing estimate starts with the eligible app submission and identity check, or the biometrics appointment at a visa application centre. Different rules apply to transit, work, long-term visas and extended medical or academic visits.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks from the start of UKVI processing outside the UK. Decisions can take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -3027,7 +3033,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:09:43.992723"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "VN 1.1(a), Pakistan",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Pakistan",
+        "exactQuote": "Pakistan",
+        "confidence": "verified",
+        "notes": "Checked the visitor visa national list, six-month application fee and usual overseas decision time only. Other route fields, including document requirements, were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Visa fees",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Visit visas, When your application processing time starts, When you might wait longer",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "Standard Visitor | 3 weeks",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
