@@ -2992,13 +2992,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism, up to 6 months)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders from Laos normally need a visa before a UK tourist visit. Check the exceptions in Appendix Visitor, including qualifying school trips from France or Germany. The fee shown is the UK base fee for the short visit. Local currency charges and optional services can vary.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks from the biometrics appointment to the decision notice for a standard application outside the UK. It can take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -3027,7 +3033,38 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:50.024087"
+      "lastUpdated": "2026-12-12",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-12",
+        "pageSection": "VN 1.1(a), item 58 (Laos)",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Laos",
+        "exactQuote": "Laos",
+        "confidence": "verified",
+        "notes": "Checked the visa-national listing, short-visit fee and standard processing time only. This review does not cover transit, other visa types or the remaining legacy flags and document requirements.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Visa fees, first row",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-12",
+            "pageSection": "Visit visas, Standard Visitor row",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas",
+            "exactQuote": "Standard Visitor | 3 weeks",
+            "confidence": "verified",
+            "notes": "See also 'When your application processing time starts' and 'When you might wait longer'. Where UKVI offers the ID Check app, its clock starts after identity verification and online submission of the application and documents."
+          }
+        ]
+      }
     },
     {
       "to": {
