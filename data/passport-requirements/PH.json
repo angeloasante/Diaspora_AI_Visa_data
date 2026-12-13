@@ -3016,13 +3016,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The fee is for an ordinary visit of up to 6 months. Longer-validity visas and extended medical or academic visits have different fees. The decision time is an estimate. Check the visa national list for exceptions.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks after online application, identity verification and document submission",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -3051,7 +3057,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:59.766702"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "pageSection": "Visa fees; How long it takes to get a decision",
+        "verificationSteps": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > first fee row and decision time",
+        "exactQuote": "Standard Visitor visa | £135 | 6 months",
+        "confidence": "verified",
+        "additionalSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "pageSection": "VN 1.1(a)",
+            "verificationSteps": "Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Philippines",
+            "exactQuote": "Philippines",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
