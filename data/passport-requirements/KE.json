@@ -1424,13 +1424,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (temporary resident visa, tourism)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Canada lists Kenya among the visa-required countries for ordinary visits. The individual visitor visa application fee is CAD 100 for either single or multiple entry. IRCC determines which visa it issues. An individual who must pay for biometrics pays a separate CAD 85. Check current exemptions before adding this amount.",
+        "cost": {
+          "amount": 100,
+          "currency": "CAD"
+        },
+        "processingDays": "Check IRCC for current estimates. Processing times vary and exclude time spent giving biometrics.",
+        "applicationUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html"
       },
       "documents": {
         "passport": {
@@ -1459,7 +1465,46 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:03:58.816512"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "pageSection": "Travellers who need a visa – Kenya",
+        "verificationPath": "Canada.ca > What you need to enter Canada > Travellers who need a visa > Visa-required countries or territories > Kenya",
+        "exactQuote": "Kenya",
+        "confidence": "verified",
+        "notes": "Checked ordinary tourist visa classification, per-person application fee, conditional biometrics fee and processing guidance. Existing passport, document, transit and entry-count fields are outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "pageSection": "Temporary residence – Visitor visa, per person",
+            "verificationPath": "IRCC > Fee list > Temporary residence > Visitor visa (including super visa) or extend your stay in Canada > Visitor visa - per person",
+            "exactQuote": "100.00",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "pageSection": "Biometrics – per individual",
+            "verificationPath": "IRCC > Fee list > Biometrics > Biometrics – per individual",
+            "exactQuote": "85.00",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "pageSection": "Processing times",
+            "verificationPath": "Canada.ca > Visitor visa (temporary resident visa) > Processing times",
+            "exactQuote": "Processing times will vary",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
