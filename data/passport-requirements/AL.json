@@ -2936,13 +2936,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism/short visit)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders normally need a visa before travel for UK tourism. See the exceptions in the Visitor Visa National List. The GBP fee is per applicant for the standard option covering up to six months. It excludes longer-validity visas, currency conversion and optional services.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks once UKVI starts processing an application made outside the UK. The clock starts after online identity verification and submission of the application and documents, or at the biometric appointment. A decision can take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -2971,7 +2977,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:15.565882"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "confidence": "verified",
+        "pageSection": "VN 1.1(a)",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Albania",
+        "exactQuote": "Albania",
+        "notes": "Verified the ordinary tourist visa category, published base fee and usual time for an overseas decision. Other travel purposes and existing document fields were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "confidence": "verified",
+            "pageSection": "Visa fees",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees > Standard Visitor visa",
+            "exactQuote": "£135"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-13",
+            "confidence": "verified",
+            "pageSection": "Visit visas, processing start and possible delays",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "3 weeks"
+          }
+        ]
+      }
     },
     {
       "to": {
