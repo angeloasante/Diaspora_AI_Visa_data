@@ -7694,15 +7694,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Singapore entry visa (e-Visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders need an entry visa before travelling to Singapore for a social or business visit. ICA lists a letter of introduction (Form V39A) among the required documents. Diplomatic, official and service passports are exempt."
       },
       "documents": {
         "passport": {
@@ -7727,11 +7727,20 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-13",
+        "source": "Singapore Immigration & Checkpoints Authority (ICA)"
       },
-      "lastUpdated": "2026-01-19T04:15:45.498576"
+      "lastUpdated": "2026-12-13",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/bangladesh",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-13",
+        "pageSection": "Overview, Documents Required, Procedure and Collection",
+        "verificationPath": "ICA > Entering Singapore > Visa Guidelines > Countries and Places that Require a Visa > Bangladesh",
+        "exactQuote": "You will need a visa to enter Singapore",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
