@@ -3511,7 +3511,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -3519,7 +3519,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Nationals of Iran need a valid Hong Kong visa for a visit or airside transit unless covered by a separate document exemption under Part I of the Immigration Department's rules."
       },
       "documents": {
         "passport": {
@@ -3539,8 +3539,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": true,
+        "notes": "Remaining in the airport transit area does not waive the visa requirement. Part I exemptions still apply."
       },
       "meta": {
         "riskLevel": "medium",
@@ -3548,7 +3548,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:26.292339"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "pageSection": "Part I, paragraph 3 and Part II, paragraph 12, row 93 (Iran) and remark *",
+        "verificationPath": "Immigration Department > Visit Visa / Entry Permit Requirements > Part II > Iran (row 93) > Visa Required* > Remarks (*)",
+        "exactQuote": "including those who are in transit and remain on the airside",
+        "confidence": "verified",
+        "notes": "The Iran row carries an asterisk. The rule covers both visits and airside transit. Other document requirements were not rechecked."
+      }
     },
     {
       "to": {
