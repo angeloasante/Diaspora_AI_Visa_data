@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 27,
   "unlocks": [
     {
       "country": "CW",
@@ -487,6 +487,160 @@
       },
       "additionalRequirements": "Arrive and depart by air, stay airside, and hold the documents required at the onward destination. Airside transit to Ireland or elsewhere in the Common Travel Area is unavailable.",
       "notes": "This limited route is for ADS group tourism visas. A general short-stay Schengen visa is insufficient for this exemption."
+    },
+    {
+      "country": "GP",
+      "countryName": "Guadeloupe",
+      "region": "caribbean",
+      "eligibleNationalities": [
+        "BH",
+        "CN",
+        "ID",
+        "IN",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "TH",
+        "ZA"
+      ],
+      "conditions": "Ordinary passport holders from Bahrain, China, India, Indonesia, Kuwait, Oman, Qatar, Saudi Arabia, South Africa and Thailand must present a passport bearing a valid multiple-entry Schengen visa issued by a French consular authority with an original validity of 6 months to 5 years.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "Short visits only. The limit is 90 days in any 180 days across the territory defined in Annex II, section 1, subject to more favourable agreements. It does not reset on arrival at another destination. A visa issued by another Schengen state does not qualify under this rule.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "verificationPath": "Arrêté du 26 juillet 2011 > Annexe II > 1 > opening paragraph and country rows (including Thaïlande and Afrique du Sud)",
+        "exactQuote": "visa à entrées multiples dont la durée de validité est comprise entre six mois et cinq ans, délivré par une autorité consulaire française"
+      },
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "country": "GF",
+      "countryName": "French Guiana",
+      "region": "south_america",
+      "eligibleNationalities": [
+        "BH",
+        "CN",
+        "ID",
+        "IN",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "TH",
+        "ZA"
+      ],
+      "conditions": "Ordinary passport holders from Bahrain, China, India, Indonesia, Kuwait, Oman, Qatar, Saudi Arabia, South Africa and Thailand must present a passport bearing a valid multiple-entry Schengen visa issued by a French consular authority with an original validity of 6 months to 5 years.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "Short visits only. The limit is 90 days in any 180 days across the territory defined in Annex II, section 1, subject to more favourable agreements. It does not reset on arrival at another destination. A visa issued by another Schengen state does not qualify under this rule.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "verificationPath": "Arrêté du 26 juillet 2011 > Annexe II > 1 > opening paragraph and country rows (including Thaïlande and Afrique du Sud)",
+        "exactQuote": "visa à entrées multiples dont la durée de validité est comprise entre six mois et cinq ans, délivré par une autorité consulaire française"
+      },
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "country": "MQ",
+      "countryName": "Martinique",
+      "region": "caribbean",
+      "eligibleNationalities": [
+        "BH",
+        "CN",
+        "ID",
+        "IN",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "TH",
+        "ZA"
+      ],
+      "conditions": "Ordinary passport holders from Bahrain, China, India, Indonesia, Kuwait, Oman, Qatar, Saudi Arabia, South Africa and Thailand must present a passport bearing a valid multiple-entry Schengen visa issued by a French consular authority with an original validity of 6 months to 5 years.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "Short visits only. The limit is 90 days in any 180 days across the territory defined in Annex II, section 1, subject to more favourable agreements. It does not reset on arrival at another destination. A visa issued by another Schengen state does not qualify under this rule.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "verificationPath": "Arrêté du 26 juillet 2011 > Annexe II > 1 > opening paragraph and country rows (including Thaïlande and Afrique du Sud)",
+        "exactQuote": "visa à entrées multiples dont la durée de validité est comprise entre six mois et cinq ans, délivré par une autorité consulaire française"
+      },
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "country": "RE",
+      "countryName": "Réunion",
+      "region": "africa",
+      "eligibleNationalities": [
+        "BH",
+        "CN",
+        "ID",
+        "IN",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "TH"
+      ],
+      "conditions": "Ordinary passport holders from Bahrain, China, India, Indonesia, Kuwait, Oman, Qatar, Saudi Arabia and Thailand must present a passport bearing a valid multiple-entry Schengen visa issued by a French consular authority with an original validity of 6 months to 5 years.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "Short visits only. The limit is 90 days in any 180 days across the territory defined in Annex II, section 1, subject to more favourable agreements. It does not reset on arrival at another destination. A visa issued by another Schengen state does not qualify under this rule. South African passport holders have a separate exemption for Réunion regardless of visa possession.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "verificationPath": "Arrêté du 26 juillet 2011 > Annexe II > 1 > opening paragraph and country rows (including Thaïlande and Afrique du Sud)",
+        "exactQuote": "visa à entrées multiples dont la durée de validité est comprise entre six mois et cinq ans, délivré par une autorité consulaire française"
+      },
+      "lastUpdated": "2026-12-14"
+    },
+    {
+      "country": "PM",
+      "countryName": "Saint Pierre and Miquelon",
+      "region": "north_america",
+      "eligibleNationalities": [
+        "BH",
+        "CN",
+        "ID",
+        "IN",
+        "KW",
+        "OM",
+        "QA",
+        "SA",
+        "TH",
+        "ZA"
+      ],
+      "conditions": "Ordinary passport holders from Bahrain, China, India, Indonesia, Kuwait, Oman, Qatar, Saudi Arabia, South Africa and Thailand must present a passport bearing a valid multiple-entry Schengen visa issued by a French consular authority with an original validity of 6 months to 5 years.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "Short visits only. The limit is 90 days in any 180 days across the territory defined in Annex II, section 1, subject to more favourable agreements. It does not reset on arrival at another destination. A visa issued by another Schengen state does not qualify under this rule.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759462",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "verificationPath": "Arrêté du 26 juillet 2011 > Annexe II > 1 > opening paragraph and country rows (including Thaïlande and Afrique du Sud)",
+        "exactQuote": "visa à entrées multiples dont la durée de validité est comprise entre six mois et cinq ans, délivré par une autorité consulaire française"
+      },
+      "lastUpdated": "2026-12-14"
     }
   ]
 }
