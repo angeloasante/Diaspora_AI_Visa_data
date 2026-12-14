@@ -3536,12 +3536,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 30,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Saudi Arabian nationals can visit Hong Kong visa-free for up to 90 days."
       },
       "documents": {
         "passport": {
@@ -3570,7 +3570,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:09:42.651982"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "pageSection": "Part II, HKSAR visa requirements table, row 166",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part II, HKSAR visa requirements table, row 166 > Saudi Arabia",
+        "exactQuote": "SAUDI ARABIA 90 Days",
+        "notes": "Verification covers the visitor waiver and its duration, not transit or other admission requirements."
+      }
     },
     {
       "to": {
