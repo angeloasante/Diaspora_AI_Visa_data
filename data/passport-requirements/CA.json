@@ -3515,11 +3515,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For a regular Canadian passport, tourist visits are visa-free for up to 90 days. The passport must remain valid for at least one month after planned departure from Hong Kong."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 1,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -3544,7 +3544,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/hong-kong",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "pageSection": "Entry and exit requirements > Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Hong Kong > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "at least 1 month beyond the date you expect to leave Hong Kong",
+        "confidence": "verified",
+        "notes": "Validity for regular Canadian passports only. The existing 90-day limit is listed in Hong Kong Immigration Department Part II, row 39. Other document fields were not rechecked."
+      }
     },
     {
       "to": {

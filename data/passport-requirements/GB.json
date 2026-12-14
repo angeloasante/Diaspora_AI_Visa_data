@@ -3320,11 +3320,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Hong Kong visa-free for up to 180 days. Ensure your passport is valid for at least 6 months."
+        "notes": "For a full British citizen passport, visa-free visits are limited to 180 days. The passport must remain valid for at least one month after planned departure from Hong Kong."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 1,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -3349,7 +3349,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/hong-kong/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "pageSection": "Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Hong Kong > Entry requirements > Passport validity requirements",
+        "exactQuote": "at least one month after the date you plan to leave Hong Kong",
+        "confidence": "verified",
+        "notes": "Validity for full British citizen passports only. The existing 180-day limit is listed in Hong Kong Immigration Department Part II, row 28. Other document fields were not rechecked."
+      }
     },
     {
       "to": {
