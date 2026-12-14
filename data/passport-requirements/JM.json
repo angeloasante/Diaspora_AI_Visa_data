@@ -3930,15 +3930,21 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "e-Tourist Visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For eligible ordinary passport holders from Jamaica traveling for tourism, India lists a zero government fee for the 30-day e-Tourist Visa in both seasons and for the one-year and five-year options. Unless separately exempt, obtain approval before travel. The 30-day validity starts on first arrival. Follow the entry dates on the grant.",
+        "processingDays": "Apply at least 4 days before arrival. The official FAQ gives no fixed decision time.",
+        "cost": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "applicationUrl": "https://indianvisaonline.gov.in/evisa/"
       },
       "documents": {
         "passport": {
@@ -3946,8 +3952,8 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -3955,7 +3961,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For an e-Visa, have a return or onward ticket and sufficient funds for the stay. The passport should have six months of validity at application and two blank pages."
       },
       "transit": {
         "visaRequired": null,
@@ -3967,7 +3973,35 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:08.295906"
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "pageSection": "Country/territory fee table in USD, row 75 (Jamaica). Both 30-day seasons, one year and five years.",
+        "verificationPath": "Indian Visa Online > e-Visa > e-Tourist Visa fee schedule > Jamaica, row 75",
+        "exactQuote": "Jamaica | 00 | 00 | 00 | 00",
+        "confidence": "verified",
+        "notes": "Table cells are separated by vertical bars. The zero amount is the published e-Tourist Visa fee only. Application timing is distinct from processing duration. Transit, risk, health and insurance fields were not rechecked.",
+        "supportingSources": [
+          {
+            "url": "https://indianvisaonline.gov.in/evisa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "confidence": "verified",
+            "pageSection": "Eligibility and FAQ Q5, Q7 and Q9",
+            "verificationPath": "Indian Visa Online > e-Visa > Eligibility, then Frequently Asked Questions > application timing, decision notification and validity",
+            "exactQuote": "minimum 4 days in advance"
+          },
+          {
+            "url": "https://www.indianvisaonline.gov.in/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "confidence": "verified",
+            "verificationPath": "Indian Visa Online > entry documents and exemptions for foreign nationals"
+          }
+        ]
+      }
     },
     {
       "to": {
