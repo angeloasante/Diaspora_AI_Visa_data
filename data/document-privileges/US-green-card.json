@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 34,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,82 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A valid US Permanent Resident Card (Form I-551) guaranteeing readmission to the United States can exempt a traveler who would otherwise need an airport transit visa for an airside connection in Germany. Arrive from outside the Schengen area and fly from the same airport to a destination outside the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "stayDeadline": "Only while awaiting the onward flight in the international transit area.",
+      "additionalRequirements": "Confirm the airside transfer with the airline. Frankfurt, Munich, Hamburg, Düsseldorf and Berlin Brandenburg have international transit areas. Check operating hours. Düsseldorf requires advance arrangements by the carrier with the Federal Police.",
+      "notes": "This exemption grants no entry into Germany. If collecting bags, checking in again or connecting through a second Schengen airport requires border clearance, check Schengen entry rules separately.",
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://www.auswaertiges-amt.de/en/visa-service/buergerservice/faq/33-transit-606710",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "confidence": "verified",
+        "pageSection": "Exemptions from the airport transit visa",
+        "verificationPath": "Federal Foreign Office > Visa service > FAQ > Transit at a German airport > exemptions, second bullet",
+        "exactQuote": "holders of certain national residence permits"
+      },
+      "additionalSources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240611#page=56",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-15",
+          "confidence": "verified",
+          "verificationPath": "EUR-Lex > Visa Code > Annex V > United States of America, Form I-551"
+        },
+        {
+          "url": "https://uk.diplo.de/uk-en/02/airport-transit-visas-2442170",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-15",
+          "confidence": "verified",
+          "verificationPath": "German Missions in the United Kingdom > Airport transit visas > Annex V exemption and five airports with international transit areas"
+        }
+      ]
+    },
+    {
+      "country": "FR",
+      "countryName": "France",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A valid US Permanent Resident Card (Form I-551) guaranteeing readmission to the United States can exempt a traveler who would otherwise need an airport transit visa for an airside connection in metropolitan France. Arrive from outside the Schengen area and fly from the same airport to a destination outside the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "stayDeadline": "Only while awaiting the onward flight in the international transit area.",
+      "additionalRequirements": "Stay in the international zone throughout the connection. Check that the zone remains open for the entire layover, especially overnight.",
+      "notes": "This exemption grants no entry into France. A change of airports, an overnight closure requiring exit or a second Schengen stop requires a separate assessment of entry requirements.",
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://www.france-visas.gouv.fr/en/visa-de-transit-aeroportuaire",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "confidence": "verified",
+        "pageSection": "Section 1, exemptions for airport transit in metropolitan France",
+        "verificationPath": "France-Visas > Airport Transit > 1/ metropolitan France > residence permit exemptions",
+        "exactQuote": "residence permit guaranteeing the right of return"
+      },
+      "additionalSources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240611#page=56",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-15",
+          "confidence": "verified",
+          "verificationPath": "EUR-Lex > Visa Code > Annex V > United States of America, Form I-551"
+        }
+      ]
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 6
   }
 }
