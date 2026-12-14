@@ -3481,7 +3481,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "14 days visa-free stay"
+        "notes": "Only holders of Albanian biometric passports qualify for a visa-free visit of up to 14 days. A non-biometric Albanian passport requires a visa for a visit."
       },
       "documents": {
         "passport": {
@@ -3498,7 +3498,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A biometric Albanian passport is required for the visitor waiver."
       },
       "transit": {
         "visaRequired": null,
@@ -3510,7 +3510,18 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:15.190299"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "pageSection": "Part II, HKSAR visa requirements table, rows 2 and 3",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part II, HKSAR visa requirements table, rows 2 and 3 > Albania",
+        "exactQuote": "ALBANIA (holders of Albanian biometric passports only) 14 Days",
+        "supportingQuote": "ALBANIA (holders of Albanian non-biometric passports) - Visa Required",
+        "notes": "Verification covers the visitor waiver and its duration, not transit or other admission requirements."
+      }
     },
     {
       "to": {

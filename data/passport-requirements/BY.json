@@ -3476,12 +3476,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 14,
+        "freeDays": 30,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "14 days visa-free stay"
+        "notes": "Belarusian nationals can visit Hong Kong visa-free for up to 30 days."
       },
       "documents": {
         "passport": {
@@ -3510,7 +3510,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:13.441549"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "pageSection": "Part II, HKSAR visa requirements table, row 18",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part II, HKSAR visa requirements table, row 18 > Belarus",
+        "exactQuote": "BELARUS 30 Days",
+        "notes": "Verification covers the visitor waiver and its duration, not transit or other admission requirements."
+      }
     },
     {
       "to": {
