@@ -7,11 +7,12 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 119,
+    "visa_free": 118,
     "evisa": 28,
     "visa_on_arrival": 34,
     "visa_required": 17,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -2935,19 +2936,29 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 180,
+        "policy": "eta",
+        "type": "Electronic Travel Authorisation (ETA)",
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "For tourist visits by nationals of Estonia using an ordinary passport, obtain an ETA before travel unless exempt. Existing UK entry clearance or permission to enter or stay is one exemption. An ETA permits multiple journeys on the same passport to seek entry for up to six months per visit. It does not guarantee admission."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-14",
+            "confidence": "verified",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "You must have a passport or travel document to enter the UK. It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2959,7 +2970,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must be valid throughout the visit. Zero means no fixed additional months of validity."
       },
       "transit": {
         "visaRequired": null,
@@ -2971,7 +2982,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:07.109591"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "pageSection": "ETANL 1.1(d), travel on or after 2 April 2025",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix ETA National List > ETANL 1.1(d) > Estonia",
+        "exactQuote": "Estonia",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-electronic-travel-authorisation",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-14",
+            "confidence": "verified",
+            "pageSection": "Introduction; multiple journeys and passport used for travel",
+            "verificationPath": "GOV.UK > Immigration Rules > Appendix Electronic Travel Authorisation > opening paragraphs and ETA 4.2 to 4.3",
+            "exactQuote": "An Electronic Travel Authorisation (ETA) is required by specified nationals in advance of travel to the UK."
+          }
+        ],
+        "notes": "Covers ordinary tourist visits by nationals of Estonia only. The existing transit and blank-page fields were not verified."
+      }
     },
     {
       "to": {
