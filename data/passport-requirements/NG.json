@@ -3690,7 +3690,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "notes": "Nationals of Nigeria need a valid Hong Kong visa for a visit or airside transit unless covered by a separate document exemption under Part I of the Immigration Department's rules."
       },
       "documents": {
         "passport": {
@@ -3710,8 +3710,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": "Transit usually permitted. Check specific requirements."
+        "visaRequired": true,
+        "notes": "Remaining in the airport transit area does not waive the visa requirement. Part I exemptions still apply."
       },
       "meta": {
         "riskLevel": "medium",
@@ -3719,7 +3719,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:40.953"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "pageSection": "Part I, paragraph 3 and Part II, paragraph 12, row 143 (Nigeria) and remark *",
+        "verificationPath": "Immigration Department > Visit Visa / Entry Permit Requirements > Part II > Nigeria (row 143) > Visa Required* > Remarks (*)",
+        "exactQuote": "including those who are in transit and remain on the airside",
+        "confidence": "verified",
+        "notes": "The Nigeria row carries an asterisk. The rule covers both visits and airside transit. Other document requirements were not rechecked. The previous 3-7 business day estimate conflicts with the normal four-week processing time after receipt of all required documents. See Visit/Transit > Processing Time at https://www.immd.gov.hk/eng/services/visas/visit_transit.html"
+      }
     },
     {
       "to": {
