@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 14,
   "unlocks": [
     {
       "country": "KR",
@@ -332,6 +332,42 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for Canada, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from Canada. On a reasonable journey from Canada, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "CL",
+      "countryName": "Chile",
+      "region": "south_america",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "CN"
+      ],
+      "conditions": "Nationals of the People's Republic of China holding a Canadian visa with at least six months of remaining validity may visit Chile as tourists for up to 90 days without a Chilean visa. Transit visas are excluded.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "This tourist exemption does not permit paid work in Chile.",
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://www.chile.gob.cl/beijing/noticias/visa-de-estados-unidos-o-canada",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "confidence": "verified",
+        "authority": "Chilean Consular Section in Beijing",
+        "verificationPath": "Chile en el Exterior > Beijing > Noticias > Visa de Estados Unidos o Canadá > paragraph beginning with the nationality requirement",
+        "exactQuote": "cualquier visa otorgada por Canadá o EE.UU",
+        "supportingQuote": "la permanencia máxima son 90 días"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.consulado.gob.cl/consulados/site/docs/20190220/20190220161313/cuadro_de_visas_corregido060326.pdf#page=5",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-14",
+          "confidence": "verified",
+          "authority": "Ministry of Foreign Affairs of Chile",
+          "verificationPath": "Consulado.gob.cl > Cuadro de Visas y Aranceles de Chile > Revisa el cuadro de visas y aranceles > China, República Popular (row 39) > note [6] on page 5",
+          "exactQuote": "todos los tipos excepto Visa C o tránsito"
+        }
+      ]
     }
   ]
 }
