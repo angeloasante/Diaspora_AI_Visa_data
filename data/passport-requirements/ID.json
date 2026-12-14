@@ -6892,7 +6892,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -6901,7 +6901,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For an ordinary visa-free visit under Executive Order No. 408, carry a return ticket to the country of origin or a ticket onward to the next country."
       },
       "transit": {
         "visaRequired": null,
@@ -6913,7 +6913,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:58.768362"
+      "lastUpdated": "2026-12-14",
+      "source": {
+        "url": "https://evisa.gov.ph/page/policy",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-14",
+        "pageSection": "Free to enter the Philippines without Visa",
+        "verificationPath": "eVisaPH > Visa Policy > Free to enter the Philippines without Visa > read the ticket requirement above the 30-day list and find Indonesia",
+        "exactQuote": "Indonesia",
+        "notes": "Verified the ordinary visa-free visitor listing and the return or onward ticket requirement only. Other entry categories and transit are outside this check."
+      }
     },
     {
       "to": {
