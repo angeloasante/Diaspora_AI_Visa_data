@@ -1424,13 +1424,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (temporary resident visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "IRCC charges CAD 100 per person for a visitor visa application. The same fee applies whether IRCC issues a single-entry or multiple-entry visa. An individual biometrics fee of CAD 85 is separate and applies only when required.",
+        "cost": {
+          "amount": 100,
+          "currency": "CAD"
+        },
+        "processingDays": "IRCC estimates vary by country and exclude the time needed to give biometrics.",
+        "applicationUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html"
       },
       "documents": {
         "passport": {
@@ -1459,7 +1465,55 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:28.919018"
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "pageSection": "Travellers who need a visa > Visa-required countries or territories > Algeria",
+        "verificationPath": "Canada.ca > What you need to enter Canada > Travellers who need a visa > Visa-required countries or territories > Algeria",
+        "exactQuote": "Algeria",
+        "confidence": "verified",
+        "notes": "Checked the listing for Algeria, the visitor application page, individual fees and processing guidance. Exemptions, document and transit rules and the number of entries on any visa are outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "pageSection": "Visitor visa - per person (CAD)",
+            "verificationPath": "IRCC > Fee list > Temporary residence > Visitor visa (including super visa) or extend your stay in Canada > Visitor visa - per person",
+            "exactQuote": "100.00",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "pageSection": "Biometrics – per individual (CAD)",
+            "verificationPath": "IRCC > Fee list > Other applications and services > Biometrics > Biometrics – per individual",
+            "exactQuote": "85.00",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/apply-visitor-visa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "pageSection": "Total fees > Biometrics fee. See also Give your biometrics after you apply (if applicable).",
+            "verificationPath": "Canada.ca > How to apply for a visitor visa > Pay your fees > Total fees > Biometrics fee",
+            "exactQuote": "Individual: $85",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "pageSection": "Processing times",
+            "verificationPath": "Canada.ca > Visitor visa (temporary resident visa) > Processing times",
+            "exactQuote": "Varies by country",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
