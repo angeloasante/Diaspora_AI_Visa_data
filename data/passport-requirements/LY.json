@@ -3566,7 +3566,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -3574,7 +3574,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders need a visa before traveling to Hong Kong unless covered by a document exemption in Part I of the Immigration Department guidance. The table marks this requirement for all nationals."
       },
       "documents": {
         "passport": {
@@ -3594,8 +3594,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": true,
+        "notes": "A traveler using only an ordinary passport from Libya needs a Hong Kong visa even for an airside connection without passing through immigration. The separate Part I document exemptions still apply."
       },
       "meta": {
         "riskLevel": "medium",
@@ -3603,7 +3603,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:29.956967"
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "confidence": "verified",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part I, paragraph 3 > Part II, paragraphs 11 and 12 > row 113 (LIBYA) > Remarks, symbol *",
+        "notes": "Covers the visit and airside transit visa requirements. Other route details were not reverified."
+      }
     },
     {
       "to": {
