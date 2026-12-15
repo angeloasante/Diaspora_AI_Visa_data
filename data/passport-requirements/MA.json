@@ -7739,7 +7739,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -7747,7 +7747,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary Moroccan passport holders need a visa to enter Singapore. Diplomatic passports are exempt."
       },
       "documents": {
         "passport": {
@@ -7776,7 +7776,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:27.636539"
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/morocco",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "pageSection": "Overview",
+        "verificationPath": "ICA > Visa Guidelines > Countries and Places that Require a Visa > Morocco > Overview",
+        "exactQuote": "You will need a visa to enter Singapore",
+        "confidence": "verified",
+        "notes": "Covers entry on an ordinary passport. Transit and stay duration were outside the check."
+      }
     },
     {
       "to": {
