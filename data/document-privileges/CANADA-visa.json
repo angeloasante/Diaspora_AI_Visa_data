@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 14,
   "unlocks": [
     {
       "country": "KR",
@@ -190,6 +190,25 @@
       },
       "notes": "Tourism only. The stay cannot be extended or converted to another admission category. This entry covers Indian nationals only.",
       "lastUpdated": "2026-11-10"
+    },
+    {
+      "country": "UY",
+      "countryName": "Uruguay",
+      "region": "south_america",
+      "conditions": "Indian nationals traveling on an ordinary Indian passport with an electronic chip and holding a current, valid multiple-entry Canadian visa may visit without a Uruguayan consular visa. This provision covers temporary visits for tourism, business or attendance at domestic or international congresses, conventions or seminars.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "First entry must be through Carrasco International Airport, Laguna del Sauce International Airport, the Port of Montevideo or the Port of Colonia del Sacramento.",
+      "notes": "Effective 1 November 2026. The initial stay may be renewed for up to 90 additional days. This exemption does not cover residence, study or employment. Those purposes require the appropriate Uruguayan consular visa.",
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://medios.presidencia.gub.uy/legal/2026/resoluciones/11/mrree_501.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "confidence": "verified",
+        "verificationPath": "Presidencia del Uruguay > Normativa > Resolución S/N/026 (6 November 2026, ciudadanos indios) > Ver resolución > page 2, RESUELVE, paragraphs 1–4"
+      }
     },
     {
       "country": "OM",
