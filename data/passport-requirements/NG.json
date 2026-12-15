@@ -525,7 +525,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "notes": "Electronic visa (e-Visa) required. Apply online before travel. For the Visitor visa (subclass 600) Tourist stream applied for outside Australia, use the Home Affairs processing time guide. It reflects recent decisions and cannot predict the outcome date for an individual application."
       },
       "documents": {
         "passport": {
@@ -554,7 +554,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:40.952"
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "pageSection": "Overview > Processing times",
+        "verificationPath": "Home Affairs > Visas > Visitor visa (subclass 600) > Tourist stream (apply outside Australia) > Overview > Processing times",
+        "exactQuote": "It is a guide only and not specific to your application.",
+        "confidence": "verified",
+        "notes": "Only the estimated processing time for offshore Tourist stream applications was checked. Existing visa classifications, document requirements and other streams are outside the scope of this correction."
+      }
     },
     {
       "to": {
