@@ -2943,13 +2943,19 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The GBP 135 base fee covers a Standard Visitor visa for a visit of up to 6 months. It excludes long-term visitor visas. The visa national list sets out exceptions.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks for a decision outside the UK after the visa application centre appointment. Additional checks can take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
@@ -2978,7 +2984,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:06.889696"
+      "lastUpdated": "2026-12-15",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-15",
+        "pageSection": "VN 1.1(a) > Cuba",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Cuba",
+        "exactQuote": "Cuba",
+        "confidence": "verified",
+        "notes": "Checked the listing for Cuba, short-visit application link, GBP fee and usual decision time only. Local payment amounts, document and transit rules and other route fields were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "pageSection": "Visa fees > Standard Visitor visa > Fee (maximum stay of 6 months)",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees > Standard Visitor visa",
+            "exactQuote": "£135",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-15",
+            "pageSection": "Visit visas > Standard Visitor. See also When your application processing time starts and When you might wait longer.",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "3 weeks",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
