@@ -16,7 +16,7 @@
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 28,
+  "totalUnlocked": 29,
   "unlocks": [
     {
       "country": "KR",
@@ -639,6 +639,28 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission. The carrier guidance excludes U.S. B1/B2 visas for Syrian passport holders.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for the United States, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from the United States. On a reasonable journey from the United States, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "ST",
+      "countryName": "São Tomé and Príncipe",
+      "region": "africa",
+      "accessType": "visa_free",
+      "conditions": "Travelers who would otherwise need a visa may visit for up to 15 days with a valid US visa and a passport valid for more than three months. Both conditions must be met.",
+      "maxStayDays": 15,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry a round-trip ticket and proof of funds of €100 per day.",
+      "notes": "For a longer stay, check visa requirements with a São Tomé and Príncipe embassy or consulate before traveling.",
+      "lastUpdated": "2026-12-16",
+      "source": {
+        "url": "https://turismo.gov.st/fr/guide-pratique/informations-utiles",
+        "authority": "São Tomé and Príncipe tourism authority",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-16",
+        "confidence": "verified",
+        "verificationPath": "Guide pratique > Informations utiles > Visas et immigration > Exemption de visa > cumulative conditions for citizens of other countries",
+        "exactQuote": "un visa Schengen ou des États-Unis d'Amérique (USA)."
+      }
     }
   ]
 }

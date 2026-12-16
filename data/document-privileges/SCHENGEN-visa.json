@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "CW",
@@ -487,6 +487,28 @@
       },
       "additionalRequirements": "Arrive and depart by air, stay airside, and hold the documents required at the onward destination. Airside transit to Ireland or elsewhere in the Common Travel Area is unavailable.",
       "notes": "This limited route is for ADS group tourism visas. A general short-stay Schengen visa is insufficient for this exemption."
+    },
+    {
+      "country": "ST",
+      "countryName": "São Tomé and Príncipe",
+      "region": "africa",
+      "accessType": "visa_free",
+      "conditions": "Travelers who would otherwise need a visa may visit for up to 15 days with a valid Schengen visa and a passport valid for more than three months. Both conditions must be met.",
+      "maxStayDays": 15,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry a round-trip ticket and proof of funds of €100 per day.",
+      "notes": "For a longer stay, check visa requirements with a São Tomé and Príncipe embassy or consulate before traveling.",
+      "lastUpdated": "2026-12-16",
+      "source": {
+        "url": "https://turismo.gov.st/fr/guide-pratique/informations-utiles",
+        "authority": "São Tomé and Príncipe tourism authority",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-16",
+        "confidence": "verified",
+        "verificationPath": "Guide pratique > Informations utiles > Visas et immigration > Exemption de visa > cumulative conditions for citizens of other countries",
+        "exactQuote": "Posséder un visa Schengen"
+      }
     }
   ]
 }
