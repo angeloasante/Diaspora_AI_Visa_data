@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,29 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "BE",
+      "countryName": "Belgium",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid Canadian permanent resident card exempts an otherwise affected traveler from the Belgian airport transit visa requirement for an airside connection to a non-Schengen destination at a single Schengen airport.",
+      "stayDeadline": "For the airside connection only",
+      "additionalRequirements": "Confirm with the airline that the entire transfer stays in the international zone. Changing terminals or collecting baggage may require crossing the border.",
+      "notes": "This exemption grants no entry into Belgium. If the route requires border control or includes a second Schengen airport, check the regular Schengen entry rules.",
+      "source": {
+        "url": "https://canada.diplomatie.belgium.be/en/visa/visa-belgium",
+        "authority": "Belgian Foreign Affairs in Canada",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-16",
+        "verificationPath": "Visa for Belgium > Do I need an Airport Transit Visa? > second exemption",
+        "exactQuote": "Permanent residents of Canada traveling with a valid Permanent resident card"
+      },
+      "lastUpdated": "2026-12-16"
     }
   ]
 }
