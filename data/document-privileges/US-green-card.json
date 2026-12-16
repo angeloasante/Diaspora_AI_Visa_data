@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,34 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "BE",
+      "countryName": "Belgium",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid US Permanent Resident Card exempts an otherwise affected traveler from the Belgian airport transit visa requirement for an airside connection to a non-Schengen destination at a single Schengen airport.",
+      "stayDeadline": "For the airside connection only",
+      "additionalRequirements": "Confirm with the airline that the entire transfer stays in the international zone. Changing terminals or collecting baggage may require crossing the border.",
+      "notes": "This exemption grants no entry into Belgium. If the route requires border control or includes a second Schengen airport, check the regular Schengen entry rules.",
+      "source": {
+        "url": "https://unitedstates.diplomatie.belgium.be/en/visa-belgium/airport-transit-visa-visa",
+        "authority": "Belgian Foreign Affairs in the United States",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-16",
+        "verificationPath": "Visa for Belgium > Airport Transit visa (A-visa) > exempt categories",
+        "exactQuote": "Holders of a valid US Permanent Resident Card"
+      },
+      "lastUpdated": "2026-12-16"
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 5
   }
 }
