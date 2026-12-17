@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -487,6 +487,40 @@
           "verificationPath": "Entering Singapore > Entry Requirements > general requirements for travelers seeking immigration clearance"
         }
       ]
+    },
+    {
+      "country": "CH",
+      "countryName": "Switzerland",
+      "accessType": "transit_only",
+      "stayDeadline": "Remain airside at the same airport until the booked onward flight. No stay in Switzerland is authorised.",
+      "conditions": "Passengers who would otherwise need a Swiss airport transit visa under section 2.1.2 are exempt with a valid, unexpired Canadian permanent resident (PR) card if Canada guarantees unconditional readmission. Travel between two non-Schengen countries on authorised scheduled services and remain in the international transit zone.",
+      "additionalRequirements": "Carry a recognised travel document issued within the past 10 years and valid through the last transit, the documents and any visa needed for the destination, and an onward ticket with the connection booked before arrival. No entry-refusal alert may be active in SIS or Swiss national databases. The passenger must pose no threat to Swiss public policy, internal security, public health or international relations.",
+      "source": {
+        "url": "https://www.sem.admin.ch/dam/en/sd-web/7NZ28Ysdu5a2/sem-anh01-liste2-e.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-17",
+        "pageSection": "2.1.1, 2.1.2 and 2.1.3(3), including the footnote for Canada",
+        "verificationPath": "SEM > FAQ – Entry > 2.12 > Annex CH-1, list 2 > 2.1 Airline passengers in transit > 2.1.3(3) > Canada and the asterisk footnote",
+        "exactQuote": "Provided the holder's unconditional readmission is guaranteed.",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.sem.admin.ch/en/faq-entry",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-17",
+            "pageSection": "2.12 Do I require a visa for airport transit?",
+            "verificationPath": "SEM > FAQ – Entry > 2.12 > Note below the link to Annex CH-1, list 2",
+            "exactQuote": "There is no entry into Switzerland.",
+            "confidence": "verified"
+          }
+        ]
+      },
+      "region": "europe",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "notes": "This residence-card exemption covers airport transit only. It does not permit crossing border control for baggage collection, changing airports or taking a flight to another Schengen destination. Confirm the airside connection with the carrier.",
+      "lastUpdated": "2026-12-17"
     },
     {
       "country": "GB",
