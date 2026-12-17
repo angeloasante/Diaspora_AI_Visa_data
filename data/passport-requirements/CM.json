@@ -2959,8 +2959,10 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "The passport must cover the entire visit. Zero months means no extra validity beyond the planned stay."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2972,7 +2974,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a UK Standard Visitor, the passport or travel document must remain valid throughout the visit. No additional months of validity are required after the visit."
       },
       "transit": {
         "visaRequired": true,
@@ -2984,7 +2986,7 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-18",
       "source": {
         "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
         "governmentDomain": true,
@@ -2993,7 +2995,7 @@
         "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Cameroon",
         "exactQuote": "Cameroon",
         "confidence": "verified",
-        "notes": "Limited verification: visitor visa-national listing, published six-month visitor base fee and normal outside-UK processing time only. Existing documents, transit, eVisa, entry multiplicity and other fields remain unchanged.",
+        "notes": "The original checks covered the visitor visa-national listing, base fee and normal processing time. The additional GOV.UK eligibility source covers passport validity for the visit. Other document requirements and transit rules were not rechecked.",
         "supportingSources": [
           {
             "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
@@ -3012,6 +3014,16 @@
             "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas",
             "exactQuote": "Standard Visitor | 3 weeks",
             "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor#check-you-meet-the-eligibility-requirements",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "It should be valid for the whole of your stay.",
+            "confidence": "verified",
+            "notes": "UK Standard Visitor passport validity only. The published visa duration is separate from passport validity."
           }
         ]
       }
