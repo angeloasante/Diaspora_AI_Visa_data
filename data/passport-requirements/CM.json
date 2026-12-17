@@ -6673,7 +6673,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -6686,7 +6686,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a New Zealand Visitor Visa, your passport must remain valid for at least three months after the date you plan to leave New Zealand."
       },
       "transit": {
         "visaRequired": true,
@@ -6698,7 +6698,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:40.946675"
+      "lastUpdated": "2026-12-18",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "pageSection": "Documents you need > When you apply",
+        "verificationPath": "Immigration New Zealand > Visitor Visa > Documents you need > When you apply",
+        "exactQuote": "must be valid for at least 3 months after the date you plan to leave New Zealand.",
+        "confidence": "verified",
+        "notes": "This check covers only passport validity for the Visitor Visa. The blank-page count and other requirements were not reviewed."
+      }
     },
     {
       "to": {
