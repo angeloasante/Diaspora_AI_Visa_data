@@ -2992,18 +2992,35 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For tourism on an ordinary passport issued by Lebanon, obtain a visitor visa before travel unless an exception in the Immigration Rules applies. The published base fee covers a standard visit of up to six months. Optional services and local currency conversions can change the total. The processing estimate does not guarantee a decision date or approval.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+        "processingDays": "Usually 3 weeks once UKVI processing starts after the online identity, application and document steps or the biometric appointment abroad. Allow extra time for appointments and possible delays."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "The passport or travel document must cover the entire UK visit. Zero denotes no fixed additional months of validity after the stay.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-17",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "valid for the whole of your stay",
+            "confidence": "verified"
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -3027,7 +3044,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:23.739451"
+      "lastUpdated": "2026-12-17",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-17",
+        "pageSection": "VN 1.1(a), item 59 (Lebanon)",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Lebanon",
+        "exactQuote": "Lebanon",
+        "confidence": "verified",
+        "notes": "Verified for ordinary short tourist visits only. The sources cover the advance visa requirement, base fee, usual overseas processing time and passport validity. Existing transit, blank-page, other document, entry count and risk fields remain outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-17",
+            "pageSection": "Visa fees, Standard Visitor visa (6 months)",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees > Standard Visitor visa",
+            "exactQuote": "£135",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-17",
+            "pageSection": "When your application processing time starts, possible delays and Visit visas",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "3 weeks",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
