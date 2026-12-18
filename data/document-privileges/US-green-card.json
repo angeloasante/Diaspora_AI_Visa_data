@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 34,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,6 +1289,52 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "CZ",
+      "countryName": "Czechia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers otherwise required to obtain an airport transit visa for Czechia are exempt with a valid U.S. Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States. This covers a single connection between non-Schengen flights while remaining in the international transit area.",
+      "additionalRequirements": "Carry a valid travel document and any documents needed for the onward destination. Confirm with the airline that the transfer can be completed without passing border control.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "No stay in Czechia is authorized. If the connection requires entering Schengen, including to collect baggage landside, change airports or take an intra-Schengen flight, separate entry rules apply.",
+      "source": {
+        "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/airport_visa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "confidence": "verified",
+        "verificationPath": "Czech Ministry of Foreign Affairs > Entry & Residence > Schengen visas > Airport Transit Visa > categories exempted from the requirement",
+        "exactQuote": "residence permits in Andorra, Canada, Japan, San Marino and the United States",
+        "supportingUrl": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng",
+        "supportingSection": "Regulation (EU) 2019/1155, replacement of Visa Code Annex V, United States of America"
+      },
+      "lastUpdated": "2026-12-18"
+    },
+    {
+      "country": "ES",
+      "countryName": "Spain",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers otherwise required to obtain an airport transit visa for Spain are exempt with a valid U.S. Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States. This covers a single connection between non-Schengen flights while remaining in the international transit area.",
+      "additionalRequirements": "Carry a valid travel document and any documents needed for the onward destination. Confirm with the airline that the transfer can be completed without passing border control.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "No stay in Spain is authorized. If the connection requires entering Schengen, including to collect baggage landside, change airports or take an intra-Schengen flight, separate entry rules apply.",
+      "source": {
+        "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-transito-aeroportuario.aspx",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "confidence": "verified",
+        "verificationPath": "Embassy of Spain in Washington, DC > Airport transit Visa > General information > exemptions for residence card holders",
+        "exactQuote": "residence card issued by Andorra, Canada, the United States of America",
+        "supportingUrl": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng",
+        "supportingSection": "Regulation (EU) 2019/1155, replacement of Visa Code Annex V, United States of America"
+      },
+      "lastUpdated": "2026-12-18"
     }
   ],
   "coverage": {
