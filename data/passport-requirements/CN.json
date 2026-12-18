@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 41,
+    "visa_free": 42,
     "evisa": 33,
-    "visa_on_arrival": 38,
+    "visa_on_arrival": 37,
     "visa_required": 86,
     "total": 198
   },
@@ -1024,14 +1024,15 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 14,
         "maxStay": null,
         "evisa": false,
-        "onArrival": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For tourism from 8 March 2025, holders of an ordinary PRC passport valid for at least six months can enter at a designated border point without a visa for up to 14 days. Longer stays require a visa. Business, professional visits and employment have separate requirements.",
+        "maxStayDays": 14
       },
       "documents": {
         "passport": {
@@ -1060,7 +1061,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.434098"
+      "lastUpdated": "2026-12-18",
+      "source": {
+        "url": "https://www.mfa.gov.bn/china-beijing/SitePages/consularservices.aspx",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "confidence": "verified",
+        "verificationPath": "Embassy of Brunei Darussalam in Beijing > Consular Services > For Chinese Citizens to Enter Brunei > Travel Update and visa category notes",
+        "exactQuote": "without requiring a visa for a period not exceeding fourteen (14) days",
+        "supportingUrl": "https://bn.china-embassy.gov.cn/chn/lsfw/zytz/202503/t20250313_11574146.htm",
+        "notes": "Scope limited to ordinary passports for tourism. The effective date for public affairs passports differs. Legacy document and transit fields were not assessed."
+      }
     },
     {
       "to": {
