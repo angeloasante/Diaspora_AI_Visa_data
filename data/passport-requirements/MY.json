@@ -2992,12 +2992,19 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The fee applies when an ETA is needed for a tourism visit. Exemptions depend on personal circumstances. An ETA does not guarantee entry.",
+        "cost": {
+          "amount": 20,
+          "currency": "GBP"
+        },
+        "applicationUrl": "https://www.gov.uk/eta"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "For a Standard Visitor, the passport must cover the entire visit. Zero denotes no fixed additional months beyond the stay."
         },
         "requirements": {
           "onwardTicket": false,
@@ -3021,15 +3028,33 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-11-11",
+      "lastUpdated": "2026-12-18",
       "source": {
         "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
         "governmentDomain": true,
-        "accessedDate": "2026-11-11",
+        "accessedDate": "2026-12-18",
         "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Malaysia",
         "exactQuote": "Malaysia",
         "confidence": "verified",
-        "notes": "Verification covers ETA eligibility for visits and the visa.policy, visa.type and visa.evisa classification only."
+        "notes": "Checked ETA eligibility, the application fee and passport validity for ordinary tourist visits. Blank pages, transit and other requirements were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Overview",
+            "exactQuote": "An ETA (electronic travel authorisation) costs £20."
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "It should be valid for the whole of your stay."
+          }
+        ]
       }
     },
     {
