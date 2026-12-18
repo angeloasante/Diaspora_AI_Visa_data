@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 22,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,52 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "CZ",
+      "countryName": "Czechia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers otherwise required to obtain an airport transit visa for Czechia are exempt with a valid Canadian permanent resident card guaranteeing unconditional readmission to Canada. This covers a single connection between non-Schengen flights while remaining in the international transit area.",
+      "additionalRequirements": "Carry a valid travel document and any documents needed for the onward destination. Confirm with the airline that the transfer can be completed without passing border control.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "No stay in Czechia is authorized. If the connection requires entering Schengen, including to collect baggage landside, change airports or take an intra-Schengen flight, separate entry rules apply.",
+      "source": {
+        "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/airport_visa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "confidence": "verified",
+        "verificationPath": "Czech Ministry of Foreign Affairs > Entry & Residence > Schengen visas > Airport Transit Visa > categories exempted from the requirement",
+        "exactQuote": "residence permits in Andorra, Canada, Japan, San Marino and the United States",
+        "supportingUrl": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng",
+        "supportingSection": "Regulation (EU) 2019/1155, replacement of Visa Code Annex V, Canada"
+      },
+      "lastUpdated": "2026-12-18"
+    },
+    {
+      "country": "ES",
+      "countryName": "Spain",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers otherwise required to obtain an airport transit visa for Spain are exempt with a valid Canadian permanent resident card guaranteeing unconditional readmission to Canada. This covers a single connection between non-Schengen flights while remaining in the international transit area.",
+      "additionalRequirements": "Carry a valid travel document and any documents needed for the onward destination. Confirm with the airline that the transfer can be completed without passing border control.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "No stay in Spain is authorized. If the connection requires entering Schengen, including to collect baggage landside, change airports or take an intra-Schengen flight, separate entry rules apply.",
+      "source": {
+        "url": "https://www.exteriores.gob.es/Consulados/washington/en/ServiciosConsulares/Paginas/Consular/Visado-de-transito-aeroportuario.aspx",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "confidence": "verified",
+        "verificationPath": "Embassy of Spain in Washington, DC > Airport transit Visa > General information > exemptions for residence card holders",
+        "exactQuote": "residence card issued by Andorra, Canada, the United States of America",
+        "supportingUrl": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng",
+        "supportingSection": "Regulation (EU) 2019/1155, replacement of Visa Code Annex V, Canada"
+      },
+      "lastUpdated": "2026-12-18"
     }
   ]
 }
