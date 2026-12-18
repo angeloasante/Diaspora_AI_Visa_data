@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 107,
-    "evisa": 36,
+    "evisa": 35,
     "visa_on_arrival": 31,
     "visa_required": 24,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -1367,14 +1368,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For a short visit with an ordinary passport from Barbados, you normally need an eTA to fly to Canada or transit at a Canadian airport. A valid eTA can cover repeat trips on the same passport. Carry a valid passport by land or sea. These routes generally do not require an eTA. The exception is a non-cruise boat from Saint-Pierre-et-Miquelon, which requires an eTA. Check exemptions for your travel status."
       },
       "documents": {
         "passport": {
@@ -1403,7 +1404,29 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:09.909918"
+      "lastUpdated": "2026-12-18",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "pageSection": "Travellers who need an electronic travel authorization (eTA)",
+        "verificationPath": "Canada.ca > What you need to enter Canada > If you’re travelling by air > Barbados. Check the land and sea rules directly below the list.",
+        "exactQuote": "You need an eTA",
+        "confidence": "verified",
+        "notes": "Covers the standard visitor authorization by mode of travel and the exception for boats from Saint-Pierre-et-Miquelon. Other document requirements were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "What is an Electronic Travel Authorization?",
+            "verificationPath": "Canada.ca > Find out about electronic travel authorization (eTA) > What is an Electronic Travel Authorization?",
+            "exactQuote": "as often as you want",
+            "confidence": "verified",
+            "notes": "Confirms that one eTA can cover multiple trips while valid. A replacement passport requires a new eTA."
+          }
+        ]
+      }
     },
     {
       "to": {
