@@ -1424,13 +1424,18 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (temporary resident visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The individual visitor visa application fee covers either single or multiple entry. IRCC decides which to issue. Add CAD 85 only if an individual biometrics fee applies. Family rates and exemptions can change the total.",
+        "cost": {
+          "amount": 100,
+          "currency": "CAD"
+        },
+        "applicationUrl": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html"
       },
       "documents": {
         "passport": {
@@ -1459,7 +1464,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:38.768823"
+      "lastUpdated": "2026-12-18",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "pageSection": "Travellers who need a visa",
+        "verificationPath": "What you need to enter Canada > Travellers who need a visa > Senegal",
+        "exactQuote": "Senegal",
+        "confidence": "verified",
+        "notes": "Verified the ordinary visitor visa listing and individual fees only. Existing transit, document, risk and entry-count fields were outside this review.",
+        "supportingSources": [
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "Visitor visa and biometrics fees",
+            "verificationPath": "IRCC fee list > Visitor visa - per person (CAD 100.00) and Biometrics > per individual (CAD 85.00)",
+            "exactQuote": "Visitor visa - per person",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "Visitor visa (temporary resident visa)",
+            "verificationPath": "Visitor visa > Processing times",
+            "exactQuote": "You may need to give biometrics with your application.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
