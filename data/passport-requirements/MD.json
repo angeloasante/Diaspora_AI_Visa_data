@@ -2992,18 +2992,25 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For tourism on an ordinary Moldovan passport, obtain a Standard Visitor visa before travel unless an exception applies. The fee shown covers the standard application for a visit of up to six months. Longer-term visas and optional services have separate fees.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks after the online application, identity check and submission of documents. A decision can take longer."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Your passport or travel document must cover your entire UK visit. Zero means no extra fixed months beyond your planned departure."
         },
         "requirements": {
           "onwardTicket": false,
@@ -3027,7 +3034,49 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:14.687907"
+      "lastUpdated": "2026-12-18",
+      "source": {
+        "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-18",
+        "pageSection": "Visa fees",
+        "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees > First row",
+        "exactQuote": "Standard Visitor visa £135 6 months",
+        "confidence": "verified",
+        "notes": "Verifies the ordinary short visit fee. See the same page under Documents and information and How long it takes to get a decision.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "VN 1.1.",
+            "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Moldova",
+            "exactQuote": "Moldova",
+            "confidence": "verified",
+            "notes": "Moldova is on the visa national list. The rule specifies exceptions."
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Overview > Check you meet the eligibility requirements",
+            "exactQuote": "valid for the whole of your stay",
+            "confidence": "verified",
+            "notes": "Verifies the period the travel document must cover. Other passport fields were outside this check."
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-18",
+            "pageSection": "Visit visas",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "Standard Visitor 3 weeks",
+            "confidence": "verified",
+            "notes": "The processing estimate runs from the application and identity steps specified on the page. It excludes any wait to book an appointment."
+          }
+        ]
+      }
     },
     {
       "to": {
