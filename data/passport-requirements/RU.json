@@ -7697,7 +7697,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -7705,7 +7705,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "An ordinary passport holder needs a visa for a short visit to Singapore. The exemption applies to diplomatic and service passports."
       },
       "documents": {
         "passport": {
@@ -7730,11 +7730,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-19",
+        "source": "Singapore Immigration & Checkpoints Authority (ICA)"
       },
-      "lastUpdated": "2026-01-19T04:08:56.39993"
+      "lastUpdated": "2026-12-19",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/russia",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "pageSection": "Russia > Overview",
+        "verificationPath": "ICA > Entering Singapore > Visa Guidelines > Countries and Places that Require a Visa > Russia > Overview",
+        "exactQuote": "You will need a visa to enter Singapore if you are holding a travel document issued by this country.",
+        "confidence": "verified",
+        "notes": "The Overview identifies the exempt passport types. Collection explains how to obtain the e-Visa. This check covers visitor entry only and leaves transit rules unchanged."
+      }
     },
     {
       "to": {
