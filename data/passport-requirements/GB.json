@@ -1338,15 +1338,19 @@
       "region": "north_america",
       "popularFor": [],
       "visa": {
-        "required": true,
+        "required": false,
         "policy": "eta",
-        "type": null,
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Electronic Travel Authorization (ETA) required. Apply online before travel. Usually processed within 72 hours."
+        "notes": "British citizens can make short visits without a visitor visa. An eTA is normally required for flights and for non-cruise boats from Saint-Pierre-et-Miquelon. Other land and sea arrivals are exempt, as are US permanent residents. Most eTAs are approved in minutes. The 72-hour window applies to email instructions if more documents are needed.",
+        "cost": {
+          "amount": 7,
+          "currency": "CAD"
+        }
       },
       "documents": {
         "passport": {
@@ -1375,7 +1379,28 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "pageSection": "Travellers who need an electronic travel authorization (eTA)",
+        "verificationPath": "Canada.ca > What you need to enter Canada > Travellers who need an electronic travel authorization (eTA) > If you’re travelling by air > British citizen, then If you’re travelling by land or sea",
+        "exactQuote": "British citizen",
+        "confidence": "verified",
+        "notes": "For short visits on a British citizen passport. The air travel section says “You don’t need a visitor visa.” See the separate exemptions for personal status. Only the visitor eTA, its fee and processing guidance were checked.",
+        "additionalSources": [
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/apply.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "pageSection": "Overview of the eTA application process",
+            "verificationPath": "Canada.ca > Electronic travel authorization (eTA) > How to apply > Overview of the eTA application process > steps 3 to 5",
+            "exactQuote": "Most applications are approved within minutes.",
+            "notes": "The CAD 7 charge is for an eTA application. Step 5 covers the timing of instructions for additional documents."
+          }
+        ]
+      }
     },
     {
       "to": {
