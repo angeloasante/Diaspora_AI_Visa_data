@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 22,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,68 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "AT",
+      "countryName": "Austria",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa for Austria are exempt when holding a valid Canadian permanent resident (PR) card that guarantees unconditional readmission. This applies only inside the airport's international transit area.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that the connection stays airside between non-Schengen flights. If baggage collection, a change of airports or an onward Schengen flight requires border control, check Schengen entry requirements separately.",
+      "source": {
+        "url": "https://www.bmi.gv.at/202/fremdenpolizei_und_grenzkontrolle/visumpflichtige_laender/start.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "verificationPath": "Visumpflichtige Länder > footnote 3, Flugtransitvisum (Visum A) > Ausnahmen > Anhang V",
+        "exactQuote": "in Anhang V zum Visakodex aufgelisteten gültigen Aufenthaltstitel",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240611#page=56",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-19",
+          "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > CANADA",
+          "exactQuote": "permanent resident (PR) card"
+        }
+      ],
+      "notes": "Check the Austrian Interior Ministry's airport transit column for the travel document used. The exemption concerns a Type A visa only. Zero days denotes no permission to enter or stay under this exemption. It does not set a connection time limit.",
+      "lastUpdated": "2026-12-19"
+    },
+    {
+      "country": "IT",
+      "countryName": "Italy",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa for Italy are exempt when holding a valid Canadian permanent resident (PR) card that guarantees unconditional readmission. This applies only inside the airport's international transit area.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that the connection stays airside between non-Schengen flights. If baggage collection, a change of airports or an onward Schengen flight requires border control, check Schengen entry requirements separately.",
+      "source": {
+        "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/paesi_soggetti_visto_transito_aeroportuale/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "verificationPath": "Countries whose nationals are subject to the requirement of an airport transit visa > Italy's list > exemptions > second bullet (Annex V)",
+        "exactQuote": "valid stay permits mentioned in Annex V",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240611#page=56",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-19",
+          "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > CANADA",
+          "exactQuote": "permanent resident (PR) card"
+        }
+      ],
+      "notes": "Check Italy's airport transit nationality list. This is the residence permit exception, separate from the rule for holders of ordinary visas. Zero days denotes no permission to enter or stay under this exemption. It does not set a connection time limit.",
+      "lastUpdated": "2026-12-19"
     }
   ]
 }

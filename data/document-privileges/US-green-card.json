@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 34,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,73 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "AT",
+      "countryName": "Austria",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa for Austria are exempt when holding a valid US Permanent Resident Card (Form I-551) that guarantees unconditional readmission. This applies only inside the airport's international transit area.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that the connection stays airside between non-Schengen flights. If baggage collection, a change of airports or an onward Schengen flight requires border control, check Schengen entry requirements separately.",
+      "source": {
+        "url": "https://www.bmi.gv.at/202/fremdenpolizei_und_grenzkontrolle/visumpflichtige_laender/start.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "verificationPath": "Visumpflichtige Länder > footnote 3, Flugtransitvisum (Visum A) > Ausnahmen > Anhang V",
+        "exactQuote": "in Anhang V zum Visakodex aufgelisteten gültigen Aufenthaltstitel",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240611#page=56",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-19",
+          "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+          "exactQuote": "valid, unexpired Form I-551"
+        }
+      ],
+      "notes": "Check the Austrian Interior Ministry's airport transit column for the travel document used. The exemption concerns a Type A visa only. Zero days denotes no permission to enter or stay under this exemption. It does not set a connection time limit.",
+      "lastUpdated": "2026-12-19"
+    },
+    {
+      "country": "IT",
+      "countryName": "Italy",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa for Italy are exempt when holding a valid US Permanent Resident Card (Form I-551) that guarantees unconditional readmission. This applies only inside the airport's international transit area.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that the connection stays airside between non-Schengen flights. If baggage collection, a change of airports or an onward Schengen flight requires border control, check Schengen entry requirements separately.",
+      "source": {
+        "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/paesi_soggetti_visto_transito_aeroportuale/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "verificationPath": "Countries whose nationals are subject to the requirement of an airport transit visa > Italy's list > exemptions > second bullet (Annex V)",
+        "exactQuote": "valid stay permits mentioned in Annex V",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240611#page=56",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-19",
+          "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+          "exactQuote": "valid, unexpired Form I-551"
+        }
+      ],
+      "notes": "Check Italy's airport transit nationality list. This is the residence permit exception, separate from the rule for holders of ordinary visas. Zero days denotes no permission to enter or stay under this exemption. It does not set a connection time limit.",
+      "lastUpdated": "2026-12-19"
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 6
   }
 }
