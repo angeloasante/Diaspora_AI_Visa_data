@@ -2953,8 +2953,10 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Standard Visitor travel requires a passport or travel document valid throughout the visit. Zero denotes no extra fixed-month buffer and does not permit an expired document. The blank-page field and other travel categories were not reverified."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2966,7 +2968,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Passport-validity correction only: the document must cover the complete Standard Visitor stay; there is no additional fixed six-month buffer. Other existing document and transit requirements were not reverified."
       },
       "transit": {
         "visaRequired": true,
@@ -2978,7 +2980,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:45.498576"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.gov.uk/standard-visitor#check-you-meet-the-eligibility-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "pageSection": "Check you meet the eligibility requirements",
+        "verificationPath": "GOV.UK > Visas and immigration > Visit the UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+        "exactQuote": "valid for the whole of your stay",
+        "notes": "Verifies the passport-validity condition for Standard Visitor travel only. A zero-month buffer still requires a document valid throughout the visit. Other visa categories, blank pages, supporting documents and transit have not been reverified."
+      }
     },
     {
       "to": {
