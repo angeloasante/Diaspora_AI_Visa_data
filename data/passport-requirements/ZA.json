@@ -6170,7 +6170,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 1,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -6195,7 +6195,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:43.479"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "pageSection": "Tourist Visa Requirements and Process > Entry Requirements",
+        "verificationPath": "Maldives Immigration > Visa > Tourist Visa > Entry Requirements > first bullet",
+        "exactQuote": "A passport or travel document with a Machine-Readable Zone (MRZ) and at least 1 month's validity.",
+        "confidence": "verified",
+        "notes": "Only tourist passport validity was checked. Passports with extended validity are not accepted. Onward destinations may require longer validity."
+      }
     },
     {
       "to": {
