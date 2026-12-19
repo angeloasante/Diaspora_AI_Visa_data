@@ -7,8 +7,8 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 41,
-    "evisa": 33,
+    "visa_free": 42,
+    "evisa": 32,
     "visa_on_arrival": 38,
     "visa_required": 86,
     "total": 198
@@ -8728,14 +8728,16 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "From 2 January 2026, ordinary passports of the People's Republic of China qualify for visa-free tourism and transit in Türkiye for a cumulative 90 days in any 180-day period. Days already spent in Türkiye in that window count toward the limit. Work and study require the appropriate visa in advance.",
+        "visaFreeDays": 90,
+        "maxStayDays": 90
       },
       "documents": {
         "passport": {
@@ -8755,8 +8757,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The same ordinary-passport exemption covers transit. Any stay involving entry counts toward the 90-day limit in a rolling 180-day period."
       },
       "meta": {
         "riskLevel": "medium",
@@ -8764,7 +8766,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.993545"
+      "lastUpdated": "2026-12-19",
+      "source": {
+        "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "confidence": "verified",
+        "pageSection": "People's Republic of China",
+        "verificationPath": "Visa Information For Foreigners > People's Republic of China > ordinary passports",
+        "exactQuote": "exempt from visa up to 90 days in any 180 day period",
+        "notes": "Verification covers the ordinary-passport exemption and its duration. The separate rules for official and special administrative region passports are outside this route."
+      },
+      "additionalSources": [
+        {
+          "url": "https://tr.china-embassy.gov.cn/chn/sgxw/202601/t20260112_11811289.htm",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-19",
+          "verificationPath": "中国驻土耳其使馆 > 关于土耳其对持普通护照中国公民免签的温馨提示 > 首段和第二条",
+          "exactQuote": "免签政策仅适用于旅游、过境目的",
+          "notes": "The embassy specifies the permitted purposes, cumulative stay calculation and the need for advance visas for work or study."
+        }
+      ]
     },
     {
       "to": {
