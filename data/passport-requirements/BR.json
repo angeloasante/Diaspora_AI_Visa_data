@@ -6891,12 +6891,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 60,
+        "freeDays": 59,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "60 days visa-free stay"
+        "notes": "The bilateral visa waiver allows an initial stay of up to 59 days."
       },
       "documents": {
         "passport": {
@@ -6904,7 +6904,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -6913,7 +6913,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A return ticket to the country of origin or an onward ticket to the next destination is required."
       },
       "transit": {
         "visaRequired": null,
@@ -6921,11 +6921,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-19",
+        "source": "Philippine Department of Foreign Affairs (eVisaPH)"
       },
-      "lastUpdated": "2026-01-19T04:05:41.737858"
+      "lastUpdated": "2026-12-19",
+      "source": {
+        "url": "https://evisa.gov.ph/page/policy",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-19",
+        "pageSection": "Free to enter the Philippines without Visa",
+        "verificationPath": "eVisaPH > PH Visa Policy > Free to enter the Philippines without Visa > entry conditions and the 59-day list below the country table",
+        "exactQuote": "Countries that are allowed to enter the Philippines visa-free for a stay of fifty-nine (59) days based on existing agreements.\nBrazil\nIsrael",
+        "confidence": "verified",
+        "notes": "The asterisk next to Brazil and Israel leads to the 59-day exception. The ticket requirement is in the opening paragraph of the same section."
+      }
     },
     {
       "to": {
