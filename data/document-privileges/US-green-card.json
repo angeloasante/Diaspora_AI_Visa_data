@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 34,
   "unlocks": [
     {
       "country": "MX",
@@ -1159,6 +1159,70 @@
       "notes": "An immigration officer decides whether to admit the visitor and may grant a stay of up to three months."
     },
     {
+      "country": "FI",
+      "countryName": "Finland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A traveller who would otherwise need a Type A airport transit visa in Finland is exempt with a valid, unexpired Form I-551 (US Green Card) guaranteeing unconditional readmission to the United States. Stay in one airport's international transit area between arrival from a non-Schengen country and departure for a non-Schengen destination.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that baggage can be transferred airside. If reclaiming bags requires passport control, check Schengen entry rules before travelling.",
+      "notes": "This exemption grants no entry to the Schengen area. The zero-day value counts visitor days only. Confirm connection times with the airline.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) 810/2009, consolidated 28 June 2024 > Article 3(5)(b), p. 5 > Annex V, p. 56 > United States of America",
+        "exactQuote": "unexpired Form I-551"
+      },
+      "additionalSources": [
+        {
+          "url": "https://um.fi/visa-to-visit-finland",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-20",
+          "confidence": "verified",
+          "verificationPath": "Finnish Ministry for Foreign Affairs > Visa to visit Finland > Visa types > category A > exemption link below the country list",
+          "exactQuote": "See Article 3(5) of the EU Visa Code"
+        }
+      ],
+      "lastUpdated": "2026-12-20"
+    },
+    {
+      "country": "PL",
+      "countryName": "Poland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A traveller who would otherwise need a Type A airport transit visa in Poland is exempt with a valid, unexpired Form I-551 (US Green Card) guaranteeing unconditional readmission to the United States. Stay in one airport's international transit area between arrival from a non-Schengen country and departure for a non-Schengen destination.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the next flight as well as the final destination. Schengen entry rules apply if you connect via a second Schengen airport, change airports or collect baggage landside.",
+      "notes": "This exemption grants no entry to the Schengen area. The zero-day value counts visitor days only. Confirm connection times with the airline.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) 810/2009, consolidated 28 June 2024 > Article 3(5)(b), p. 5 > Annex V, p. 56 > United States of America",
+        "exactQuote": "unexpired Form I-551"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.gov.pl/web/unitedkingdom/a-type-airport-transit-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-20",
+          "confidence": "verified",
+          "verificationPath": "Poland in the UK > A-Type Airport Transit Visa > Who should apply > exemptions > residence permits",
+          "exactQuote": "hold a residence permit listed in Annex V"
+        }
+      ],
+      "lastUpdated": "2026-12-20"
+    },
+    {
       "country": "SG",
       "countryName": "Singapore",
       "region": "asia",
@@ -1294,6 +1358,6 @@
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 6
   }
 }
