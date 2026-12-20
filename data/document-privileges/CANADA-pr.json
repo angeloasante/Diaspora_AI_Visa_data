@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,28 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "NL",
+      "countryName": "Netherlands",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A traveller who would otherwise need a Dutch airport transit visa is exempt when holding a valid Canadian permanent resident (PR) card guaranteeing unconditional readmission. The card must be valid on the transit date. The traveller must stay in the international transit zone throughout the transfer to a destination outside Schengen.",
+      "stayDeadline": "Airside connection only. No stay in the Netherlands is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry a valid passport, an onward ticket and any documents required for the next destination. If the connection requires passing Dutch passport control, check the Schengen entry rules separately.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009 > consolidated text 28 June 2024 > Article 3(5)(b) > Annex V > CANADA",
+        "exactQuote": "permanent resident (PR) card"
+      },
+      "notes": "This exemption concerns only the airport transit visa. It grants no right to cross the Schengen border, including to collect checked baggage landside or to take a flight within Schengen.",
+      "lastUpdated": "2026-12-20"
     }
   ]
 }
