@@ -7921,13 +7921,18 @@
       "visa": {
         "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Entry visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "notes": "Ordinary Nigerian passports require an entry visa. Diplomatic, official and service passports are exempt. Apply through a Singapore local contact or strategic partner online, or consult the relevant overseas mission or its authorized agent. The SGD 30 processing fee is non-refundable. ICA advises applying within 30 days before arrival and requests a letter of introduction (Form V39A).",
+        "cost": {
+          "amount": 30,
+          "currency": "SGD"
+        },
+        "processingDays": "Normally within 3 working days after the submission day. Some cases take longer."
       },
       "documents": {
         "passport": {
@@ -7956,7 +7961,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:40.953"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/visa-guidelines/visa-guideline-detail/nigeria",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "verificationPath": "ICA > Entering Singapore > Visa Guidelines > Nigeria > Requirements, How to apply, Fees and Processing time",
+        "exactQuote": "within three working days (excluding the day of submission)",
+        "confidence": "verified",
+        "notes": "The amount is the ICA processing fee. The estimate excludes the filing day and does not guarantee approval. Scope is entry, application channels, fee and timing. Transit and pre-existing document fields are unchanged."
+      }
     },
     {
       "to": {
