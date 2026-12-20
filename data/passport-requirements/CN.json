@@ -2936,18 +2936,34 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary mainland Chinese passport, subject to the exceptions in the UK Visa national list. The fee is the published base rate for a Standard Visitor visa for up to 6 months. The decision time is an estimate.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually within 3 weeks after online application, identity verification and document submission"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "For a Standard Visitor the passport must cover the entire stay. Zero means no fixed extra months beyond the visit.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "pageSection": "Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Documents and information you’ll need to apply",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Documents and information you’ll need to apply",
+            "exactQuote": "You must have a passport or travel document that is valid for the whole of your stay in the UK.",
+            "confidence": "verified"
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2971,7 +2987,46 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.993545"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "pageSection": "Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Documents and information you’ll need to apply",
+        "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Documents and information you’ll need to apply",
+        "exactQuote": "You must have a passport or travel document that is valid for the whole of your stay in the UK.",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "pageSection": "Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a)",
+            "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a)",
+            "exactQuote": "People’s Republic of China*",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "pageSection": "Visit the UK as a Standard Visitor > If you have to apply for a Standard Visitor visa",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > If you have to apply for a Standard Visitor visa",
+            "exactQuote": "A Standard Visitor visa costs £135 for up to 6 months.",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "pageSection": "Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > How long it takes to get a decision",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > How long it takes to get a decision",
+            "exactQuote": "Once you’ve applied online, proved your identity and provided your documents, you’ll usually get a decision on your visa within 3 weeks.",
+            "confidence": "verified"
+          }
+        ],
+        "notes": "Checks cover Standard Visitor passport validity, visa-national status, the basic fee and usual decision time only. Blank pages, entry multiplicity and transit were not reviewed."
+      }
     },
     {
       "to": {
