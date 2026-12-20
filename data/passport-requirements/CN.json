@@ -1417,13 +1417,16 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (temporary resident visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "notes": "For an ordinary mainland Chinese passport holder applying individually as a tourist, the Canadian visitor visa application fee is CAD 100. IRCC decides whether to issue a single- or multiple-entry visa at the same fee. The separate CAD 85 individual biometrics fee applies only if biometrics are required and payable. Exemptions or previously provided biometrics may apply.",
+        "cost": {
+          "amount": 100,
+          "currency": "CAD"
+        }
       },
       "documents": {
         "passport": {
@@ -1452,7 +1455,50 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.434098"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "verificationPath": "Fee list > Temporary residence > Visitor visa (including super visa) or extend your stay in Canada > Visitor visa - per person > $CAN 100.00 > What's this?",
+        "exactQuote": "The same fee applies to both types of visas. We’ll decide which visa to give you based on your application.",
+        "confidence": "verified",
+        "notes": "Scope limited to an individual visitor visa, its entry options and fees. Passport validity, supporting documents and transit rules were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "verificationPath": "What you need to enter Canada > Travellers who need a visa > Visa-required countries or territories",
+            "exactQuote": "China, People's Republic of",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/visitor-visa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "verificationPath": "Visitor visa (temporary resident visa) > Fees",
+            "exactQuote": "Starting from: $CAN 100",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "verificationPath": "Fee list > Other applications and services > Biometrics > Fees ($CAN)",
+            "exactQuote": "Biometrics – per individual 85.00",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/who-needs-to-give.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "verificationPath": "Who needs to give their fingerprints and photo > Temporary resident applicants",
+            "exactQuote": "you may not need to give your biometrics when you apply",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
