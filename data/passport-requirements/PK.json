@@ -4313,15 +4313,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "evisa",
-        "type": null,
+        "required": true,
+        "policy": "eta",
+        "type": "Electronic Travel Authorisation (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Pakistan is not on Kenya's eTA exemption lists, so ordinary passport holders need an approved Kenyan eTA before travel. A standard single-entry eTA is listed at US$30. Processing usually takes three working days and can take longer. Kenya determines the permitted stay at entry."
       },
       "documents": {
         "passport": {
@@ -4341,16 +4341,44 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Passengers in transit who arrive and leave by the same aircraft, or transfer to another aircraft, without leaving the airport are exempt from the eTA. Leaving the airport requires an eTA."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-21",
+        "source": "Kenya Directorate of Immigration Services eTA portal"
       },
-      "lastUpdated": "2026-01-19T04:09:43.631722"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://etakenya.go.ke/how-to-apply",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "How to Apply > Persons who are exempt from obtaining the Electronic Travel Authorisation (eTA)",
+        "verificationPath": "Official Kenya eTA portal > How to Apply > exemption lists (EAC 180 days, 90-day list, 60-day African list, transit); Pakistan is not listed",
+        "exactQuote": "All visitors including infants and children who intend to travel to the Republic of Kenya must have an approved Electronic Travel Authorisation (eTA) before the start of their journey.",
+        "confidence": "verified",
+        "notes": "Pakistan does not appear in any nationality exemption group under the Kenya Citizenship and Immigration (Amendment) Rules, 2025. The same page exempts airside transit passengers. Document and insurance fields were not rechecked and are left unchanged.",
+        "supportingSources": [
+          {
+            "url": "https://etakenya.go.ke/form/apply/how-to-apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "How to Apply",
+            "exactQuote": "Processing time is three (3) working days but in some cases it may take longer.",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://etakenya.go.ke/eligibility",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Kenya ETA Eligibility > Standard eTA",
+            "notes": "Standard eTA: allows entry into Kenya once, listed at US$30.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
