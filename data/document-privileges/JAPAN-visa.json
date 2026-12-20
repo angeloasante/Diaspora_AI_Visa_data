@@ -1,0 +1,109 @@
+{
+  "document": {
+    "type": "visa",
+    "country": "JP",
+    "countryName": "Japan",
+    "categories": [
+      "visitor"
+    ],
+    "description": "Selected visitor privileges for holders of Japanese entry visas. Eligibility also depends on the passport, the form and validity of the visa and the purpose of the trip."
+  },
+  "lastUpdated": "2026-12-20",
+  "totalUnlocked": 4,
+  "unlocks": [
+    {
+      "country": "MA",
+      "countryName": "Morocco",
+      "region": "africa",
+      "accessType": "evisa",
+      "conditions": "Travelers who normally need a Moroccan visa can apply for a Category C eVisa using a non-electronic, multiple-entry Japanese visa. Both the ordinary passport and the Japanese visa must have at least 90 days of validity remaining on the application date.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "additionalRequirements": "Apply online before traveling and include a clear color copy of the visa. Carry the passport, Moroccan eVisa, supporting visa, return ticket, proof of funds and insurance covering hospitalization and medical repatriation. Minors must enter with a parent or legal representative.",
+      "notes": "Tourism or business only. The Moroccan eVisa permits one entry and up to 30 days of stay. Its validity can be up to 180 days from issue. The border authority makes the admission decision.",
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.acces-maroc.ma/assets/docs/Conditions%20utilisation%20eVisa%20-%20An.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "Accès Maroc > eVisa > General Information > p. 1, Category C and General Conditions > p. 2, Documents to be provided > p. 3, Advice and Recommendations",
+        "exactQuote": "This visa must be multiple-entries and valid for at least 90 days"
+      }
+    },
+    {
+      "country": "MX",
+      "countryName": "Mexico",
+      "region": "north_america",
+      "accessType": "visa_free",
+      "conditions": "For tourism or unpaid business, this entry covers visitors with a valid passport and a valid multiple-entry Japanese visa they have previously used. The Mexican Embassy in India explicitly lists prior use. Check with the relevant Mexican mission before relying on an unused visa.",
+      "maxStayDays": 180,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Present the passport and qualifying visa at entry. Be prepared to explain the purpose and length of the visit and show how expenses will be covered. A temporary residence card alone does not meet this visa condition.",
+      "notes": "The maximum stay is 180 days. Mexican immigration authorities decide admission and the permitted stay. The Toronto consulate confirms Japan as an issuing country but does not specify prior use in its general summary.",
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://embamex.sre.gob.mx/india/index.php/es/consulares/traveling-to-mexico",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "Embassy of Mexico in India > Traveling to Mexico > Step 2 > Holders of visas",
+        "exactQuote": "valid, multiple entry and previously used U.S.A., Canada, Japan",
+        "additionalSources": [
+          {
+            "url": "https://consulmex.sre.gob.mx/toronto/index.php/en/servicesforeigners/visas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "verificationPath": "Consulate General of Mexico in Toronto > Visas > Important announcement > All foreign visitors",
+            "exactQuote": "Canada, Japan, the United States of America"
+          }
+        ]
+      }
+    },
+    {
+      "country": "OM",
+      "countryName": "Oman",
+      "region": "middle_east",
+      "accessType": "visa_free",
+      "conditions": "For tourism, a valid Japanese entry visa can qualify passport holders from Oman’s second group for the 14-day exemption. The group covers Algeria, Azerbaijan, Bhutan, Costa Rica, Cuba, Egypt, El Salvador, Guatemala, Honduras, India, Jordan, Kyrgyzstan, Laos, Maldives, Mauritania, Mexico, Morocco, Nicaragua, Panama, Peru, Tajikistan, Tunisia, Turkmenistan and Vietnam.",
+      "maxStayDays": 14,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The traveler needs a passport with at least six months of validity, a return ticket, confirmed hotel accommodation, health insurance and enough funds for the visit.",
+      "notes": "The stay cannot be extended or converted to a residence visa. The ministry also extends this facility to a qualifying traveler’s spouse and children even if their nationality differs.",
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "Foreign Ministry of Oman > Entry visas > Second group > Full text of the regulations > points 1–5",
+        "exactQuote": "Canada, Australia, the United Kingdom, Schengen Agreement countries, Japan"
+      }
+    },
+    {
+      "country": "PH",
+      "countryName": "Philippines",
+      "region": "asia",
+      "accessType": "visa_free",
+      "conditions": "Indian nationals holding a current, valid Japanese visa may enter the Philippines for tourism without a separate Philippine visa for up to 30 days.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry a passport valid for at least six months beyond the intended stay and a return or onward ticket. The traveler must have no derogatory record with the Philippine Bureau of Immigration.",
+      "notes": "This tourism exemption applies at any Philippine port of entry. The stay cannot be extended or converted to another status. Transit, longer visits and non-tourism activities require the appropriate Philippine visa.",
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://evisa.gov.ph/page/policy?l1=Non-Immigrant+Visas",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "eVisaPH > PH Visa Policy > Non-Immigrant Visas > Visa Policy for Indian Nationals > second bullet and following paragraphs",
+        "exactQuote": "a non-extendible period of 30 days for tourism"
+      }
+    }
+  ]
+}
