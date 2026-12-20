@@ -484,20 +484,34 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "eVisitor (subclass 651)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For tourism on an ordinary passport showing citizenship of the Netherlands, obtain a visa before travel. Eligible visitors can apply for a free eVisitor from outside Australia. Wait for the grant before travelling. The visa allows multiple entries during the 12 months from grant and a stay of up to 3 months per entry.",
+        "cost": {
+          "amount": 0,
+          "currency": "AUD"
+        },
+        "applicationUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "notes": "Carry a valid passport and visa when boarding and entering Australia. Zero means no fixed extra months of passport validity. Check the rules of your airline and any transit countries separately.",
+          "source": {
+            "url": "https://japan.embassy.gov.au/tkyo/info_faq.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "verificationPath": "Australian Embassy in Japan > Visa FAQ > passport validity requirements for an Australian visa or travel to Australia",
+            "exactQuote": "no minimum passport validity",
+            "confidence": "verified"
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -517,11 +531,29 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-20",
+        "source": "Australian Federal Register of Legislation, Department of Home Affairs and Australian Embassy in Japan"
       },
-      "lastUpdated": "2026-01-19T04:08:28.338122"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.legislation.gov.au/F2023L01264/asmade/2023-09-18/text/original/pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "verificationPath": "Australian Federal Register of Legislation > LIN 23/064 > Schedule 1 > item 24 (Netherlands), page 3",
+        "exactQuote": "national of the Netherlands",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-20",
+          "verificationPath": "Home Affairs > eVisitor (subclass 651) > Overview (Cost and You must) > About this visa > How long you can stay > Eligibility > Have an eligible passport",
+          "exactQuote": "multiple entry",
+          "confidence": "verified"
+        }
+      ]
     },
     {
       "to": {
