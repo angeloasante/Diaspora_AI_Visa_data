@@ -2991,12 +2991,12 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Irish citizens normally need neither a visa nor an ETA to enter the UK. A deportation order, exclusion decision or international travel ban can require prior permission. Irish residence alone does not confer these citizenship rights."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 0
         },
         "requirements": {
           "onwardTicket": false,
@@ -3008,7 +3008,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "From Ireland to Great Britain, Border Force may ask for proof of identity and nationality. An Irish passport card is one option. No fixed passport-validity buffer or blank pages are required for this journey. Check carrier ID rules. There is no immigration control at the land border with Northern Ireland. Travel from outside the Common Travel Area has different document rules."
       },
       "transit": {
         "visaRequired": null,
@@ -3020,7 +3020,34 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:46.446079"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/guidance/travelling-between-the-uk-and-ireland-isle-of-man-guernsey-or-jersey",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "verificationPath": "GOV.UK > Travelling to the UK from Ireland, Isle of Man, Guernsey or Jersey > British and Irish citizens",
+        "exactQuote": "a document that confirms your identity and nationality",
+        "notes": "Covers direct travel by Irish citizens from Ireland. This correction does not extend to other residents of Ireland or to travel starting outside the CTA.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/government/publications/common-travel-area-guidance/common-travel-area-guidance",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Common Travel Area guidance > 1. Travelling and residing in the CTA",
+            "exactQuote": "You do not need permission to enter or remain in the UK"
+          },
+          {
+            "url": "https://www.gov.uk/eta/when-not-need-eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > When you do not need an ETA",
+            "exactQuote": "you’re a British or Irish citizen"
+          }
+        ]
+      }
     },
     {
       "to": {
