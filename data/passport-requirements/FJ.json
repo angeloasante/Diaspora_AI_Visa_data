@@ -3865,15 +3865,22 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "e-Tourist Visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Ordinary passport holders visiting for tourism need a visa before travel unless exempt. Eligible travelers can apply online at least four days before arrival and must confirm approval before departure. India lists a USD 0 government fee for all four e-Tourist Visa options. Approval is still required.",
+        "applicationUrl": "https://indianvisaonline.gov.in/evisa/",
+        "evisaAvailable": true,
+        "visaOnArrival": false,
+        "cost": {
+          "amount": 0,
+          "currency": "USD"
+        }
       },
       "documents": {
         "passport": {
@@ -3881,7 +3888,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -3890,7 +3897,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Apply with at least six months of passport validity and two blank pages. Have a return or onward ticket and enough money for your stay. Pakistani passport holders and travelers of Pakistani origin must use the regular visa process."
       },
       "transit": {
         "visaRequired": null,
@@ -3898,11 +3905,68 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-20",
+        "source": "Government of India, Indian Visa Online (tourist e-Visa)"
       },
-      "lastUpdated": "2026-01-19T04:16:11.858407"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "pageSection": "e-Tourist Visa fees in USD, page 2, row 51",
+        "verificationPath": "Indian Visa Online > e-Visa > General Instructions > fee link for e-Tourist Visa > Fiji",
+        "exactQuote": "51 Fiji 00 00 00 00",
+        "notes": "Columns in order are 30 days (April to June), 30 days (July to March), one year and five years. The fee schedule is dated 8 September 2026.",
+        "supportingSources": [
+          {
+            "url": "https://indianvisaonline.gov.in/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "Authorized Portal for Visa Application to India",
+            "verificationPath": "Indian Visa Online > introductory paragraph",
+            "exactQuote": "a valid visa from an Indian Mission/Post or eVisa"
+          },
+          {
+            "url": "https://indianvisaonline.gov.in/evisa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "Eligibility",
+            "verificationPath": "Indian Visa Online > e-Visa > Eligibility > entry 52",
+            "exactQuote": "Fiji"
+          },
+          {
+            "url": "https://indianvisaonline.gov.in/evisa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "General Instructions",
+            "verificationPath": "Indian Visa Online > e-Visa > Instructions for Applicant > General Instructions",
+            "exactQuote": "minimum 4 days in advance of the date of arrival"
+          },
+          {
+            "url": "https://indianvisaonline.gov.in/evisa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "e-Tourist Visa (e-T1 V)",
+            "verificationPath": "Indian Visa Online > e-Visa > e-Tourist Visa > One year e-Tourist Visa > Entries",
+            "exactQuote": "Multiple"
+          },
+          {
+            "url": "https://indianvisaonline.gov.in/evisa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "Eligibility",
+            "verificationPath": "Indian Visa Online > e-Visa > Eligibility > ticket and funds",
+            "exactQuote": "return ticket or onward journey ticket"
+          }
+        ]
+      }
     },
     {
       "to": {
