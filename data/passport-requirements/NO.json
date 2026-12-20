@@ -8,7 +8,8 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 123,
-    "evisa": 26,
+    "evisa": 25,
+    "eta": 1,
     "visa_on_arrival": 34,
     "visa_required": 15,
     "total": 198
@@ -9060,18 +9061,26 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic System for Travel Authorization (ESTA)",
         "freeDays": null,
-        "maxStay": null,
-        "evisa": true,
+        "maxStay": 90,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Eligible visitors under the Visa Waiver Program need an approved ESTA before travel. Tourism and permitted business visits are limited to 90 days. A valid ESTA generally covers repeat trips. CBP decides admission each time. Some dual nationals and travelers with specified travel histories, including visits to Cuba on or after 12 January 2021, may need a visa. The FY 2027 ESTA fee is USD 40.62 if approved and USD 10.62 if denied.",
+        "maxStayDays": 90,
+        "evisaAvailable": false,
+        "visaOnArrival": false,
+        "cost": {
+          "amount": 40.62,
+          "currency": "USD"
+        },
+        "applicationUrl": "https://esta.cbp.dhs.gov/"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -9084,7 +9093,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "An e-passport must cover the whole stay. No extra six months are required for this passport. For ordinary air or sea arrivals, use a participating carrier and carry a qualifying return or onward ticket. A ticket ending in Canada, Mexico or an adjacent island generally qualifies only for residents of that destination. Land arrivals need evidence of funds and a home abroad to return to in place of the ticket."
       },
       "transit": {
         "visaRequired": null,
@@ -9092,11 +9101,77 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-20",
+        "source": "US Department of Homeland Security and Department of State, Visa Waiver Program"
       },
-      "lastUpdated": "2026-01-19T04:10:48.697409"
+      "lastUpdated": "2026-12-20",
+      "source": {
+        "url": "https://www.govinfo.gov/content/pkg/FR-2026-12-07/html/2026-24768.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "pageSection": "I. Background, Visa Waiver Program and ESTA",
+        "verificationPath": "Federal Register > 7 December 2026 > document 2026-24768 > I.a and I.b",
+        "exactQuote": "ninety days or less for business or pleasure without first obtaining a nonimmigrant visa",
+        "notes": "The authorization permits travel to request admission. The amount records an approved ESTA under the fee notice effective 16 October 2026.",
+        "supportingSources": [
+          {
+            "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "Visa Waiver Program",
+            "verificationPath": "US Visas > Tourism and Visit > Visa Waiver Program > designated countries > Norway",
+            "exactQuote": "Norway"
+          },
+          {
+            "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "Have the Correct Type of Passport",
+            "verificationPath": "Visa Waiver Program > Have the Correct Type of Passport",
+            "exactQuote": "you must have an e-passport to use the VWP"
+          },
+          {
+            "url": "https://fam.state.gov/FAM/09FAM/09FAM040309.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "9 FAM 403.9-3(B)(2), paragraph f",
+            "verificationPath": "Foreign Affairs Manual > 9 FAM 403.9 > countries that extend passport validity > Norway",
+            "exactQuote": "Norway"
+          },
+          {
+            "url": "https://www.usa.gov/visa-waiver-esta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "How to request a travel authorization to the U.S. through ESTA",
+            "verificationPath": "USA.gov > Visa Waiver Program and ESTA application > ESTA validity",
+            "exactQuote": "multiple visits to the U.S."
+          },
+          {
+            "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-01/html/2026-20185.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "FY 2027 ESTA fee",
+            "verificationPath": "Federal Register > 1 October 2026 > document 2026-20185 > Dates and ESTA fee calculation",
+            "exactQuote": "FY 2027 ESTA fee will be $40.62"
+          },
+          {
+            "url": "https://www.govinfo.gov/content/pkg/CFR-2025-title8-vol1/xhtml/CFR-2025-title8-vol1-sec217-2.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-20",
+            "confidence": "verified",
+            "pageSection": "8 CFR 217.2(c)(1) and (2)",
+            "verificationPath": "Code of Federal Regulations > Title 8 > Part 217 > Eligibility > Restrictions on manner of arrival",
+            "exactQuote": "at the time of arrival must have a round trip ticket"
+          }
+        ]
+      }
     },
     {
       "to": {
