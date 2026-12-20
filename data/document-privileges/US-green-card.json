@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,33 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "NL",
+      "countryName": "Netherlands",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A traveller who would otherwise need a Dutch airport transit visa is exempt when holding a valid, unexpired U.S. Permanent Resident Card (Form I-551) guaranteeing unconditional readmission. The card must be valid on the transit date. The traveller must stay in the international transit zone throughout the transfer to a destination outside Schengen.",
+      "stayDeadline": "Airside connection only. No stay in the Netherlands is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry a valid passport, an onward ticket and any documents required for the next destination. If the connection requires passing Dutch passport control, check the Schengen entry rules separately.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX:02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-20",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009 > consolidated text 28 June 2024 > Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)"
+      },
+      "notes": "This exemption concerns only the airport transit visa. It grants no right to cross the Schengen border, including to collect checked baggage landside or to take a flight within Schengen.",
+      "lastUpdated": "2026-12-20"
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 5
   }
 }
