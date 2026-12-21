@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 118,
-    "evisa": 28,
+    "evisa": 27,
     "visa_on_arrival": 34,
     "visa_required": 18,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -1425,14 +1426,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For Romanian citizens this classification applies only to electronic passports. A non-electronic passport, including a temporary passport, normally requires a visitor visa instead. Under the eTA rule, boarding a flight to Canada requires an eTA linked to that passport. Entry by land or sea generally does not, except that non-cruise passengers boarding a boat from Saint-Pierre-et-Miquelon need an eTA. Check individual status exemptions separately."
       },
       "documents": {
         "passport": {
@@ -1461,7 +1462,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:00.232273"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "IRCC > What you need to enter Canada > Travellers who need an electronic travel authorization (eTA) > If you are travelling by air > Romania; then land or sea and the Saint-Pierre-et-Miquelon exception. See also Travellers who need a visa > Romania (non-electronic passports).",
+        "exactQuote": "Romania (electronic passport holders only)",
+        "confidence": "verified",
+        "notes": "Verified visitor authorization type and modes of arrival only. This does not verify pre-existing passport validity, blank pages, transit, supporting documents or stay limits."
+      }
     },
     {
       "to": {
