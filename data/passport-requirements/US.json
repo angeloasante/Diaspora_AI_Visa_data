@@ -4106,12 +4106,12 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Japan visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "U.S. citizens may visit Japan visa-free for tourism for up to 90 days. An ordinary passport must cover the entire stay."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -4123,7 +4123,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "No extra validity period is required after the visit. Allow one blank page per entry stamp. Check onward destinations and carrier rules separately."
       },
       "transit": {
         "visaRequired": null,
@@ -4135,7 +4135,25 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/japan.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Valid passport requirements",
+        "verificationPath": "Travel.State.gov > Japan > Travel requirements > Valid passport requirements",
+        "exactQuote": "Passport must be valid for the entire stay.",
+        "supportingSources": [
+          {
+            "url": "https://www.seattle.us.emb-japan.go.jp/itpr_en/TravelingJapanQuickFacts.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "PASSPORTS",
+            "verificationPath": "Consulate-General of Japan in Seattle > Traveling to Japan Quick Facts > PASSPORTS",
+            "exactQuote": "One blank passport page required for entry stamp or visa insert."
+          }
+        ]
+      }
     },
     {
       "to": {
