@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 18,
   "unlocks": [
     {
       "country": "KR",
@@ -332,6 +332,154 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for Canada, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from Canada. On a reasonable journey from Canada, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "AG",
+      "countryName": "Antigua and Barbuda",
+      "region": "caribbean",
+      "conditions": "Hold a valid Canadian visa to obtain a single-entry Tourist Visa-on-Arrival for tourism or casual visits to friends/relatives.",
+      "maxStayDays": 30,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "additionalRequirements": "Passport with at least 6 months validity, return ticket, sufficient funds for maintenance, and no residence or occupation in Antigua and Barbuda. Tourist Visa-on-Arrival is non-extendable and non-convertible.",
+      "source": {
+        "url": "https://immigration.gov.ag/visa-services/visa-on-arrival/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "Immigration Antigua and Barbuda > Visa Services > Visa on Arrival > Conditions for eligibility of a Tourist Visa on Arrival",
+        "exactQuote": "Visas may be granted on arrival : 1. To persons who are holders of a valid: ... A Canadian Visa or permanent Resident Card ... A single entry Tourist Visa-on-Arrival is granted for a stay up to 30 days.",
+        "confidence": "verified"
+      },
+      "notes": "Single-entry Tourist Visa-on-Arrival valid for a stay of up to 30 days, subject to immigration officer admission.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "AW",
+      "countryName": "Aruba",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "conditions": "Hold a valid multiple-entry Canadian visa and be a national of one of the listed eligible countries (Bolivia, China, Cuba, Dominican Republic, Haiti, India, Jamaica, or Venezuela) to enter Aruba without a Caribbean visa.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "eligibleNationalities": [
+        "BO",
+        "CN",
+        "CU",
+        "DO",
+        "HT",
+        "IN",
+        "JM",
+        "VE"
+      ],
+      "eligibilityCoverage": "complete",
+      "additionalRequirements": "Carry a valid passport and the supporting multiple-entry Canadian visa, proof of return or onward travel, accommodation, and sufficient funds. Complete Aruba's online ED Card before arrival.",
+      "source": {
+        "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "NetherlandsWorldwide > Caribbean visa > No visa required > United States or Canada > table of eligible nationalities",
+        "exactQuote": "If you hold a multiple-entry visa (not an ESTA) for the United States or Canada and are a national of 1 of the countries in the table below, you do not need a Caribbean visa.",
+        "confidence": "verified"
+      },
+      "notes": "Applies specifically to nationals listed in the NetherlandsWorldwide United States or Canada multiple-entry visa table for Aruba.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "CW",
+      "countryName": "Curaçao",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "conditions": "Hold a valid multiple-entry Canadian visa and be a national of one of the listed eligible countries (Bolivia, China, Cuba, Dominican Republic, Haiti, India, or Venezuela) to enter Curaçao without a Caribbean visa.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "eligibleNationalities": [
+        "BO",
+        "CN",
+        "CU",
+        "DO",
+        "HT",
+        "IN",
+        "VE"
+      ],
+      "eligibilityCoverage": "complete",
+      "additionalRequirements": "Carry a valid passport and the supporting multiple-entry Canadian visa, complete Curaçao's Digital Immigration Card, and show proof of onward travel and sufficient funds.",
+      "source": {
+        "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "NetherlandsWorldwide > Caribbean visa > No visa required > United States or Canada > table of eligible nationalities",
+        "exactQuote": "If you hold a multiple-entry visa (not an ESTA) for the United States or Canada and are a national of 1 of the countries in the table below, you do not need a Caribbean visa.",
+        "confidence": "verified"
+      },
+      "notes": "Jamaican nationals do not need a visa for Curaçao even without a Canadian visa, per the NetherlandsWorldwide remarks column.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "SX",
+      "countryName": "Sint Maarten",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "conditions": "Hold a valid multiple-entry Canadian visa and be a national of one of the listed eligible countries (Bolivia, China, Cuba, Dominican Republic, Guyana, Haiti, India, Jamaica, or Venezuela) to enter Sint Maarten without a Caribbean visa.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "eligibleNationalities": [
+        "BO",
+        "CN",
+        "CU",
+        "DO",
+        "GY",
+        "HT",
+        "IN",
+        "JM",
+        "VE"
+      ],
+      "eligibilityCoverage": "complete",
+      "additionalRequirements": "Carry a valid passport and the supporting multiple-entry Canadian visa, proof of return or onward travel, accommodation, and sufficient funds.",
+      "source": {
+        "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "NetherlandsWorldwide > Caribbean visa > No visa required > United States or Canada > table of eligible nationalities",
+        "exactQuote": "If you hold a multiple-entry visa (not an ESTA) for the United States or Canada and are a national of 1 of the countries in the table below, you do not need a Caribbean visa.",
+        "confidence": "verified"
+      },
+      "notes": "Includes Guyana for St Maarten per the NetherlandsWorldwide remarks table (Guyana nationals already do not need a visa for the other Caribbean parts of the Kingdom).",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "BQ",
+      "countryName": "Bonaire, Sint Eustatius and Saba",
+      "region": "caribbean",
+      "destinationType": "territory",
+      "conditions": "Hold a valid multiple-entry Canadian visa and be a national of one of the listed eligible countries (Bolivia, China, Cuba, Dominican Republic, Haiti, India, Jamaica, or Venezuela) to visit Bonaire, Sint Eustatius or Saba without a Caribbean visa.",
+      "maxStayDays": null,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "eligibleNationalities": [
+        "BO",
+        "CN",
+        "CU",
+        "DO",
+        "HT",
+        "IN",
+        "JM",
+        "VE"
+      ],
+      "eligibilityCoverage": "complete",
+      "additionalRequirements": "Carry a valid passport and the supporting multiple-entry Canadian visa, proof of return or onward travel, purpose of visit, and sufficient funds.",
+      "source": {
+        "url": "https://www.netherlandsworldwide.nl/caribbean-visa/visa-needed-caribbean",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "NetherlandsWorldwide > Caribbean visa > No visa required > United States or Canada > table of eligible nationalities",
+        "exactQuote": "If you hold a multiple-entry visa (not an ESTA) for the United States or Canada and are a national of 1 of the countries in the table below, you do not need a Caribbean visa.",
+        "confidence": "verified"
+      },
+      "notes": "BQ is one ISO destination entry covering Bonaire, Sint Eustatius and Saba. Permitted stay duration is determined by local immigration authorities upon entry.",
+      "lastUpdated": "2026-12-21"
     }
   ]
 }
