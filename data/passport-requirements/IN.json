@@ -1229,12 +1229,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 14,
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "14 days visa-free stay"
+        "notes": "Indian tourists do not need a visa but must obtain an entry permit. Follow the approved stay on the permit and apply for an extension before it expires if staying longer."
       },
       "documents": {
         "passport": {
@@ -1251,7 +1251,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Adults may use an original Indian passport valid for at least six months beyond the intended departure from Bhutan or an original voter identity card issued by the Election Commission of India. Bring recent passport-size photos."
       },
       "transit": {
         "visaRequired": null,
@@ -1259,11 +1259,40 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-21",
+        "source": "Embassy of India in Thimphu and Bhutan Department of Immigration"
       },
-      "lastUpdated": "2026-01-19T04:03:59.767605"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.indembthimphu.gov.in/pages/NzI",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Info for Indian Nationals entering Bhutan",
+        "verificationPath": "Embassy of India, Thimphu > Info for Indian Nationals entering Bhutan > Travel documents and entry permit",
+        "exactQuote": "Voter Identity Card, issued by the Election Commission of India",
+        "supportingSources": [
+          {
+            "url": "https://www.doi.gov.bt/wp-content/uploads/2024/01/GENERAL-INFORMATION.pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "General information",
+            "verificationPath": "Bhutan Department of Immigration > General information > Passport validity",
+            "exactQuote": "Passports must have a minimum validity of 6 months from the intended date of departure from Bhutan."
+          },
+          {
+            "url": "https://www.doi.gov.bt/wp-content/uploads/2025/10/ENTRY-PERMIT-FORM.pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "Entry permit form, note 4",
+            "verificationPath": "Bhutan Department of Immigration > Entry permit form > Notes 2–4",
+            "exactQuote": "If you intend to stay in the Kingdom beyond the approved length of stay, please apply for extension of your entry permit"
+          }
+        ]
+      }
     },
     {
       "to": {
@@ -6536,7 +6565,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Indian citizens do not require a visa for entry into Nepal."
       },
       "documents": {
         "passport": {
@@ -6553,7 +6582,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For direct flights between India and Nepal, Indian adults may use a valid Indian passport or an original photo voter ID issued by the Election Commission of India. Downloaded or printed online voter cards, Aadhaar, PAN cards and driving licences are not accepted for this journey."
       },
       "transit": {
         "visaRequired": null,
@@ -6561,11 +6590,31 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-21",
+        "source": "Embassy of India in Kathmandu and Nepal Department of Immigration"
       },
-      "lastUpdated": "2026-01-19T04:04:00.164443"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.indembkathmandu.gov.in/valid-travel-documents",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Valid Travel Documents",
+        "verificationPath": "Embassy of India, Kathmandu > Valid Travel Documents > Indian nationals travelling by air between India and Nepal",
+        "exactQuote": "Original Indian Voter ID card with Photograph (issued by Election Commission of India)",
+        "supportingSources": [
+          {
+            "url": "https://tia.immigration.gov.np/faq",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "Arrival & Tourist Visa, question 2",
+            "verificationPath": "Tribhuvan International Airport Immigration Office > FAQ > Arrival & Tourist Visa > Identification for Indian citizens",
+            "exactQuote": "Indian citizens can enter Nepal using a valid passport. They do not need a visa to enter Nepal."
+          }
+        ]
+      }
     },
     {
       "to": {
