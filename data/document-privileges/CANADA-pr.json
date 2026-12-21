@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -378,6 +378,61 @@
       ],
       "notes": "The Canadian permanent resident card is supporting evidence for the TAC application. The 14-day stay starts the day after entry. Apply through the National Immigration Agency's TAC portal: https://niaspeedy.immigration.gov.tw/nia_southeast/",
       "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "JM",
+      "countryName": "Jamaica",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "Tourism only. Canadian permanent residents can visit Jamaica without a visitor visa. Carry a valid Canadian PR card and an accepted travel document. For Taiwanese nationals, check the separate visa and Affidavit of Identity requirements with the consulate before relying on this exemption.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "stayRule": "An immigration officer sets the initial stay. Including approved extensions, PICA lists a visitor maximum of 12 months for Commonwealth citizens and 6 months for other citizens. The distinction follows citizenship, not residence in Canada.",
+      "additionalRequirements": "The Toronto consulate specifies six months of travel document validity from the intended travel date. Bring proof of funds, a return or onward ticket to a country you can enter and a completed Immigration/Customs C5 form.",
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://jcgtoronto.ca/travel-information/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "verificationPath": "Consulate General of Jamaica, Toronto > Visiting Jamaica > Travel Information > General Admission, immediately above the two country lists. See also Requirements for Entry into Jamaica at the top.",
+        "exactQuote": "Canadian citizens and permanent residents desirous of travelling to Jamaica do not require a visa"
+      },
+      "additionalSources": [
+        {
+          "url": "https://jcgtoronto.ca/services/visas/",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Consulate General of Jamaica, Toronto > Visiting Jamaica > Visas > Canadian Residents and the Taiwan note under Other Foreign Nationals",
+          "exactQuote": "a travel document and a valid Canadian Permanent Resident Card"
+        },
+        {
+          "url": "https://www.pica.gov.jm/immigration/entry-visa-requirements",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Jamaica PICA > Immigration > Entry VISA Requirements > Taiwan",
+          "exactQuote": "Visa required as well an Affidavit of Identity"
+        },
+        {
+          "url": "https://www.pica.gov.jm/node/96",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Jamaica PICA > Immigration > Travel Documents Required > documents for the immigration interview",
+          "exactQuote": "A completed and signed Immigration/Customs C5 form"
+        },
+        {
+          "url": "https://www.pica.gov.jm/node/98",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Jamaica PICA > Immigration > Extension of Stay > Visitor",
+          "exactQuote": "Commonwealth citizens are allowed a maximum of 12 months stay on the island and Non-Commonwealth citizens are allowed a maximum of 6 months"
+        }
+      ],
+      "notes": "The officer sets the stay at entry. PICA's visitor ceilings, including extensions, are 12 months for Commonwealth citizens and 6 months for others. Apply before the granted stay expires. Carry a passport valid for at least six months from travel, your PR card, proof of funds, a return or onward ticket and a completed C5. A Canadian visa alone follows different rules."
     },
     {
       "country": "BS",
