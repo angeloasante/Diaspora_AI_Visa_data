@@ -2936,18 +2936,26 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Standard Visitor visa (tourism)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For ordinary tourist visits, apply before travelling unless an exception applies. The base fee covers a Standard Visitor visa for a visit of up to six months. Local currency charges, optional services and longer-term visas may differ.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks from the UKVI processing start for overseas applications. Additional checks may take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "The passport or travel document must cover the entire visit. Zero additional months are required beyond the stay."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2971,7 +2979,46 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:12.214265"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Appendix Visitor, VN 1.1(a)",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Fiji",
+        "exactQuote": "Fiji",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Visa fees",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Visa fees",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Visit visas",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas",
+            "exactQuote": "Standard Visitor | 3 weeks",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "valid for the whole of your stay",
+            "confidence": "verified"
+          }
+        ],
+        "notes": "Ordinary Standard Visitor tourism only. Processing starts after the applicable identity and document steps or a biometric appointment. This check covers the visa-national listing, published fee, typical decision time and passport validity. It does not verify blank pages, transit or other existing fields."
+      }
     },
     {
       "to": {
