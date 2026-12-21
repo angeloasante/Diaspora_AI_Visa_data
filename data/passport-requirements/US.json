@@ -2756,12 +2756,12 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit France visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "U.S. tourists may visit metropolitan France visa-free for up to 90 days in any 180-day period across the Schengen area."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -2773,7 +2773,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Use an ordinary passport issued less than 10 years before entry, valid for at least three months after the planned departure from the Schengen area. Allow one blank page for stamps."
       },
       "transit": {
         "visaRequired": null,
@@ -2785,7 +2785,25 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/france.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Valid passport requirements",
+        "verificationPath": "Travel.State.gov > France > Travel requirements > Valid passport requirements",
+        "exactQuote": "Must have 1 blank passport page for stamps.",
+        "supportingSources": [
+          {
+            "url": "https://www.france-visas.gouv.fr/en/web/france-visas/votre-arrivee-en-france",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Documents to be presented on arrival in France",
+            "verificationPath": "France-Visas > Your arrival in France > Documents to be presented on arrival in France",
+            "exactQuote": "A valid passport issued less than 10 years before and valid for at least 3 months after the envisaged departure date"
+          }
+        ]
+      }
     },
     {
       "to": {
