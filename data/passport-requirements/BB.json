@@ -4216,7 +4216,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The 90-day short-stay exemption for nationals of Barbados applies only with an ICAO-compliant machine-readable passport (MRP). Japan advises travellers without one to obtain a visa in advance. Otherwise, stricter examination and possible refusal of entry apply."
       },
       "documents": {
         "passport": {
@@ -4245,7 +4245,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:10.086138"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "Ministry of Foreign Affairs of Japan > Consular Services > VISA > Exemption of Visa (Short-Term Stay) > Barbados > Note 7 and the period-of-stay paragraph below the table",
+        "exactQuote": "visas are not required only for holders of Machine-Readable Passport (MRP) in compliance with ICAO standards.",
+        "confidence": "verified",
+        "notes": "Verified the short-stay exemption, duration and passport type only. Passport validity, blank pages and transit were not checked."
+      }
     },
     {
       "to": {
