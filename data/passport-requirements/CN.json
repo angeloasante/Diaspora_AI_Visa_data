@@ -7,8 +7,8 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 41,
-    "evisa": 33,
+    "visa_free": 42,
+    "evisa": 32,
     "visa_on_arrival": 38,
     "visa_required": 86,
     "total": 198
@@ -7345,14 +7345,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 30,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Through 31 December 2027, Chinese ordinary passport holders may visit Russia without a visa for tourism, business visits, visits to friends and other purposes covered by Decree 872. Arrival counts as day one. Each visit is limited to 30 days and all visa-free stays together to 90 days per calendar year. Repeat visits do not reset the annual allowance. The waiver does not cover employment or residence."
       },
       "documents": {
         "passport": {
@@ -7372,8 +7372,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Transit is among the permitted purposes under the ordinary-passport waiver, subject to the same stay limits."
       },
       "meta": {
         "riskLevel": "medium",
@@ -7381,7 +7381,19 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.809922"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://ru.china-embassy.gov.cn/lsfw/zytz_142816/202607/t20260721_11989093.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Opening paragraph, 21 July 2026",
+        "verificationPath": "Chinese Embassy in Russia > 领事服务 > 重要通知 > 俄罗斯延长对中国公民的现行免签政策",
+        "exactQuote": "将现行对持普通护照中国公民免签政策延长至2027年12月31日",
+        "confidence": "verified",
+        "notes": "The July notice extends the existing ordinary-passport waiver. The September notice, section four, confirms both limits. The Russian Embassy FAQ on Decree 872, questions 1, 2, 7, 11 and 12, covers eligible purposes, arrival-day counting and repeat visits. The July extension supersedes the FAQ's original end date. Document fields are outside this update.",
+        "stayLimitsUrl": "https://ru.china-embassy.gov.cn/chn/lsfw/zytz_142816/202609/t20260921_12027918.htm",
+        "conditionsUrl": "https://wsb.hlbe.gov.cn/News/show/1398229.html"
+      }
     },
     {
       "to": {
