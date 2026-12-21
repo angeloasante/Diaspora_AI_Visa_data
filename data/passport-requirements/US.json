@@ -3683,12 +3683,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Ireland visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "U.S. citizens may visit Ireland for tourism or business without a visa for up to 90 days. Carry a passport valid throughout the visit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 1,
+          "notes": "For direct travel to Ireland, allow one blank page per stamp. Zero means no fixed extra months of validity. Keep the passport valid throughout the stay and check separate requirements for any Schengen transit."
         },
         "requirements": {
           "onwardTicket": true,
@@ -3712,7 +3713,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/ireland.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Valid passport requirements and Entry and exit requirements",
+        "verificationPath": "Travel.State.Gov > Ireland > About Ireland > Travel requirements > Valid passport requirements, then Entry and exit requirements",
+        "exactQuote": "There is no minimum passport validity requirement for U.S. citizens entering Ireland.",
+        "notes": "The travel summary specifies “1 blank page available per stamp.” It calls for validity throughout the stay, which the detailed guidance recommends. This correction covers passport validity and blank pages only."
+      }
     },
     {
       "to": {
