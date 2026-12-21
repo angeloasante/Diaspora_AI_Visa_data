@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 116,
-    "evisa": 20,
-    "visa_on_arrival": 0,
-    "visa_required": 62,
+    "visa_free": 115,
+    "evisa": 27,
+    "visa_on_arrival": 37,
+    "visa_required": 19,
     "total": 198
   },
   "routes": [
@@ -70,14 +70,14 @@
       "popularFor": [],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 30,
-        "maxStay": 30,
+        "policy": "voa",
+        "type": "Visitor visa on arrival (regular U.S. passport)",
+        "freeDays": null,
+        "maxStay": 90,
         "evisa": false,
-        "onArrival": false,
-        "multipleEntry": false,
-        "notes": "United States citizens can visit United Arab Emirates visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "onArrival": true,
+        "multipleEntry": true,
+        "notes": "Eligible U.S. citizens with a regular passport can obtain a visa on arrival without applying in advance. Count all visits together up to 90 days in the 180 days starting on first entry. Leaving and returning does not restart the allowance."
       },
       "documents": {
         "passport": {
@@ -94,7 +94,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Use a regular, non-emergency U.S. passport with an M or F marker, valid for at least six months from arrival. Carry a round-trip ticket or confirmed onward ticket."
       },
       "transit": {
         "visaRequired": null,
@@ -103,10 +103,39 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-21",
+        "source": "UAE Ministry of Foreign Affairs and U.S. Department of State"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.mofa.gov.ae/en/missions/new-york/uae-relationships?tab=uae-tourism",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Visa Requirements for US Citizens (Regular Passport Only)",
+        "verificationPath": "UAE Consulate in New York > UAE Tourism > Visa Requirements for US Citizens",
+        "exactQuote": "90 days non-renewable, whether continuously or intermittently, within 180 days calculated from the date of first entry",
+        "supportingSources": [
+          {
+            "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "Passport validity",
+            "verificationPath": "UAE government portal > Visa information > Check if you need a visa to enter the UAE",
+            "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+          },
+          {
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/united-arab-emirates.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "Stays of 90 days or less",
+            "verificationPath": "Travel.State.Gov > United Arab Emirates > Entry, Exit and Visa Requirements > Stays of 90 days or less",
+            "exactQuote": "U.S. citizens holding a regular (non-emergency) passport with an “M” or “F” marker, are eligible to receive a visa on arrival"
+          }
+        ]
+      }
     },
     {
       "to": {
