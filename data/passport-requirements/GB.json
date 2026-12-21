@@ -1106,12 +1106,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 240,
-        "maxStay": 240,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit The Bahamas visa-free for up to 240 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizen tourists normally receive up to 30 days without a visa. An extension can bring the total to at most eight months."
       },
       "documents": {
         "passport": {
@@ -1128,7 +1128,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A passport must remain valid for at least six months beyond the intended departure date from The Bahamas."
       },
       "transit": {
         "visaRequired": null,
@@ -1140,7 +1140,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.748"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/the-bahamas/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Passport validity requirements, Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Bahamas > Entry requirements > Passport validity requirements, Visa requirements",
+        "exactQuote": "You can usually stay in The Bahamas for up to 30 days without a visa.",
+        "confidence": "verified",
+        "notes": "Full British citizen passports for visits from the UK. These checks cover the visitor stay and passport validity. No other fields, including transit and blank pages, were verified."
+      }
     },
     {
       "to": {
