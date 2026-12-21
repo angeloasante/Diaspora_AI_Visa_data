@@ -3008,8 +3008,19 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "UK Standard Visitors need a passport or travel document valid throughout the visit. Zero indicates no extra months beyond the stay. The blank-page count was not checked.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor#check-you-meet-the-eligibility-requirements",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Overview > Check you meet the eligibility requirements",
+            "exactQuote": "It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -3033,7 +3044,7 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-12-10",
+      "lastUpdated": "2026-12-21",
       "source": {
         "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
         "governmentDomain": true,
@@ -3042,7 +3053,7 @@
         "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Mozambique",
         "exactQuote": "Mozambique",
         "confidence": "verified",
-        "notes": "Verified scope: visitor visa-national listing, published six-month Standard Visitor GBP base fee and usual overseas processing time only. Existing passport, document, transit, entry-multiplicity, eVisa and risk fields have not been independently reverified. The published GBP base fee is not a country-specific checkout total.",
+        "notes": "Verified scope: visitor visa-national listing, published six-month Standard Visitor GBP base fee and usual overseas processing time only. See documents.passport.source for passport validity. Other document, transit, entry-multiplicity, eVisa and risk fields have not been independently reverified. The published GBP base fee is not a country-specific checkout total.",
         "supportingSources": [
           {
             "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
