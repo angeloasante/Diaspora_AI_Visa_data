@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,40 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "DK",
+      "countryName": "Denmark",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "Passengers who would otherwise need a Danish airport transit visa are exempt if they stay in the international transit area and hold a valid US Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States.",
+      "additionalRequirements": "Connect between two non-Schengen flights at the same Danish airport without crossing border control. Check whether baggage collection or a terminal change requires entry.",
+      "notes": "No right to enter Denmark or continue on an intra-Schengen flight. Zero days means no visitor stay and does not specify a connection time limit.",
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng/pdf#page=26",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EU) 2019/1155 > Article 1(3) amending Visa Code Article 3(5)(b) > replacement Annex V > United States of America",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)",
+        "supportingSource": {
+          "url": "https://nyidanmark.dk/-/media/Files/US/Visum/Diverse-filer/Overview-of-travel-documents-visa-requirements-and-border-crossing-points130426.pdf",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "verificationPath": "Danish Ministry of Immigration and Integration > Overview of 13 April 2026 > VI. Airport transit visa requirements > exemption (3)",
+          "exactQuote": "guaranteeing unconditional readmission of the holder"
+        }
+      }
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 5
   }
 }
