@@ -72,12 +72,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 30,
-        "maxStay": 30,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit United Arab Emirates visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "multipleEntry": true,
+        "notes": "Visitors travelling from the UK on a full British citizen passport can spend up to 90 days in total during the 180 days starting with their first entry. They can split that allowance across visits. The UAE Ministry of Foreign Affairs lists the UK as visa free. UK guidance describes a free visitor stamp on arrival with no advance application. For this visit, the passport must remain valid for at least six months after arrival."
       },
       "documents": {
         "passport": {
@@ -103,10 +103,36 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-21",
+        "source": "UK Foreign, Commonwealth & Development Office and UAE Ministry of Foreign Affairs"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > United Arab Emirates > Entry requirements > Visa requirements",
+        "exactQuote": "up to 90 days over a 180-day period",
+        "confidence": "verified",
+        "notes": "Covers ordinary visitor travel only. The maximum is cumulative across visits. The policy field follows the UAE ministry's country classification.",
+        "supportingSources": [
+          {
+            "url": "https://www.mofa.gov.ae/en/Visa-Exemptions-For-Non-Citizen",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "The United Kingdom for Great Britain and Northern Ireland",
+            "exactQuote": "Visa Free"
+          },
+          {
+            "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Check if you need a visa to enter the UAE",
+            "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+          }
+        ]
+      },
+      "lastUpdated": "2026-12-21"
     },
     {
       "to": {
