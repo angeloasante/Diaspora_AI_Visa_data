@@ -4288,7 +4288,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -4301,7 +4301,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a visa-exempt tourist visit, the passport must remain valid throughout the stay, including the date of departure from Japan. No additional six months of validity is required."
       },
       "transit": {
         "visaRequired": null,
@@ -4313,7 +4313,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:45.211289"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.auckland.nz.emb-japan.go.jp/itpr_en/visa_faq.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "Frequently Asked Questions > Passport validity, Q2",
+        "verificationPath": "Consulate-General of Japan in Auckland > Frequently Asked Questions > Passport validity, Q2",
+        "exactQuote": "If your passport is not expired when you depart from Japan there should be no problem with your entry into Japan.",
+        "confidence": "verified",
+        "notes": "Verification covers only passport validity for short tourist stays. The blank-page count and other document fields were not assessed."
+      }
     },
     {
       "to": {
