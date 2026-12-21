@@ -6447,8 +6447,18 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For an NZeTA, count the three months from the intended departure date from New Zealand.",
+          "source": {
+            "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "When you request an NZeTA",
+            "verificationPath": "Immigration New Zealand > New Zealand Electronic Travel Authority (NZeTA) > Documents you need > When you request an NZeTA",
+            "exactQuote": "Your passport must be valid for at least 3 months after the date you intend to leave New Zealand."
+          }
         },
         "requirements": {
           "onwardTicket": true,
@@ -6472,7 +6482,7 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-11-16",
+      "lastUpdated": "2026-12-21",
       "source": {
         "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
         "governmentDomain": true,
@@ -6499,6 +6509,15 @@
             "pageSection": "Reusing your NZeTA",
             "verificationPath": "Immigration New Zealand > New Zealand Electronic Travel Authority (NZeTA) > Reusing your NZeTA",
             "exactQuote": "You can use your NZeTA to travel to New Zealand multiple times while it is valid."
+          },
+          {
+            "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "confidence": "verified",
+            "pageSection": "When you request an NZeTA",
+            "verificationPath": "Immigration New Zealand > New Zealand Electronic Travel Authority (NZeTA) > Documents you need > When you request an NZeTA",
+            "exactQuote": "Your passport must be valid for at least 3 months after the date you intend to leave New Zealand."
           }
         ]
       }
