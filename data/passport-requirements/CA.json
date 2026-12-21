@@ -4254,8 +4254,9 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 1,
+          "validForEntireStayRequired": true
         },
         "requirements": {
           "onwardTicket": false,
@@ -4267,7 +4268,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short tourist visit, the passport must cover the entire stay and have one blank page for the entry stamp. No additional months of validity are required after departure."
       },
       "transit": {
         "visaRequired": null,
@@ -4279,7 +4280,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/japan",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Japan > Entry and exit requirements > Passport > Regular Canadian passport",
+        "notes": "Passport validity and blank pages for ordinary passports on short tourist visits only. The blank-page rule is from the Consulate-General of Japan in Seattle, Traveling to Japan Quick Facts, PASSPORTS (8 July 2026)."
+      }
     },
     {
       "to": {
