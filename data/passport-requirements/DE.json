@@ -3873,7 +3873,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For eligible e-Tourist Visa applicants travelling on a passport from Germany, India lists these base fees in USD in its 8 September 2026 schedule. The 30-day fee is $10 for April to June and $25 for July to March. The one-year fee is $40 and the five-year fee is $200. Payment charges are additional. Check the official portal before paying."
       },
       "documents": {
         "passport": {
@@ -3902,7 +3902,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:41.743902"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "Indian Visa Online > e-Visa > fee link for e-Tourist Visa > PDF page 2, row 57 (Germany). Read across using the column headings on page 1 and check the fee note on page 4.",
+        "exactQuote": "10 25 40 200",
+        "notes": "The quote transcribes the four USD fee cells for Germany in table order. The footnote lists a 3% bank charge on applicable fees. Check the selected payment method at checkout. This source verifies the fee schedule only."
+      }
     },
     {
       "to": {
