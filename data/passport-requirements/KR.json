@@ -8,11 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 116,
-    "evisa": 25,
+    "evisa": 24,
     "visa_on_arrival": 41,
     "visa_required": 15,
     "total": 198,
-    "eta": 1
+    "eta": 2
   },
   "routes": [
     {
@@ -1417,14 +1417,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Republic of Korea citizens using a South Korean passport normally need an eTA to fly to Canada for a visit. Arrivals by land or sea, including cruises, generally need no eTA. Boarding a non-cruise boat from Saint-Pierre-et-Miquelon to Canada requires one. Check the official guidance for status-based exceptions."
       },
       "documents": {
         "passport": {
@@ -1453,7 +1453,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:25.531003"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "Canada.ca > What you need to enter Canada > Travellers who need an electronic travel authorization (eTA) > If you’re travelling by air > Republic of Korea; see also the land or sea section and its Saint-Pierre-et-Miquelon exception.",
+        "exactQuote": "Republic of Korea",
+        "confidence": "verified",
+        "notes": "Checked the visitor eTA classification and travel modes only. The other document, stay and transit fields have not been verified."
+      }
     },
     {
       "to": {
