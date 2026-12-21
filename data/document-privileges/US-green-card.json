@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,10 +1289,57 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "JM",
+      "countryName": "Jamaica",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "A visitor holding a valid U.S. Permanent Resident Card (Green Card) can use this exemption for direct travel between the United States and Jamaica, regardless of nationality. Do not apply it to an itinerary via a third country or to a U.S. visitor visa alone.",
+      "stayRule": "The immigration officer decides the initial period. For visitors applying for an extension, PICA sets total stay limits of 12 months for Commonwealth citizens and 6 months for other citizens. Citizenship determines the applicable ceiling. Check the period granted on arrival and request any extension before it expires.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry the valid Green Card, a valid passport or accepted travel document, proof of sufficient funds and a return or onward ticket to a destination where the visitor is admissible. Complete and sign the Immigration/Customs C5 form.",
+      "source": {
+        "url": "https://www.congenmiami.mfaft.gov.jm/visitor_to_jamaica",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "verificationPath": "Consulate General of Jamaica, Miami > Visitors To Jamaica > Requirements for Entry into Jamaica > paragraph on the Green Card and direct travel",
+        "exactQuote": "a valid United States Permanent Resident Card (Green Card), regardless of nationality do not require a visa to visit Jamaica"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.pica.gov.jm/node/98",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Passport, Immigration and Citizenship Agency > Extension of Stays > VISITOR > first paragraph",
+          "exactQuote": "maximum of 12 months stay on the island and Non-Commonwealth citizens are allowed a maximum of 6 months stay"
+        },
+        {
+          "url": "https://embwashington.mfaft.gov.jm/visitor_to_jamaica",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Embassy of Jamaica, Washington DC > Visitors To Jamaica > decision on admission and length of stay",
+          "exactQuote": "length of stay in the country rests with the Immigration Officer at the port of entry in Jamaica"
+        },
+        {
+          "url": "https://www.pica.gov.jm/node/96",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-21",
+          "confidence": "verified",
+          "verificationPath": "Passport, Immigration and Citizenship Agency > Travel Documents Required > initial list of documents for the immigration interview",
+          "exactQuote": "A completed and signed Immigration/Customs C5 form"
+        }
+      ],
+      "lastUpdated": "2026-12-21",
+      "notes": "No fixed day count applies to this card. The visitor ceilings are expressed in months, and the period granted at the border may be shorter. This record covers visits only."
     }
   ],
   "coverage": {
-    "visitDestinationCount": 23,
+    "visitDestinationCount": 24,
     "territoryDestinationCount": 5,
     "transitOnlyDestinationCount": 4
   }
