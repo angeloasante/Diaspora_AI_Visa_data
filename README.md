@@ -206,14 +206,14 @@ All data follows a strict schema. See [SCHEMA.md](SCHEMA.md) for full documentat
 <!-- LEADERBOARD:START -->
 | Rank | Contributor | Contributions | Countries |
 |------|-------------|---------------|-----------|
-| 🥇 | void389 | 113 | 107 |
-| 🥈 | samproductnotes-crypto | 12 | 4 |
-| 🥉 | gonzalogamiz | 11 | 9 |
-| 4 | Mhamed Askoure | 10 | 7 |
+| 🥇 | void389 | 150 | 128 |
+| 🥈 | gonzalogamiz | 17 | 19 |
+| 🥉 | Mhamed Askoure | 14 | 10 |
+| 4 | samproductnotes-crypto | 12 | 4 |
 | 5 | BeakDo | 10 | 0 |
 | 6 | Xiaolong Pan | 8 | 3 |
-| 7 | angeloasante | 6 | 128 |
-| 8 | LoganzZzZzZ | 6 | 4 |
+| 7 | LoganzZzZzZ | 8 | 4 |
+| 8 | angeloasante | 6 | 128 |
 | 9 | soundcake | 5 | 1 |
 | 10 | Joaquin B | 5 | 5 |
 <!-- LEADERBOARD:END -->
