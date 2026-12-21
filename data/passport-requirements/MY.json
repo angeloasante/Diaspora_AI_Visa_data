@@ -1815,8 +1815,8 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "Under the agreement effective 17 July 2025, Malaysian ordinary passport holders with at least six months of validity may make qualifying visits to China for tourism, family visits, business and other covered purposes. China counts the 30 days per entry from the day after arrival. Repeat entries are permitted, with a cumulative limit of 90 visa-free days in 180 days. China looks back 180 days including the entry date. A smaller remaining allowance limits the new stay. Employment and study require the appropriate visa in advance."
       },
       "documents": {
         "passport": {
@@ -1836,8 +1836,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "International transit is covered by the bilateral waiver for eligible ordinary passport holders within the same stay limits."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1845,7 +1845,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:57.588139"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://my.china-embassy.gov.cn/eng/fwzc/lsyw/qz/202508/t20250801_11681401.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Questions 2, 5, 6, 7 and 9",
+        "verificationPath": "Chinese Embassy in Malaysia > Services > Consular Affairs > Visa Application > FAQs on the China-Malaysia Mutual Visa Exemption Agreement",
+        "exactQuote": "the total stay does not exceed 90 days within any 180-day period",
+        "confidence": "verified",
+        "notes": "Question 5 explains the day after arrival, the lookback period, repeat entries and the remaining allowance. The agreement covers transit. Document fields are unchanged."
+      }
     },
     {
       "to": {
