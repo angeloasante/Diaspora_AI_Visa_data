@@ -484,15 +484,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "eVisitor (subclass 651)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For tourism, nationals of Sweden travelling on its passport can apply for an eVisitor before travel. If granted, it allows repeated visits over 12 months from grant, with up to 3 months per entry. Other visa options may apply."
       },
       "documents": {
         "passport": {
@@ -521,7 +521,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:15.266091"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "How long you can stay",
+        "verificationPath": "Home Affairs > Visa listing > eVisitor (subclass 651) > About this visa > How long you can stay",
+        "exactQuote": "Visit Australia as often as you wish in a 12-month period. Stay up to 3 months each time you enter Australia.",
+        "confidence": "verified",
+        "notes": "Only the eVisitor option and its entry terms were checked. Unrelated document and transit fields were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://www.legislation.gov.au/F2023L01264/asmade/2023-09-18/text/original/pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Schedule 1, item 33",
+            "verificationPath": "Federal Register of Legislation > LIN 23/064 > Schedule 1 > item 33",
+            "exactQuote": "a national of Sweden",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Can I go to Australia?",
+            "verificationPath": "Home Affairs > Entering Australia > Can I go to Australia?",
+            "exactQuote": "All other passport holders need the right visa to come to Australia.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
