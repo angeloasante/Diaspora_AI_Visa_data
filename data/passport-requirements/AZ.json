@@ -1368,13 +1368,17 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (temporary resident visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For an ordinary passport issued by Azerbaijan, a tourist visiting Canada generally needs a visitor visa. The individual application fee is CAD 100 for either single or multiple entry. IRCC decides which visa to issue. The separate CAD 85 individual biometrics fee applies only when biometrics are required. Check whether earlier biometrics are still valid before paying.",
+        "cost": {
+          "amount": 100,
+          "currency": "CAD"
+        }
       },
       "documents": {
         "passport": {
@@ -1403,7 +1407,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:53.314853"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Visa-required countries or territories",
+        "verificationPath": "Canada.ca > Entry requirements by country or territory > Travellers who need a visa > Azerbaijan",
+        "exactQuote": "Azerbaijan",
+        "confidence": "verified",
+        "notes": "Scope: ordinary tourist visits, individual visa fees and conditional biometrics fees only. Existing transit, document and other fields were not reverified.",
+        "supportingSources": [
+          {
+            "url": "https://ircc.canada.ca/english/information/fees/fees.asp",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Visitor visa and biometrics fee tables",
+            "verificationPath": "IRCC > Fee list > Visitor visa, then Biometrics (CAD)",
+            "exactQuote": "Visitor visa - per person",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/biometrics/when-to-give.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Temporary residence",
+            "verificationPath": "IRCC > Biometrics > When to give your biometrics",
+            "exactQuote": "only once every 10 years",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
