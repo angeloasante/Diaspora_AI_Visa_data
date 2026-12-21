@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 25,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,116 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "GR",
+      "countryName": "Greece",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid Canadian permanent resident card guaranteeing unconditional readmission exempts a traveler otherwise subject to the airport transit visa requirement in Greece from that requirement only.",
+      "stayDeadline": "International airside connection only. No permission to enter or stay in the Schengen area.",
+      "additionalRequirements": "Confirm that the airport and airline allow the entire transfer airside. An itinerary via Athens and a second Schengen airport requires separate entry eligibility, as does passing border control to collect bags.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628#page=56",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-21",
+        "verificationPath": "EUR-Lex > Visa Code (28 June 2024) > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card"
+      },
+      "notes": "See Article 3(5)(b) of Regulation (EC) 810/2009. The European Commission lists Greece among Schengen states at https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en. Check onward travel documents separately.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "HU",
+      "countryName": "Hungary",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid Canadian permanent resident card guaranteeing unconditional readmission exempts a traveler otherwise subject to the airport transit visa requirement in Hungary from that requirement only.",
+      "stayDeadline": "International airside connection only. No permission to enter or stay in the Schengen area.",
+      "additionalRequirements": "Confirm that the airport and airline allow the entire transfer airside. An itinerary via Budapest and a second Schengen airport requires separate entry eligibility, as does passing border control to collect bags.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628#page=56",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-21",
+        "verificationPath": "EUR-Lex > Visa Code (28 June 2024) > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card"
+      },
+      "notes": "See Article 3(5)(b) of Regulation (EC) 810/2009. The European Commission lists Hungary among Schengen states at https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en. Check onward travel documents separately.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "PT",
+      "countryName": "Portugal",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid Canadian permanent resident card guaranteeing unconditional readmission exempts a traveler otherwise subject to the airport transit visa requirement in Portugal from that requirement only.",
+      "stayDeadline": "International airside connection only. No permission to enter or stay in the Schengen area.",
+      "additionalRequirements": "Confirm that the airport and airline allow the entire transfer airside. An itinerary via Lisbon and a second Schengen airport requires separate entry eligibility, as does passing border control to collect bags.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628#page=56",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-21",
+        "verificationPath": "EUR-Lex > Visa Code (28 June 2024) > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card"
+      },
+      "notes": "See Article 3(5)(b) of Regulation (EC) 810/2009. The European Commission lists Portugal among Schengen states at https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en. Check onward travel documents separately.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "RO",
+      "countryName": "Romania",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid Canadian permanent resident card guaranteeing unconditional readmission exempts a traveler otherwise subject to the airport transit visa requirement in Romania from that requirement only.",
+      "stayDeadline": "International airside connection only. No permission to enter or stay in the Schengen area.",
+      "additionalRequirements": "Confirm that the airport and airline allow the entire transfer airside. An itinerary via Bucharest and a second Schengen airport requires separate entry eligibility, as does passing border control to collect bags.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628#page=56",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-21",
+        "verificationPath": "EUR-Lex > Visa Code (28 June 2024) > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card"
+      },
+      "notes": "See Article 3(5)(b) of Regulation (EC) 810/2009. The European Commission lists Romania among Schengen states at https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en. Check onward travel documents separately.",
+      "lastUpdated": "2026-12-21"
+    },
+    {
+      "country": "SE",
+      "countryName": "Sweden",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "conditions": "A valid Canadian permanent resident card guaranteeing unconditional readmission exempts a traveler otherwise subject to the airport transit visa requirement in Sweden from that requirement only.",
+      "stayDeadline": "International airside connection only. No permission to enter or stay in the Schengen area.",
+      "additionalRequirements": "Confirm that the airport and airline allow the entire transfer airside. An itinerary via Stockholm and a second Schengen airport requires separate entry eligibility, as does passing border control to collect bags.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=CELEX%3A02009R0810-20240628#page=56",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-21",
+        "verificationPath": "EUR-Lex > Visa Code (28 June 2024) > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card"
+      },
+      "notes": "See Article 3(5)(b) of Regulation (EC) 810/2009. The European Commission lists Sweden among Schengen states at https://home-affairs.ec.europa.eu/policies/schengen/schengen-area_en. Check onward travel documents separately.",
+      "lastUpdated": "2026-12-21"
     }
   ]
 }
