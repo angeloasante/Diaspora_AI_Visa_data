@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 127,
-    "evisa": 26,
+    "evisa": 25,
     "visa_on_arrival": 31,
     "visa_required": 14,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -1416,14 +1417,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Citizens of Denmark travelling on an ordinary passport from that country generally need an eTA to fly to Canada for a visit. Travel by land or sea, including by cruise ship, generally requires no eTA. An eTA is required to board a non-cruise vessel from Saint-Pierre-et-Miquelon. Personal exemptions may apply."
       },
       "documents": {
         "passport": {
@@ -1452,7 +1453,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:49.027773"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "Canada.ca > What you need to enter Canada > Travellers who need an electronic travel authorization (eTA) > If you’re travelling by air > eTA-required countries or territories > Denmark. See also the land and sea section and the Saint-Pierre-et-Miquelon exception below it.",
+        "exactQuote": "Denmark",
+        "notes": "The quoted list entry establishes the visitor eTA category in the air travel section. The adjacent sections describe exceptions by travel mode. Only the visitor authorization classification and its scope were checked."
+      }
     },
     {
       "to": {
