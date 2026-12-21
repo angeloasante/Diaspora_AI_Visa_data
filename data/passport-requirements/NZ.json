@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 116,
+    "visa_free": 115,
     "evisa": 25,
-    "visa_on_arrival": 39,
+    "visa_on_arrival": 40,
     "visa_required": 16,
     "total": 198,
     "eta": 2
@@ -486,14 +486,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
+        "policy": "voa",
+        "type": "Special Category visa (subclass 444)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
-        "onArrival": false,
+        "onArrival": true,
         "multipleEntry": false,
-        "notes": null
+        "notes": "New Zealand citizens travelling on a valid New Zealand passport can apply for a Special Category visa (SCV) when entering Australia. They do not need to apply in advance for this route. Australia grants the SCV only if the traveller meets its eligibility criteria."
       },
       "documents": {
         "passport": {
@@ -522,7 +522,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:44.977517"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/new-zealand-citizens/overview",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "verificationPath": "Australian Department of Home Affairs > Entering and leaving Australia > New Zealand citizens > Overview, opening paragraph and subclass 444 link",
+        "exactQuote": "When you enter Australia you can apply for a Special Category visa",
+        "confidence": "verified",
+        "notes": "Checked SCV eligibility in principle and when to apply. The advance visa flag remains false. Other passport, document and transit fields have not been verified."
+      }
     },
     {
       "to": {
