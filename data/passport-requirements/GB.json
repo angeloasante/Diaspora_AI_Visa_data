@@ -359,12 +359,14 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Argentina visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "United Kingdom citizens can visit Argentina visa-free for up to 90 days."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "For a British citizen visiting as a tourist, the passport must cover the planned stay."
         },
         "requirements": {
           "onwardTicket": true,
@@ -388,7 +390,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.748"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/argentina/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Argentina > Entry requirements > Passport validity requirements",
+        "exactQuote": "To enter Argentina, your passport must be valid for the proposed duration of your stay."
+      }
     },
     {
       "to": {
@@ -1628,12 +1639,14 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Chile visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "United Kingdom citizens can visit Chile visa-free for up to 90 days."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "For a British citizen visiting as a tourist, the passport should expire after the planned departure day."
         },
         "requirements": {
           "onwardTicket": true,
@@ -1657,7 +1670,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/chile/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Chile > Entry requirements > Passport validity requirements",
+        "exactQuote": "Your passport should have an ‘expiry date’ after the day you plan to leave Chile."
+      }
     },
     {
       "to": {
@@ -8788,12 +8810,14 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Uruguay visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "United Kingdom citizens can visit Uruguay visa-free for up to 90 days."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 1,
+          "validForEntireStayRequired": true,
+          "notes": "British visitors need a passport valid throughout the visit with at least one blank page for the entry stamp."
         },
         "requirements": {
           "onwardTicket": true,
@@ -8817,7 +8841,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/uruguay/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Uruguay > Entry requirements > Passport validity requirements",
+        "exactQuote": "To enter Uruguay, your passport must be valid for the duration of your stay and have at least one blank page for an entry stamp."
+      }
     },
     {
       "to": {
