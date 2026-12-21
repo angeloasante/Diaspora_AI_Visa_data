@@ -6112,12 +6112,14 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "notes": "Tourist visits are visa-free for up to 180 days. Check the authorized length of stay on arrival."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "A regular Canadian passport must cover the expected stay. Check the permitted stay on arrival, as the full 180 days are not guaranteed."
         },
         "requirements": {
           "onwardTicket": false,
@@ -6141,7 +6143,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:01.085748"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/mexico",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "confidence": "verified",
+        "pageSection": "Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Destinations > Mexico > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for the expected duration of your stay in Mexico."
+      }
     },
     {
       "to": {
