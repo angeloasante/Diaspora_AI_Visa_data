@@ -3547,15 +3547,19 @@
       "region": "asia",
       "popularFor": [],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "voa",
-        "type": null,
+        "type": "B1 tourist visa on arrival",
         "freeDays": null,
-        "maxStay": null,
-        "evisa": false,
+        "maxStay": 30,
+        "evisa": true,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": "Visa on arrival available for United Kingdom citizens at Indonesia ports of entry. Bring sufficient funds, return ticket, and hotel booking."
+        "notes": "British citizens visiting for tourism need a visa and can obtain one at eligible entry points. An electronic visa is also available before travel. The single-entry B1 permits 30 days from arrival. One extension can bring the total to 60 days. Carry proof of onward or return travel.",
+        "cost": {
+          "amount": 500000,
+          "currency": "IDR"
+        }
       },
       "documents": {
         "passport": {
@@ -3581,10 +3585,28 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-21",
+        "source": "www.gov.uk"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/indonesia/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Visa requirements",
+        "verificationPath": "GOV.UK > Indonesia travel advice > Entry requirements > Visa requirements",
+        "exactQuote": "You must have a visa to visit Indonesia.",
+        "supportingSources": [
+          {
+            "url": "https://jakartapusat.imigrasi.go.id/layanan/warga-negara-asing-wna/visa-republik-indonesia/b1-visa-saat-kedatangan-wisata",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Jenis visa, Masa tinggal, Biaya (PNBP), Pengajuan visa",
+            "verificationPath": "Kantor Imigrasi Jakarta Pusat > Visa Republik Indonesia > B1 Visa Saat Kedatangan Wisata",
+            "exactQuote": "Biaya visa B1 Rp500.000"
+          }
+        ]
+      }
     },
     {
       "to": {

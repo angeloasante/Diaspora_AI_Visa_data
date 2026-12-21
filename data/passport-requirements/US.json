@@ -3628,15 +3628,19 @@
       "region": "asia",
       "popularFor": [],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "voa",
-        "type": null,
+        "type": "B1 tourist visa on arrival",
         "freeDays": null,
-        "maxStay": null,
-        "evisa": false,
+        "maxStay": 30,
+        "evisa": true,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": "Visa on arrival available for United States citizens at Indonesia ports of entry. Bring sufficient funds, return ticket, and hotel booking."
+        "notes": "US citizens visiting for tourism need a visa and can obtain one at eligible entry points. The US guidance lists advance electronic applications for arrivals at Jakarta or Bali airports. The single-entry B1 permits 30 days from arrival. One extension can bring the total to 60 days. Carry proof of onward or return travel.",
+        "cost": {
+          "amount": 500000,
+          "currency": "IDR"
+        }
       },
       "documents": {
         "passport": {
@@ -3662,10 +3666,28 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-21",
+        "source": "travel.state.gov"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-21",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/indonesia.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-21",
+        "pageSection": "Tourist visa requirements and Visa-on-Arrival",
+        "verificationPath": "Travel.State.gov > Indonesia > Travel requirements > Tourist visa requirements; Travel guidance > Entry, exit, and visa requirements > Visas > Visa-on-Arrival",
+        "exactQuote": "You can apply for a 30-day electronic visa in advance if arriving at airports in Jakarta or Bali.",
+        "supportingSources": [
+          {
+            "url": "https://jakartapusat.imigrasi.go.id/layanan/warga-negara-asing-wna/visa-republik-indonesia/b1-visa-saat-kedatangan-wisata",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-21",
+            "pageSection": "Jenis visa, Masa tinggal, Biaya (PNBP), Pengajuan visa",
+            "verificationPath": "Kantor Imigrasi Jakarta Pusat > Visa Republik Indonesia > B1 Visa Saat Kedatangan Wisata",
+            "exactQuote": "Biaya visa B1 Rp500.000"
+          }
+        ]
+      }
     },
     {
       "to": {
