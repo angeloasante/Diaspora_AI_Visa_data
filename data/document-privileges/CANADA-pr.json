@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,36 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "ME",
+      "countryName": "Montenegro",
+      "region": "europe",
+      "conditions": "Travelers with a valid foreign travel document and a valid Canadian permanent resident card may enter Montenegro, transit or visit without a Montenegrin visa for up to 30 days or until the residence permit expires, whichever comes first.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "The travel document normally must have been issued within the last ten years and remain valid for at least three months after planned departure. Special rules apply in justified emergencies.",
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.gov.me/clanak/izmjene-viznog-rezima-koje-se-primjenjuju-od-1-novembra-2026-godine-servisne-informacije",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "confidence": "verified",
+        "verificationPath": "Ministarstvo vanjskih poslova > Izmjene viznog režima (1 November 2026) > Ulazak u Crnu Goru na osnovu važeće strane vize ili dozvole boravka > second paragraph",
+        "exactQuote": "boraviti u Crnoj Gori do 30 dana, a najduže do isteka važenja dozvole boravka",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.me/en/article/visas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "verificationPath": "Ministry of Foreign Affairs > Visas > Do I need a visa for Montenegro? > residence permits, then travel document validity",
+            "exactQuote": "Japan, Canada, New Zealand, the Republic of Ireland"
+          }
+        ]
+      },
+      "notes": "Use the residence permit provision. A Canadian visa is a separate basis for travel."
     }
   ]
 }
