@@ -7,10 +7,11 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 102,
-    "evisa": 35,
+    "visa_free": 103,
+    "evisa": 33,
     "visa_on_arrival": 32,
     "visa_required": 29,
+    "eta": 1,
     "total": 198
   },
   "routes": [
@@ -2935,19 +2936,35 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic travel authorisation (ETA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For an ordinary tourist visit, apply before travel for an ETA or a Standard Visitor visa unless exempt. Fee and timing here cover only the ETA. It generally lasts two years or until the linked passport expires, whichever comes first. A visit is usually up to six months. Entry is not guaranteed.",
+        "cost": {
+          "amount": 20,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually within a day, but allow up to 3 working days",
+        "applicationUrl": "https://www.gov.uk/eta/apply"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Keep the passport valid throughout the visit. Zero denotes no additional fixed-month buffer. The existing blank-page field was not checked.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "Check you meet the eligibility requirements",
+            "exactQuote": "You must have a passport or travel document to enter the UK. It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2971,7 +2988,43 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:11.337477"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.gov.uk/check-uk-visa/y/the-bahamas/no/tourism",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "confidence": "verified",
+        "pageSection": "Information based on your answers",
+        "exactQuote": "You'll need an electronic travel authorisation (ETA) or a visa",
+        "verificationPath": "Check if you need a UK visa > The Bahamas > Dual British or Irish citizen: No > Tourism or visiting family and friends",
+        "notes": "Ordinary tourist visit only. Check exemptions separately. No change to transit rules or unverified blank-page counts.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "ETANL 1.1(c)",
+            "exactQuote": "The Bahamas"
+          },
+          {
+            "url": "https://www.gov.uk/eta/apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "Apply for an ETA",
+            "exactQuote": "You’ll usually get a decision by email within a day, but it can take up to 3 working days."
+          },
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-electronic-travel-authorisation",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "ETA 4.1 and ETA 4.2",
+            "exactQuote": "A person holding a valid ETA may make multiple journeys to the UK"
+          }
+        ]
+      }
     },
     {
       "to": {
