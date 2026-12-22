@@ -7,10 +7,10 @@
   "lastUpdated": "2026-10-07",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 99,
-    "evisa": 38,
+    "visa_free": 100,
+    "evisa": 36,
     "visa_on_arrival": 26,
-    "visa_required": 35,
+    "visa_required": 36,
     "total": 198
   },
   "routes": [
@@ -2998,12 +2998,28 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Visa required for Trinidad and Tobago nationals visiting the United Kingdom. Standard Visitor applications are made online before travel."
+        "notes": "For an ordinary tourist visit without an exemption, apply before travelling. The published fee is for a visit of up to six months. Processing times are estimates.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually within 3 weeks after applying online, proving identity and providing documents",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Keep the passport valid throughout the visit. Zero denotes no additional fixed-month buffer. The existing blank-page field was not checked.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "Check you meet the eligibility requirements",
+            "exactQuote": "You must have a passport or travel document to enter the UK. It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -3027,15 +3043,51 @@
         "lastChecked": "2026-10-07",
         "source": "GOV.UK visa requirements for international carriers"
       },
-      "lastUpdated": "2026-10-07T00:00:00.000Z",
+      "lastUpdated": "2026-12-22",
       "source": {
-        "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+        "url": "https://www.gov.uk/check-uk-visa/y/trinidad-and-tobago/no/tourism/no",
         "governmentDomain": true,
-        "accessedDate": "2026-10-07",
-        "verificationPath": "GOV.UK > UK visa requirements for international carriers > Nationals of countries and territories who need a visa to enter or transit the UK",
-        "exactQuote": "Trinidad and Tobago",
+        "accessedDate": "2026-12-22",
         "confidence": "verified",
-        "notes": "Scope limited to correcting the visitor-entry visa requirement. Transit exceptions are not changed."
+        "pageSection": "Information based on your answers",
+        "exactQuote": "You’ll need a visa to come to the UK",
+        "verificationPath": "Check if you need a UK visa > Trinidad and Tobago > Dual British or Irish citizen: No > Tourism or visiting family and friends > Travelling with or visiting partner or family: No",
+        "notes": "Ordinary tourist visit only. Check exemptions separately. No change to transit rules or unverified blank-page counts.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "VN 1.1(a)",
+            "exactQuote": "Trinidad and Tobago"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "Standard Visitor fee",
+            "exactQuote": "A Standard Visitor visa costs £135 for up to 6 months."
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "pageSection": "How long it takes to get a decision",
+            "exactQuote": "Once you’ve applied online, proved your identity and provided your documents, you’ll usually get a decision on your visa within 3 weeks."
+          },
+          {
+            "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+            "governmentDomain": true,
+            "accessedDate": "2026-10-07",
+            "verificationPath": "GOV.UK > UK visa requirements for international carriers > Nationals of countries and territories who need a visa to enter or transit the UK",
+            "exactQuote": "Trinidad and Tobago",
+            "confidence": "verified",
+            "notes": "Scope limited to correcting the visitor-entry visa requirement. Transit exceptions are not changed."
+          }
+        ]
       }
     },
     {
