@@ -8,9 +8,10 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 119,
-    "evisa": 29,
+    "evisa": 28,
     "visa_on_arrival": 34,
     "visa_required": 16,
+    "eta": 1,
     "total": 198
   },
   "routes": [
@@ -9060,14 +9061,15 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic System for Travel Authorization (ESTA)",
         "freeDays": null,
-        "maxStay": null,
-        "evisa": true,
+        "maxStay": 90,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For eligible Visa Waiver Program visitors only. An e-passport and approved ESTA are required before travel for tourism or business. The 90-day limit is per visit. A valid ESTA generally allows multiple trips but does not guarantee admission.",
+        "applicationUrl": "https://esta.cbp.dhs.gov/"
       },
       "documents": {
         "passport": {
@@ -9096,7 +9098,26 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:04.413402"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.dhs.gov/visa-waiver-program",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "VWP Countries and Electronic System for Travel Authorization (ESTA)",
+        "verificationPath": "U.S. Visa Waiver Program > VWP Countries > Current Program Countries > Slovakia. Check the overview for the 90-day limit and the ESTA section for pre-travel approval.",
+        "exactQuote": "Eligible citizens or nationals from VWP countries must obtain approval through ESTA prior to traveling to the United States under the VWP.",
+        "confidence": "verified",
+        "notes": "Visitor authorization only. Separate document and transit fields have not been reverified.",
+        "supportingSources": [
+          {
+            "url": "https://www.usa.gov/visa-waiver-esta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "How to request a travel authorization to the U.S. through ESTA",
+            "exactQuote": "It also allows multiple visits to the U.S. within that period without having to apply for another travel approval."
+          }
+        ]
+      }
     },
     {
       "to": {
