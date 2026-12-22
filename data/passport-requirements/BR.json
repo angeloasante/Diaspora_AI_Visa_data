@@ -8,11 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 110,
-    "evisa": 27,
+    "evisa": 26,
     "visa_on_arrival": 36,
     "visa_required": 24,
     "total": 198,
-    "eta": 1
+    "eta": 2
   },
   "routes": [
     {
@@ -6644,23 +6644,23 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "New Zealand Electronic Travel Authority (NZeTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Brazilian passport holders visiting as visa-waiver tourists normally need an NZeTA before travel. It can be used for repeat journeys while valid. A Visa Waiver Visitor Visa is granted at the border only if the visitor qualifies. Visits are limited to three months each and six months in any 12-month period."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -6668,7 +6668,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For ordinary visa-waiver air travel, the passport must remain valid for at least three months after planned departure from New Zealand. Carry a paid ticket out and be ready to show sufficient funds if requested."
       },
       "transit": {
         "visaRequired": null,
@@ -6680,7 +6680,35 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:41.737858"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "List of visa waiver countries and territories",
+        "exactQuote": "Brazil",
+        "notes": "Confirms the country on the waiver list and the need for advance travel authority. See supporting sources for the arrival visa, limits and entry conditions. Blank pages and transit are outside this check.",
+        "verificationPath": "Immigration New Zealand > Visit > What you need to visit New Zealand > Visa waiver countries and territories > Brazil",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Authority to travel",
+            "exactQuote": "You must have an NZeTA before you travel to New Zealand.",
+            "notes": "See also Who can apply for exemptions, How long you can stay, Maximum time in New Zealand, Enough money to live on, Leaving New Zealand and When you check in and arrive."
+          },
+          {
+            "url": "https://www.immigration.govt.nz/visas/new-zealand-electronic-travel-authority-nzeta/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Reusing your NZeTA",
+            "exactQuote": "You can use your NZeTA to travel to New Zealand multiple times while it is valid.",
+            "notes": "Repeat travel remains subject to a separate entry decision for each visit."
+          }
+        ]
+      }
     },
     {
       "to": {
