@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,43 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "IS",
+      "countryName": "Iceland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "Passengers who would otherwise need an Icelandic airport transit visa are exempt with a valid US Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States. Both the incoming and outgoing flights must connect Iceland with non-Schengen countries.",
+      "transitOnly": true,
+      "stayDeadline": "Remain in the international transit area until the onward flight. No stay in Iceland is authorized.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Travel on a valid national passport. Confirm an airside transfer at the same airport and check bags through to the final destination. Collecting baggage after border control or flying onward to another Schengen airport requires separate entry clearance.",
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2009/810/2024-06-28/eng",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Visa Code > Article 3(5)(b) > Annex V > United States of America",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)",
+        "supportingSources": [
+          {
+            "url": "https://island.is/en/do-you-need-a-visa/airport-transit-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "verificationPath": "Directorate of Immigration > Check if you need a visa to travel to Iceland > Airport Transit Visa > Exemptions > second paragraph and refugee travel document note",
+            "exactQuote": "Canada, Japan, San Marino or the United States of America guaranteeing the holder's unconditional readmission"
+          }
+        ]
+      },
+      "notes": "This record does not cover Canadian or US refugee travel documents. Iceland requires a Schengen visa even for airport transit on those documents when the traveler’s nationality requires a visa to visit Iceland."
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 5
   }
 }

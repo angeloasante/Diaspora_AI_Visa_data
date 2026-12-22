@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,38 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "IS",
+      "countryName": "Iceland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "Passengers who would otherwise need an Icelandic airport transit visa are exempt with a valid Canadian permanent resident card guaranteeing unconditional readmission to Canada. Both the incoming and outgoing flights must connect Iceland with non-Schengen countries.",
+      "transitOnly": true,
+      "stayDeadline": "Remain in the international transit area until the onward flight. No stay in Iceland is authorized.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Travel on a valid national passport. Confirm an airside transfer at the same airport and check bags through to the final destination. Collecting baggage after border control or flying onward to another Schengen airport requires separate entry clearance.",
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2009/810/2024-06-28/eng",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Visa Code > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card",
+        "supportingSources": [
+          {
+            "url": "https://island.is/en/do-you-need-a-visa/airport-transit-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "confidence": "verified",
+            "verificationPath": "Directorate of Immigration > Check if you need a visa to travel to Iceland > Airport Transit Visa > Exemptions > second paragraph and refugee travel document note",
+            "exactQuote": "Canada, Japan, San Marino or the United States of America guaranteeing the holder's unconditional readmission"
+          }
+        ]
+      },
+      "notes": "This record does not cover Canadian or US refugee travel documents. Iceland requires a Schengen visa even for airport transit on those documents when the traveler’s nationality requires a visa to visit Iceland."
     }
   ]
 }
