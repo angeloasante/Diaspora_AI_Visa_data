@@ -7,11 +7,12 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 122,
+    "visa_free": 121,
     "evisa": 27,
     "visa_on_arrival": 34,
     "visa_required": 15,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -2935,18 +2936,22 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 180,
+        "policy": "eta",
+        "type": "Electronic Travel Authorisation (ETA)",
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "For ordinary tourist visits, obtain an ETA or a Standard Visitor visa unless exempt. An ETA permits repeated trips, usually for up to six months per visit, while valid. It normally lasts two years or until the passport expires, whichever comes first. Entry is assessed at the border.",
+        "cost": {
+          "amount": 20,
+          "currency": "GBP"
+        }
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -2959,7 +2964,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must cover the entire UK stay. No additional six-month validity period is specified for this visit."
       },
       "transit": {
         "visaRequired": null,
@@ -2971,7 +2976,36 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:16.692389"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.gov.uk/check-uk-visa/y/switzerland/no/tourism",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "Tourism result and What you need at the UK border",
+        "verificationPath": "GOV.UK > Check if you need a UK visa > Switzerland > no British or Irish dual citizenship > Tourism or visiting family and friends",
+        "exactQuote": "You'll need an electronic travel authorisation (ETA) or a visa",
+        "passportQuote": "Your passport should be valid for the whole of your stay in the UK.",
+        "confidence": "verified",
+        "notes": "Ordinary tourism only. Checked authorisation, ETA price, validity and passport coverage. Other pre-existing fields were not verified.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Overview",
+            "verificationPath": "GOV.UK > Get an ETA > Overview",
+            "exactQuote": "costs £20."
+          },
+          {
+            "url": "https://www.gov.uk/eta/apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "How long it lasts",
+            "verificationPath": "GOV.UK > Get an ETA > Apply > How long it lasts",
+            "exactQuote": "as many times as you want"
+          }
+        ]
+      }
     },
     {
       "to": {
