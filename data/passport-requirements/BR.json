@@ -6106,13 +6106,13 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa without permission to work",
         "freeDays": null,
         "maxStay": null,
-        "evisa": false,
+        "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Unless exempt, a Brazilian tourist needs a visa before travel. From 5 February 2026, eligible Brazilian passport holders can apply online for one entry by air for a visit of less than 180 days without paid work. For land or sea entry, or multiple entries, use the consular route if a visa is required. Check the consulate's exemptions for holders of qualifying visas or permanent residence."
       },
       "documents": {
         "passport": {
@@ -6141,7 +6141,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:41.737858"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.gob.mx/sre/prensa/visa-electronica-para-nacionales-de-brasil",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "Comunicado No. 021/2026, opening paragraph",
+        "exactQuote": "para una sola entrada exclusivamente por vía aérea",
+        "notes": "The eVisa is an option for qualifying arrivals by air. The underlying visitor visa requirement is unchanged. The 180-day document validity does not establish how long a visitor is admitted for. Passport validity, blank pages and transit fields were not reviewed.",
+        "verificationPath": "Secretaría de Relaciones Exteriores > Prensa > Visa electrónica para nacionales de Brasil > Comunicado No. 021/2026",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://consulmex.sre.gob.mx/riodejaneiro/index.php/es/visas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Visa electrónica",
+            "exactQuote": "ingresando exclusivamente por vía aérea",
+            "notes": "The consulate specifies the effective date, short visits without paid work and the single-entry limit. See also NO NECESITAN VISA LAS PERSONAS QUE for exemptions."
+          }
+        ]
+      }
     },
     {
       "to": {
