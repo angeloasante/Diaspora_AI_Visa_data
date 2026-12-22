@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 126,
-    "evisa": 26,
+    "evisa": 25,
     "visa_on_arrival": 31,
     "visa_required": 15,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -1416,14 +1417,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Citizens of Germany travelling on an ordinary national passport generally need an eTA to fly to Canada for a visit or transit. No visitor visa is normally required. Land and sea arrivals generally do not need an eTA, except non-cruise boats from Saint-Pierre-et-Miquelon. Check personal exemptions before travel."
       },
       "documents": {
         "passport": {
@@ -1443,8 +1444,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "An eTA is generally required for air transit. Personal exemptions may apply."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1452,7 +1453,26 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:41.566685"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/check-visa-eta.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "confidence": "verified",
+        "pageSection": "Travellers who need an electronic travel authorization (eTA)",
+        "verificationPath": "IRCC > Check if you need a visa or eTA to travel to Canada > Travellers who need an electronic travel authorization (eTA) > If you’re travelling by air > Germany. See the land and sea rules and exemptions on the same page.",
+        "exactQuote": "Germany",
+        "notes": "Scope limited to the ETA policy, visa status, repeat visits and conditions in visa.notes. Other document fields have not been reassessed.",
+        "supportingSources": [
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/eta/facts.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "What is an Electronic Travel Authorization?",
+            "exactQuote": "With a valid eTA, you can travel to Canada as often as you want for short stays"
+          }
+        ]
+      }
     },
     {
       "to": {
