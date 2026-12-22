@@ -8412,12 +8412,12 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Turkey visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizen tourists may visit without a visa for up to 90 days in any 180-day period. Check the 150-day passport requirement measured from arrival. This record is for visitors, not residents."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": null,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -8429,7 +8429,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For British citizen tourists, the passport must expire at least 150 days after arrival and have at least one blank page. The separate six-month rule applies to people living in Turkey."
       },
       "transit": {
         "visaRequired": null,
@@ -8441,7 +8441,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/turkey/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "Passport validity requirements and Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Turkey > Entry requirements > Passport validity requirements",
+        "exactQuote": "at least 150 days after the date you arrive",
+        "confidence": "verified",
+        "notes": "The same sentence gives the one-page minimum. The following paragraph covers residents separately. No exact month conversion is possible."
+      }
     },
     {
       "to": {
