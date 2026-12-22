@@ -7,11 +7,12 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 120,
+    "visa_free": 119,
     "evisa": 27,
     "visa_on_arrival": 34,
     "visa_required": 17,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -2935,19 +2936,30 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 180,
+        "policy": "eta",
+        "type": "Electronic Travel Authorisation (ETA)",
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "For ordinary tourist visits, get an ETA before travelling unless an exemption applies or you already hold a valid UK visa or permission to enter or stay. A valid ETA can cover multiple trips. A Standard Visitor can usually stay for up to 6 months. An ETA does not guarantee admission."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "The passport must cover the entire visit. Zero means no extra months of validity after the planned stay.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "whole of your stay",
+            "confidence": "verified"
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2971,7 +2983,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:14:58.923695"
+      "lastUpdated": "2026-12-22",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-22",
+        "pageSection": "ETANL 1.1, item 56",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix ETA National List > ETANL 1.1, item 56",
+        "exactQuote": "Czechia",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "Overview",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Overview",
+            "exactQuote": "up to 6 months",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.gov.uk/eta/apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-22",
+            "pageSection": "How long it lasts",
+            "verificationPath": "GOV.UK > Apply for an ETA > How long it lasts",
+            "exactQuote": "as many times",
+            "confidence": "verified"
+          }
+        ],
+        "notes": "Verified the UK ETA requirement, repeat trips, usual visitor stay and passport validity for ordinary tourism only. Existing blank-page, transit and other document fields were not checked."
+      }
     },
     {
       "to": {
