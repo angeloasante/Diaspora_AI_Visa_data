@@ -291,12 +291,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 180,
-        "maxStay": null,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "notes": "Chinese citizens with valid ordinary passports may visit Armenia for tourism for up to 90 days in total in any 180-day period. Prior stays in that window count toward the limit. Use an authorized international passenger checkpoint. Longer stays, work, study, residence or news reporting require a visa in advance."
       },
       "documents": {
         "passport": {
@@ -316,16 +316,35 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The bilateral waiver covers transit with a valid ordinary passport within the stay limits. Use an authorized international passenger checkpoint."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-23",
+        "source": "Chinese Embassy in Armenia"
       },
-      "lastUpdated": "2026-01-19T04:05:40.434098"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://am.china-embassy.gov.cn/lsqw/lszj/fhqz/202502/t20250221_11560280.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Mutual exemption notice, second paragraph",
+        "exactQuote": "每180天内累计停留不超过90天",
+        "verificationPath": "Chinese Embassy in Armenia > Consular services > Ordinary passport exemption notice > paragraph 2",
+        "confidence": "verified",
+        "notes": "Scope limited to the ordinary-passport visa exemption, stay limits and transit. Existing passport validity, blank page and other document fields were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://www.arlis.am/hy/acts/149319",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "Agreement, Articles I and II",
+            "exactQuote": "for entry into, exit from or transit through"
+          }
+        ]
+      }
     },
     {
       "to": {
