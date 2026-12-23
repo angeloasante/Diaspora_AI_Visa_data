@@ -1766,7 +1766,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Under the China–Belarus agreement, holders of valid ordinary passports may stay visa-free for up to 30 days per visit and 90 days in total per calendar year. For longer stays, residence, study, employment, journalism or other activities requiring prior approval, obtain the appropriate visa before entry."
       },
       "documents": {
         "passport": {
@@ -1795,7 +1795,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:13.256264"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://by.china-embassy.gov.cn/chn/lsfw/lingshizhengjian/laihuaqianzheng/202611/t20261102_12051687.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Opening paragraph on the bilateral exemption for Belarusian ordinary passport holders",
+        "verificationPath": "Chinese Embassy in Belarus > 中国签证申办须知 (2 November 2026) > first paragraph",
+        "exactQuote": "累计停留每日历年内不超过90天",
+        "confidence": "verified",
+        "notes": "Scope limited to the ordinary-passport exemption, visit and cumulative limits and purpose restrictions. Other entry requirements were not reviewed."
+      }
     },
     {
       "to": {
