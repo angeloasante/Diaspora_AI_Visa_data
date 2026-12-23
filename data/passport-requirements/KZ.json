@@ -1809,13 +1809,13 @@
       "visa": {
         "required": false,
         "policy": "visa_free",
-        "type": null,
+        "type": "Visa-free entry",
         "freeDays": 30,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "Ordinary passport holders may visit for up to 30 days per entry and 90 days in total in a 180-day period. Each return uses the remaining allowance. The agreement covers private visits, business, tourism, medical care, international transport and transit. Other purposes or longer stays require the appropriate visa before entry."
       },
       "documents": {
         "passport": {
@@ -1835,16 +1835,33 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The ordinary-passport agreement covers transit within the same stay limits."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-23",
+        "source": "Chinese Embassy in Kazakhstan and consular guidance"
       },
-      "lastUpdated": "2026-01-19T04:15:51.332833"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://kz.china-embassy.gov.cn/lsfw/zhengjian/qianzheng/202604/t20260424_11899223.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Chinese Embassy in Kazakhstan → visa section → entry into force of the agreement, opening paragraph",
+        "exactQuote": "自入境之日起单次停留不超过30日，每180日累计停留不超过90日",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://english.www.gov.cn/news/202406/18/content_WS6670ee4ac6d0868f4e8e8426.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "State Council → FAQs About Visa-free Entry to China Under Mutual Visa Exemption Agreements → question I",
+            "exactQuote": "shall not exceed the remaining visa-free stay period."
+          }
+        ]
+      }
     },
     {
       "to": {
