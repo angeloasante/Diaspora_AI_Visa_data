@@ -6641,20 +6641,20 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
-            "recommended": false,
+            "recommended": true,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For visa-waiver visits, Immigration New Zealand specifies three months of passport validity after planned departure from New Zealand. Its glossary describes a one-month exception for countries whose consular offices in New Zealand can issue and renew passports. Confirm eligibility before relying on it. The Malaysian High Commission says it forwards applications to Putrajaya. Have a paid return or onward ticket. A cruise itinerary or a letter from the owner of a private craft can serve as evidence when leaving that way. Allow at least NZD 1,000 per month, reduced to NZD 400 per month if accommodation is prepaid. Keep proof of funds and any accommodation prepayment ready in case it is requested at check-in or on arrival. Immigration New Zealand recommends full medical cover."
       },
       "transit": {
         "visaRequired": null,
@@ -6662,20 +6662,29 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
-      },
-      "lastUpdated": "2026-11-16",
-      "source": {
-        "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
-        "governmentDomain": true,
-        "accessedDate": "2026-11-16",
         "confidence": "verified",
-        "pageSection": "List of visa waiver countries and territories",
-        "verificationPath": "Immigration New Zealand > Visa waiver countries and territories > List of visa waiver countries and territories > Malaysia",
-        "exactQuote": "Malaysia",
+        "lastChecked": "2026-12-23",
+        "source": "Immigration New Zealand"
+      },
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/before-you-travel-to-new-zealand/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "confidence": "verified",
+        "pageSection": "Check your passport or other travel document",
+        "verificationPath": "Immigration New Zealand → Before you travel to New Zealand → Check your passport or other travel document",
+        "exactQuote": "3 months after the date you plan to leave New Zealand.",
         "supportingSources": [
+          {
+            "url": "https://www.immigration.govt.nz/visit/what-you-need-to-visit-new-zealand/visa-waiver-countries-and-territories/",
+            "governmentDomain": true,
+            "accessedDate": "2026-11-16",
+            "confidence": "verified",
+            "pageSection": "List of visa waiver countries and territories",
+            "verificationPath": "Immigration New Zealand > Visa waiver countries and territories > List of visa waiver countries and territories > Malaysia",
+            "exactQuote": "Malaysia"
+          },
           {
             "url": "https://www.immigration.govt.nz/visas/visa-waiver-visitor-visa/",
             "governmentDomain": true,
@@ -6693,6 +6702,22 @@
             "pageSection": "Reusing your NZeTA",
             "verificationPath": "Immigration New Zealand > New Zealand Electronic Travel Authority (NZeTA) > Reusing your NZeTA",
             "exactQuote": "You can use your NZeTA to travel to New Zealand multiple times while it is valid."
+          },
+          {
+            "url": "https://www.immigration.govt.nz/formshelp/site-information/glossary",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "Immigration New Zealand → Glossary → Passports",
+            "verificationPath": "Immigration New Zealand → Glossary → Passports",
+            "exactQuote": "consular representation in New Zealand that is able to issue and renew passports"
+          },
+          {
+            "url": "https://www.kln.gov.my/web/nzl_wellington/passport_renewal",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "High Commission of Malaysia in Wellington → Passport Renewal → opening paragraph",
+            "verificationPath": "High Commission of Malaysia in Wellington → Passport Renewal → opening paragraph",
+            "exactQuote": "submit it to the Malaysian Immigration Department Headquarters in Putrajaya, Malaysia."
           }
         ]
       }
