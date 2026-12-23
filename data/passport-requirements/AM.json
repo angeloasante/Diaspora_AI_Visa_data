@@ -1762,11 +1762,11 @@
         "policy": "visa_free",
         "type": null,
         "freeDays": 90,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Armenian citizens with valid ordinary passports may visit mainland China for tourism for up to 90 days in total in any 180-day period. Earlier visits in the same window reduce the remaining allowance. Use an authorized international passenger checkpoint. Longer stays, work, study, residence or news reporting require a visa in advance."
       },
       "documents": {
         "passport": {
@@ -1786,16 +1786,35 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The bilateral waiver covers transit with a valid ordinary passport within the stay limits. Use an authorized international passenger checkpoint."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-23",
+        "source": "National Immigration Administration of China"
       },
-      "lastUpdated": "2026-01-19T04:15:55.101396"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://en.nia.gov.cn/n147418/n147463/c181470/content.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "No. 38, Armenia, ordinary passports, effective 2020.01.19",
+        "exactQuote": "The maximum stay is limited to 90 days within every 180-day period.",
+        "verificationPath": "Open Government > Policy Interpretation > Details of Mutual Visa Exemption Agreements > Armenia > Ordinary passports",
+        "confidence": "verified",
+        "notes": "Scope limited to the ordinary-passport visa exemption, stay limits and transit. Existing passport validity, blank page and other document fields were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://am.china-embassy.gov.cn/lsqw/lszj/fhqz/202502/t20250221_11560280.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "Notice, paragraphs 2 to 4",
+            "exactQuote": "在缔约另一方入境、出境或者过境"
+          }
+        ]
+      }
     },
     {
       "to": {
