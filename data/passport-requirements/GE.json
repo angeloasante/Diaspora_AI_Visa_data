@@ -1815,7 +1815,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Under the China–Georgia agreement, holders of valid ordinary passports may stay visa-free for up to 30 days per visit and 90 days in total in any 180-day period. Longer stays, residence, employment, study, media work and other activities requiring prior approval require the appropriate visa before travel."
       },
       "documents": {
         "passport": {
@@ -1835,8 +1835,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The same ordinary-passport exemption covers transit, subject to the 30-day single-stay limit and the 90-day total in any 180-day period."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1844,7 +1844,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:54.21583"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://ge.china-embassy.gov.cn/eng/xwdt/202405/t20240527_11312569.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Agreement on mutual visa exemption for holders of ordinary passports, first paragraph",
+        "verificationPath": "Chinese Embassy in Georgia > English explanation dated 28 May 2024 > first sentence, after the per-stay limit",
+        "exactQuote": "90 days in any 180-day-period",
+        "confidence": "verified",
+        "notes": "Scope limited to the ordinary-passport exemption, visit and cumulative limits, transit and purpose restrictions. Other entry requirements were not reviewed."
+      }
     },
     {
       "to": {
