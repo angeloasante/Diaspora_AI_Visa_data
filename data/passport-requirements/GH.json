@@ -7,10 +7,10 @@
   "lastUpdated": "2026-10-16T10:09:46Z",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 40,
+    "visa_free": 41,
     "evisa": 38,
     "visa_on_arrival": 0,
-    "visa_required": 120,
+    "visa_required": 119,
     "total": 198
   },
   "routes": [
@@ -10026,15 +10026,15 @@
         "business"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
-        "type": "Visitor visa",
-        "freeDays": null,
+        "required": false,
+        "policy": "visa_free",
+        "type": null,
+        "freeDays": 90,
         "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visitor visa required. Apply at South African High Commission Accra. Processing: 5-10 working days."
+        "notes": "Ordinary Ghanaian passport holders can visit for tourism or business without a visa for up to 90 days in total per calendar year. Count time spent on earlier visits in the same year. Check the rules for other purposes separately."
       },
       "documents": {
         "passport": {
@@ -10054,8 +10054,8 @@
         "notes": "Yellow fever certificate mandatory when coming from Ghana. Strict unabridged birth certificate rules for minors."
       },
       "transit": {
-        "visaRequired": true,
-        "notes": "Transit visa required if leaving international zone. Check requirements for connecting flights."
+        "visaRequired": false,
+        "notes": "South Africa also lists ordinary Ghanaian passport holders as exempt in transit. If entering South Africa during the connection, check the remaining visitor allowance and entry conditions."
       },
       "meta": {
         "riskLevel": "medium",
@@ -10063,7 +10063,28 @@
         "lastChecked": null,
         "source": null
       },
-      "lastUpdated": "2025-12-14T01:57:39.727631"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://dirco.gov.za/uk/visa-countries-waivers/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Passport Holders Exempt From South African Visas, point 2, Ghana",
+        "verificationPath": "South African High Commission in the United Kingdom > Visa countries waivers > Passport Holders Exempt From South African Visas > point 2, including transit > Ghana (ordinary passports)",
+        "exactQuote": "Ghana (ordinary passport holders 90 days per annum)",
+        "confidence": "verified",
+        "notes": "Scope covers the ordinary-passport visitor exemption, its annual limit and the transit exemption in point 2. The later diplomatic and service passport list is separate.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.za/news/speeches/minister-patricia-de-lille-2024-africa-travel-indaba-opening-14-may-2024",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "2024 Africa Travel Indaba opening, Ghana arrivals paragraph",
+            "verificationPath": "South African Government > Speeches > Minister Patricia de Lille, 14 May 2024 > find Ghana and the sentence after the January to March arrivals figure",
+            "exactQuote": "90 days within a calendar year, for purposes of business or tourism.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
