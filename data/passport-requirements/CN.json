@@ -537,11 +537,11 @@
         "policy": "visa_free",
         "type": null,
         "freeDays": 30,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "Chinese citizens with valid ordinary passports may visit Azerbaijan for tourism for up to 30 days per visit and 90 days in total in any 180-day period. Stays over 15 days require registration at the place of stay within 15 days of arrival. Check the intended border crossing separately. Longer stays, work, study, residence or news reporting require a visa in advance."
       },
       "documents": {
         "passport": {
@@ -561,16 +561,35 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The bilateral waiver covers transit with a valid ordinary passport within the stay limits. Check the intended crossing separately."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-23",
+        "source": "State Migration Service of Azerbaijan"
       },
-      "lastUpdated": "2026-01-19T04:05:40.434098"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://www.migration.gov.az/index.php/en/news_detail/16613",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Visa-free travel regime for Azerbaijan and China, paragraphs 2 and 3",
+        "exactQuote": "for a single stay not exceeding 30 days",
+        "verificationPath": "State Migration Service > News > Visa-free travel for Azerbaijan and China > stay and registration rules",
+        "confidence": "verified",
+        "notes": "Scope limited to the ordinary-passport visa exemption, stay limits and transit. Existing passport validity, blank page and other document fields were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://migration.gov.az/en/oyq/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "Registration upon place of stay, filing period",
+            "exactQuote": "after arrival in the country"
+          }
+        ]
+      }
     },
     {
       "to": {

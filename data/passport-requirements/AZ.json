@@ -7,10 +7,10 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 34,
+    "visa_free": 35,
     "evisa": 36,
     "visa_on_arrival": 37,
-    "visa_required": 91,
+    "visa_required": 90,
     "total": 198
   },
   "routes": [
@@ -1758,15 +1758,15 @@
         "tourism"
       ],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
+        "required": false,
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Azerbaijani citizens with valid ordinary passports may visit mainland China for tourism for up to 30 days per visit and 90 days in total in any 180-day period. A traveler with fewer than 30 visa-free days left may use only that balance. Longer stays, work, study, residence or news reporting require a visa in advance."
       },
       "documents": {
         "passport": {
@@ -1786,16 +1786,35 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The bilateral waiver covers transit with a valid ordinary passport within the stay limits. Check the intended crossing separately."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-23",
+        "source": "Embassy of Azerbaijan in China"
       },
-      "lastUpdated": "2026-01-19T04:15:53.314853"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://beijing.mfa.gov.az/en/category/visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "pageSection": "Visa, opening paragraph on ordinary passports, effective July 16, 2025",
+        "exactQuote": "a cumulative period of stay not exceeding ninety (90) days",
+        "verificationPath": "Embassy of Azerbaijan in China > Visa > opening paragraph on the bilateral agreement",
+        "confidence": "verified",
+        "notes": "Scope limited to the ordinary-passport visa exemption, stay limits and transit. Existing passport validity, blank page and other document fields were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://en.nia.gov.cn/n147418/n147463/c183401/content.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "pageSection": "Question 1, calculation of the remaining stay",
+            "exactQuote": "counting backward 180 days from any given day since entry"
+          }
+        ]
+      }
     },
     {
       "to": {
