@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 34,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,91 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "EE",
+      "countryName": "Estonia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. Travelers otherwise required to hold an airport transit visa in Estonia are exempt with a valid, unexpired US Permanent Resident Card (Form I-551) (including a valid card with no expiration date) guaranteeing unconditional readmission to the issuing country. Remain in the international transit area of one airport between two non-Schengen flights. No entry into the Schengen area is authorized.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm an airside transfer with the carrier and carry valid travel documents for the onward destination.",
+      "notes": "Zero days of visitor stay. If collecting baggage, checking in again or changing terminals requires crossing the border, or if the onward flight is within Schengen, check entry requirements separately.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng/pdf#page=26",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EU) 2019/1155 > replacement Annex V to the Visa Code > United States of America",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)"
+      },
+      "additionalSources": [
+        {
+          "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-23",
+          "confidence": "verified",
+          "verificationPath": "Estonian Ministry of Foreign Affairs > Application for a Schengen visa > Airport transit visa > exemption for residence permits with unrestricted return",
+          "exactQuote": "that guarantees unrestricted right of return"
+        },
+        {
+          "url": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-23",
+          "confidence": "verified",
+          "verificationPath": "European Commission > Visa Code Handbook I > airport transit exemptions > (c) holders of a valid residence permit, Annex 7C",
+          "exactQuote": "guaranteeing the holder’s unconditional readmission"
+        }
+      ],
+      "lastUpdated": "2026-12-23"
+    },
+    {
+      "country": "LV",
+      "countryName": "Latvia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. Travelers otherwise required to hold an airport transit visa in Latvia are exempt with a valid, unexpired US Permanent Resident Card (Form I-551) (including a valid card with no expiration date) guaranteeing unconditional readmission to the issuing country. Remain in the international transit area of one airport between two non-Schengen flights. No entry into the Schengen area is authorized.",
+      "maxStayDays": 0,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm an airside transfer with the carrier and carry valid travel documents for the onward destination.",
+      "notes": "Zero days of visitor stay. If collecting baggage, checking in again or changing terminals requires crossing the border, or if the onward flight is within Schengen, check entry requirements separately.",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2019/1155/oj/eng/pdf#page=26",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EU) 2019/1155 > replacement Annex V to the Visa Code > United States of America",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.pmlp.gov.lv/en/airport-transit",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-23",
+          "confidence": "verified",
+          "verificationPath": "Latvian Office of Citizenship and Migration Affairs > Airport transit > exemptions after the list of countries > second bullet, residence permits",
+          "exactQuote": "that grants them the right to return"
+        },
+        {
+          "url": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-23",
+          "confidence": "verified",
+          "verificationPath": "European Commission > Visa Code Handbook I > airport transit exemptions > (c) holders of a valid residence permit, Annex 7C",
+          "exactQuote": "guaranteeing the holder’s unconditional readmission"
+        }
+      ],
+      "lastUpdated": "2026-12-23"
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 6
   }
 }
