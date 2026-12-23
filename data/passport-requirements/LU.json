@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 125,
-    "evisa": 27,
+    "evisa": 26,
     "visa_on_arrival": 31,
     "visa_required": 15,
-    "total": 198
+    "total": 198,
+    "eta": 1
   },
   "routes": [
     {
@@ -9060,14 +9061,16 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic System for Travel Authorization (ESTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Eligible tourists using the Visa Waiver Program need an e-passport and approved ESTA before travel. Visits are limited to 90 days. An approval can cover multiple trips while valid, but admission is decided at the border. Travel history and dual nationality can affect eligibility. Visitors outside the program generally need a visa.",
+        "maxStayDays": 90,
+        "applicationUrl": "https://esta.cbp.dhs.gov/"
       },
       "documents": {
         "passport": {
@@ -9096,7 +9099,27 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:09.928663"
+      "lastUpdated": "2026-12-23",
+      "source": {
+        "url": "https://www.usa.gov/visa-waiver-esta",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-23",
+        "confidence": "verified",
+        "pageSection": "How to request a travel authorization to the U.S. through ESTA",
+        "verificationPath": "USA.gov > Visa Waiver Program and ESTA application > Find out the requirements for ESTA > How to request a travel authorization to the U.S. through ESTA",
+        "exactQuote": "up to 90 days per visit",
+        "supportingSources": [
+          {
+            "url": "https://travel.state.gov/content/travel/en/us-visas/tourism-visit/visa-waiver-program.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-23",
+            "confidence": "verified",
+            "pageSection": "Visa Waiver Program eligibility, ESTA and passport requirements",
+            "verificationPath": "Travel.State.Gov > U.S. Visas > Visa Waiver Program > designated countries > Luxembourg > ESTA and passport requirements",
+            "exactQuote": "Each Traveler Must Have a Valid ESTA"
+          }
+        ]
+      }
     },
     {
       "to": {
