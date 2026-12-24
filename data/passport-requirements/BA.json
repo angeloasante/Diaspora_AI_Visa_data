@@ -1766,7 +1766,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For valid ordinary passports of Bosnia and Herzegovina, count all days in mainland China in the rolling 180-day window ending on each day of stay. The bilateral exemption allows up to 90 days in that window. A new entry does not restart the allowance. Longer stays and activities requiring prior approval, including study, employment and media work, require the appropriate visa in advance."
       },
       "documents": {
         "passport": {
@@ -1786,8 +1786,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The ordinary-passport exemption also covers transit within the same 90-day allowance in any 180-day period."
       },
       "meta": {
         "riskLevel": "medium",
@@ -1795,7 +1795,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:17.690165"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://ba.china-embassy.gov.cn/eng/lsfw_7/201805/t20180529_2316950.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Main points in the Agreement, first two paragraphs",
+        "verificationPath": "Chinese Embassy in Bosnia and Herzegovina > Main points in the Agreement > opening paragraphs on reciprocal entry and transit",
+        "exactQuote": "entry into, exit from, stay in or transit through",
+        "confidence": "verified",
+        "notes": "This source confirms the ordinary-passport stay window, transit and exclusions under the bilateral agreement effective 29 May 2018. Other entry requirements were not verified."
+      }
     },
     {
       "to": {
