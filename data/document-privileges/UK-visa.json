@@ -14,7 +14,7 @@
     "description": "Valid UK visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 41,
+  "totalUnlocked": 44,
   "unlocks": [
     {
       "country": "AL",
@@ -811,6 +811,75 @@
           "confidence": "verified",
           "authority": "Singapore Immigration & Checkpoints Authority",
           "verificationPath": "Entering Singapore > Entry Requirements > general requirements for travelers seeking immigration clearance"
+        }
+      ]
+    },
+    {
+      "country": "JE",
+      "countryName": "Jersey",
+      "region": "europe",
+      "conditions": "For a short tourist side trip to Jersey from the UK during the same UK visit, a visitor admitted on a valid UK Standard Visitor visa can use that visa without applying for a separate Jersey visit visa.",
+      "maxStayDays": null,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Stay within the dates and conditions of the existing visitor permission. Check local travel document and carrier requirements before departure.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/common-travel-area/common-travel-area-accessible#visit-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "verificationPath": "UK Home Office > Common travel area (accessible) > section 2 (Crown Dependencies) and section 4.5 (Visit visa)",
+        "exactQuote": "the visit visa issued by the UK permits them to do so.",
+        "confidence": "verified"
+      },
+      "notes": "No new stay period is implied. This entry covers a side trip during a wider UK visit only. It does not cover a standalone itinerary, work, settlement or travel on an ETA alone.",
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "country": "GG",
+      "countryName": "Guernsey",
+      "region": "europe",
+      "conditions": "For a short tourist side trip to Guernsey from the UK during the same UK visit, a visitor admitted on a valid UK Standard Visitor visa can use that visa without applying for a separate Guernsey visit visa.",
+      "maxStayDays": null,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Stay within the dates and conditions of the existing visitor permission. Check local travel document and carrier requirements before departure.",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/common-travel-area/common-travel-area-accessible#visit-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "verificationPath": "UK Home Office > Common travel area (accessible) > section 2 (Crown Dependencies) and section 4.5 (Visit visa)",
+        "exactQuote": "a UK visit visa is sufficient",
+        "confidence": "verified"
+      },
+      "notes": "No new stay period is implied. This entry covers a side trip during a wider UK visit only. It does not cover a standalone itinerary, work, settlement or travel on an ETA alone.",
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "country": "IM",
+      "countryName": "Isle of Man",
+      "region": "europe",
+      "conditions": "For a short tourist side trip to the Isle of Man from the UK during the same UK visit, a visitor admitted on a valid UK Standard Visitor visa can use that visa without applying for a separate Isle of Man visit visa.",
+      "maxStayDays": null,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Stay within the dates and conditions of the existing visitor permission. Check local travel document and carrier requirements before departure.",
+      "source": {
+        "url": "https://www.gov.im/categories/travel-traffic-and-motoring/immigration/visit",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "verificationPath": "Isle of Man Government > Immigration > Visit > Visiting the Isle of Man if you hold a valid Visa for the British Isles",
+        "exactQuote": "you will be able to visit the Isle of Man without the need for a further visa.",
+        "confidence": "verified"
+      },
+      "notes": "No new stay period is implied. This entry covers a side trip during a wider UK visit only. It does not cover a standalone itinerary, work, settlement or travel on an ETA alone.",
+      "lastUpdated": "2026-12-24",
+      "additionalSources": [
+        {
+          "url": "https://www.gov.uk/government/publications/common-travel-area/common-travel-area-accessible#visit-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-24",
+          "verificationPath": "UK Home Office > Common travel area (accessible) > section 2 (Crown Dependencies) and section 4.5 (Visit visa)",
+          "confidence": "verified"
         }
       ]
     }
