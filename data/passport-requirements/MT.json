@@ -484,19 +484,23 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "eVisitor (subclass 651)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Citizens with an eligible national passport can apply outside Australia for a free eVisitor. Obtain the visa grant before travelling. It allows multiple visits during the 12 months from grant, with up to three months per entry. Non-citizen passports and certificates of identity do not qualify.",
+        "cost": {
+          "amount": 0,
+          "currency": "AUD"
+        }
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -509,7 +513,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A valid passport is needed to enter and leave Australia. There is no fixed six-month buffer. Check separate airline and transit-country requirements."
       },
       "transit": {
         "visaRequired": null,
@@ -517,11 +521,32 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-25",
+        "source": "Australian Department of Home Affairs and Australian High Commission in Singapore"
       },
-      "lastUpdated": "2026-01-19T04:15:08.350426"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "confidence": "verified",
+        "pageSection": "Have an eligible passport, How long you can stay and Cost",
+        "verificationPath": "Visa list > eVisitor (subclass 651) > Eligibility > Have an eligible passport > Malta; About this visa > How long you can stay",
+        "exactQuote": "You can stay in Australia for 3 months after each entry.",
+        "notes": "The Australian list includes Malta. The stay is expressed in calendar months, so no fixed number of days is inferred. This check covers the eVisitor terms and passport validity only.",
+        "supportingSources": [
+          {
+            "url": "https://singapore.embassy.gov.au/sing/visas-faq.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "confidence": "verified",
+            "pageSection": "Can I travel to Australia if my passport is valid for less than 6 months?",
+            "verificationPath": "Australian High Commission in Singapore > Frequently Asked Questions > passport validity",
+            "exactQuote": "Australia does not insist on six months passport validity."
+          }
+        ]
+      }
     },
     {
       "to": {
