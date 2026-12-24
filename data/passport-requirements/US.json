@@ -77,7 +77,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit United Arab Emirates visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "notes": "The UAE Ministry of Foreign Affairs lists United States of America as Visa Free for entry to the UAE. The UAE government portal states passports must be valid for at least 6 months from the date of entry. This verification covers visa-free status and passport validity only; the existing 30-day stay fields were not independently reverified against an official duration source."
       },
       "documents": {
         "passport": {
@@ -103,10 +103,31 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-24",
+        "source": "UAE Ministry of Foreign Affairs and UAE government portal"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Visa information to enter the country > United States of America",
+        "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions For Non Citizen > United States of America",
+        "exactQuote": "United States of America | Visa Free",
+        "confidence": "verified",
+        "notes": "Scope: visa.required, visa.policy and passport-validity note only. Existing freeDays/maxStay values are retained unchanged and were not reverified in this update.",
+        "supportingSources": [
+          {
+            "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "pageSection": "Note",
+            "verificationPath": "UAE government portal > Visa and Emirates ID > Check if you need a visa to enter the UAE > Note",
+            "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
