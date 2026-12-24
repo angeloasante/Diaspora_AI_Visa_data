@@ -9,9 +9,10 @@
   "summary": {
     "visa_free": 118,
     "evisa": 17,
-    "visa_on_arrival": 0,
-    "visa_required": 63,
-    "total": 198
+    "visa_on_arrival": 37,
+    "visa_required": 18,
+    "total": 198,
+    "eta": 8
   },
   "routes": [
     {
@@ -5977,32 +5978,32 @@
       "region": "africa",
       "popularFor": [],
       "visa": {
-        "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 90,
+        "required": true,
+        "policy": "voa",
+        "type": "Holiday visa",
+        "freeDays": null,
         "maxStay": 90,
-        "evisa": false,
-        "onArrival": false,
-        "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Namibia visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "evisa": true,
+        "onArrival": true,
+        "multipleEntry": true,
+        "notes": "A holiday on a full British citizen passport requires a visa. Apply online before travel or on arrival at a port offering that service. Some ports accept only e-visas. Check your port before travel. Multiple entry is possible within the validity period. Request the days needed, up to 90 days in a calendar year, and check the dates granted and your passport stamp. Work and volunteering require a different visa."
       },
       "documents": {
         "passport": {
           "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "blankPagesRequired": 3
         },
         "requirements": {
           "onwardTicket": true,
-          "proofOfFunds": false,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": true,
             "mandatory": false
           },
-          "yellowFeverCertificate": false
+          "yellowFeverCertificate": true
         },
-        "notes": null
+        "notes": "Count six months of passport validity from arrival. Carry a printed copy if using an e-visa. A yellow fever vaccination certificate is required when arriving from a country with a risk of transmission. Check the documents required for your application method and any additional rules for children."
       },
       "transit": {
         "visaRequired": null,
@@ -6011,10 +6012,31 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-24",
+        "source": "UK Foreign, Commonwealth & Development Office and Namibia Ministry of Home Affairs, Immigration, Safety and Security"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/namibia/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Passport validity requirements, Visa requirements and Vaccine requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Namibia > Entry requirements > Visa requirements",
+        "exactQuote": "From 1 April 2025 you will need a visa to visit Namibia.",
+        "confidence": "verified",
+        "notes": "Applies to holiday visits on a full British citizen passport. Work and volunteering require a different visa.",
+        "supportingSources": [
+          {
+            "url": "https://namibiaembassyusa.org/wp-content/uploads/2025/09/FactSheetVisaRequirementstoNamibia.pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "pageSection": "Ministry fact sheet, version 4, 28 May 2025, pp. 1, 2, 4–6",
+            "verificationPath": "Namibian Embassy in Washington, DC > Ministry visa fact sheet > p. 1 holiday visa > p. 2 other countries, no. 55 > p. 4 ports > pp. 5–6 applications",
+            "exactQuote": "You must state how many days you want the visa for.",
+            "notes": "Embassy-hosted Ministry publication. The UK appears in the group eligible to apply on arrival or online. The Ministry distinguishes ports and requires evidence of adequate funds. The online application section specifies printing the issued e-visa."
+          }
+        ]
+      }
     },
     {
       "to": {
