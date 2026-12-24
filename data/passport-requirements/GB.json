@@ -7989,11 +7989,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Eswatini visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizens can visit Eswatini without a visa for up to 30 days. Check the stay granted in the entry stamp."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -8006,7 +8006,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid for at least three months after arrival. Allow two blank pages for Eswatini and two additional blank pages if also travelling to South Africa."
       },
       "transit": {
         "visaRequired": null,
@@ -8015,10 +8015,20 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-24",
+        "source": "UK Foreign, Commonwealth & Development Office"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/eswatini/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements and Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Eswatini > Entry requirements > Passport validity requirements",
+        "exactQuote": "at least 3 months after the date you arrive and at least 2 blank pages for entry stamps.",
+        "notes": "For full British citizen passports from the UK. Checked passport validity, blank pages and the ordinary visitor exemption. Other document and transit fields are unchanged."
+      }
     },
     {
       "to": {
@@ -9258,12 +9268,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit South Africa visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizens can visit South Africa without a visa for up to 90 days for business or tourism. South African dual citizens aged 18 or over must use a South African passport to enter and leave."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": null,
+          "blankPagesRequired": 2,
+          "minimumValidityDays": 30
         },
         "requirements": {
           "onwardTicket": true,
@@ -9275,7 +9286,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid for at least 30 days after leaving South Africa and have at least two blank pages."
       },
       "transit": {
         "visaRequired": null,
@@ -9284,10 +9295,20 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-24",
+        "source": "UK Foreign, Commonwealth & Development Office"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/south-africa/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements and Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > South Africa > Entry requirements > Passport validity requirements",
+        "exactQuote": "at least 30 days after the date you leave South Africa and have at least 2 blank pages.",
+        "notes": "For full British citizen passports from the UK. Checked passport validity, blank pages and the ordinary visitor exemption. Other document and transit fields are unchanged."
+      }
     },
     {
       "to": {
