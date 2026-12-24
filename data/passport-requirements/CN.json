@@ -5926,12 +5926,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 90,
+        "freeDays": 60,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For a tourist visiting Mauritius on a valid ordinary Chinese passport, the bilateral exemption covers up to 60 days per stay. Check the period granted on the entry stamp and leave within that period."
       },
       "documents": {
         "passport": {
@@ -5960,7 +5960,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.809922"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://mu.china-embassy.gov.cn/eng/lsfw/visa/201706/t20170601_6782717.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Notice About Extending Duration of Stay to 60 Days Upon Visa Exemption for Chinese and Mauritian Citizens, first paragraph",
+        "verificationPath": "Chinese Embassy in Mauritius > Consular Services > Visa Application > notice of 1 June 2017",
+        "exactQuote": "the duration of each stay upon visa exemption for Chinese and Mauritian citizens is extended to 60 days.",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://mu.china-embassy.gov.cn/sgxw/202601/t20260129_11847160.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "pageSection": "驻毛里求斯使馆提醒中国公民遵守毛里求斯出入境法律法规, first two paragraphs",
+            "verificationPath": "中国驻毛里求斯大使馆 > 使馆新闻 > 2026年1月29日 > 驻毛里求斯使馆提醒中国公民遵守毛里求斯出入境法律法规",
+            "exactQuote": "入境章上标注的停留期限",
+            "confidence": "verified"
+          }
+        ],
+        "notes": "The bilateral amendment took effect on 14 June 2017. The January 2026 embassy reminder confirms the limit for travel from China to Mauritius. Verification covers the visa exemption and per-stay limit only. Other document, health and transit fields retain their previous status."
+      }
     },
     {
       "to": {
