@@ -8051,7 +8051,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visa required for Ghanaian citizens. Apply at the Sweden embassy/consulate or authorized visa center in Accra."
+        "notes": "Visa required for Ghanaian citizens. For residents of Ghana, the Embassy of Denmark in Accra handles short-stay Schengen visa applications for Sweden."
       },
       "documents": {
         "passport": {
@@ -8080,7 +8080,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:05:53.124"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://www.swedenabroad.se/en/about-sweden-non-swedish-citizens/ghana/going-to-sweden/visiting-sweden/apply-for-a-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Apply for a visa",
+        "verificationPath": "Sweden Abroad > Ghana > Going to Sweden > Visiting Sweden > Apply for a visa",
+        "exactQuote": "From November 15th 2021 applications for Schengen visas to Sweden for residents of Ghana are handled by the Embassy of Denmark in Accra.",
+        "confidence": "verified",
+        "notes": "Verification covers only the authority handling Schengen visa applications for residents of Ghana. It does not cover long-stay permits, intake locations, passport validity or transit rules."
+      }
     },
     {
       "to": {
