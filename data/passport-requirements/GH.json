@@ -2954,7 +2954,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visa required for Ghanaian citizens. Apply at the Finland embassy/consulate or authorized visa center in Accra."
+        "notes": "Visa required for Ghanaian citizens. Denmark represents Finland in Ghana for short-stay Schengen visa applications."
       },
       "documents": {
         "passport": {
@@ -2983,7 +2983,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:05:53.123"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://finlandabroad.fi/web/gha/frontpage",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Finland does not have a mission in Ghana",
+        "verificationPath": "Finland Abroad > Ghana > Frontpage > Finland does not have a mission in Ghana",
+        "exactQuote": "In visa matters, Finland is represented by Denmark.",
+        "confidence": "verified",
+        "notes": "Verification covers the authority responsible for short-stay visa applications in Ghana only. It does not specify a submission location or cover residence permits, document requirements or transit."
+      }
     },
     {
       "to": {
@@ -4330,7 +4340,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visa required for Ghanaian citizens. Apply at the Iceland embassy/consulate or authorized visa center in Accra."
+        "notes": "Visa required for Ghanaian citizens. The Embassy of Denmark in Ghana processes short-stay Schengen visa applications for Iceland."
       },
       "documents": {
         "passport": {
@@ -4359,7 +4369,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:05:53.123"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://um.dk/ghana/en/travel-and-residence",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Travel and Residence",
+        "verificationPath": "Ministry of Foreign Affairs of Denmark > Ghana > Travel and Residence > Introductory paragraph",
+        "exactQuote": "The Embassy of Denmark in Ghana processes visa applications to Denmark, Sweden, Finland, and Iceland.",
+        "confidence": "verified",
+        "notes": "Verification covers the authority responsible for short-stay visa applications in Ghana only. It does not specify a submission location or cover residence permits, document requirements or transit."
+      }
     },
     {
       "to": {
