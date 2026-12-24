@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 112,
+    "visa_free": 111,
     "evisa": 27,
-    "visa_on_arrival": 42,
+    "visa_on_arrival": 43,
     "visa_required": 16,
     "total": 198,
     "eta": 1
@@ -9447,14 +9447,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 120,
-        "maxStay": null,
+        "policy": "voa",
+        "type": "Tourist visa",
+        "freeDays": null,
+        "maxStay": 120,
         "evisa": false,
-        "onArrival": false,
+        "onArrival": true,
         "multipleEntry": false,
-        "notes": "120 days visa-free stay"
+        "notes": "Ordinary passport holders from Australia can request a tourist visa at the border. Approval is conditional. The 120-day maximum cannot be extended. Work and business activities are excluded."
       },
       "documents": {
         "passport": {
@@ -9462,8 +9462,8 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -9471,7 +9471,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Show a return ticket or other satisfactory travel arrangements to leave within 120 days. Show evidence of funds or support from family or friends in Vanuatu. Australian travel advice also calls for a reservation with an accredited tourism provider or written support from relatives or friends."
       },
       "transit": {
         "visaRequired": null,
@@ -9483,7 +9483,32 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:41.209626"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://immigration.gov.vu/tourist-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "verificationPath": "Vanuatu Department of Immigration and Passport Services > Tourist visa > About this visa, Conditions and Application checklist",
+        "exactQuote": "get a tourist visa on arrival",
+        "pageSection": "Tourist visa",
+        "confidence": "verified",
+        "additionalSources": [
+          {
+            "url": "https://immigration.gov.vu/visa-exempted-countries/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "verificationPath": "Vanuatu Immigration > Visa exempted countries > Asia, Oceania and the Pacific > Australia",
+            "exactQuote": "may be granted a visa on arrival"
+          },
+          {
+            "url": "https://www.smartraveller.gov.au/destinations/pacific/vanuatu",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "verificationPath": "Smartraveller > Vanuatu > Overview > Travel",
+            "exactQuote": "You can apply for a tourist visa on arrival in Vanuatu"
+          }
+        ]
+      }
     },
     {
       "to": {
