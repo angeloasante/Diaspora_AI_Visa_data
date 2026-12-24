@@ -9417,15 +9417,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Tourist e-visa",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For ordinary tourism, get a visa before travel. A regular Canadian passport may qualify for a single- or multiple-entry e-visa valid for up to 90 days. Use only the port named in the approval and observe the approved dates and entry count. Temporary passports and emergency travel documents cannot use this option. Eligible spouses and children of Vietnamese citizens may qualify for an exemption certificate. A separate exemption may cover qualifying Phu Quoc-only trips of up to 30 days."
       },
       "documents": {
         "passport": {
@@ -9442,7 +9442,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For regular Canadian passports, Travel.gc.ca advises at least six months of validity beyond the expected departure date from Vietnam."
       },
       "transit": {
         "visaRequired": null,
@@ -9450,11 +9450,31 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-24",
+        "source": "Government of Canada and Ministry of Foreign Affairs of Viet Nam"
       },
-      "lastUpdated": "2026-01-19T04:04:01.270269"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/vietnam",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "pageSection": "Visas, E-visa, Visa exemptions and Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Vietnam > Entry and exit requirements > Visas > E-visa",
+        "exactQuote": "Canadian passport holders must have a visa to enter Vietnam.",
+        "confidence": "verified",
+        "notes": "Canadian guidance for ordinary tourist visits. The 90-day figure is the maximum e-visa validity. The Phu Quoc exemption does not confer general visa-free travel within Vietnam.",
+        "supportingSources": [
+          {
+            "url": "https://mofa.gov.vn/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-596.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "pageSection": "Note 2 below the visa exemption table",
+            "verificationPath": "Ministry of Foreign Affairs of Viet Nam > Viet Nam’s visa exemption list > Note 2",
+            "notes": "The Phu Quoc exception is limited to stays of up to 30 days. Check eligibility and transit arrangements before relying on it."
+          }
+        ]
+      }
     },
     {
       "to": {
