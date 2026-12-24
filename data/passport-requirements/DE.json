@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 126,
+    "visa_free": 127,
     "evisa": 26,
-    "visa_on_arrival": 31,
+    "visa_on_arrival": 30,
     "visa_required": 15,
     "total": 198
   },
@@ -6659,14 +6659,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
-        "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "policy": "visa_free",
+        "type": "Short tourist visa exemption",
+        "freeDays": 14,
+        "maxStay": 14,
         "evisa": false,
-        "onArrival": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Tourists holding an ordinary passport issued by Germany may visit Oman without a visa for up to 14 days under the first-group exemption. This stay cannot be extended or converted to a residence visa."
       },
       "documents": {
         "passport": {
@@ -6674,16 +6674,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
-            "mandatory": false
+            "mandatory": true
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A return ticket is required. Also bring a passport valid for at least six months, a confirmed hotel reservation, health insurance and sufficient funds for the stay."
       },
       "transit": {
         "visaRequired": null,
@@ -6691,11 +6691,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-24",
+        "source": "Foreign Ministry of Oman"
       },
-      "lastUpdated": "2026-01-19T04:04:41.93174"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "pageSection": "First group and Full text of the regulations",
+        "verificationPath": "Foreign Ministry of Oman > Entry visas > First group > Germany, then Full text of the regulations, items 1 to 4",
+        "exactQuote": "exempt from entry visas for stays up to 14 days.",
+        "notes": "Germany is listed in the first group. The additional visa or residence condition in item 3 applies to the second group. The blank-page count and transit rules were not assessed."
+      }
     },
     {
       "to": {
