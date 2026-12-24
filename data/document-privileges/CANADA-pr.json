@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,69 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "PF",
+      "countryName": "French Polynesia",
+      "region": "oceania",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The ship must call at French Polynesia for no more than 24 hours. Carry a valid passport and a valid Canadian permanent resident card allowing readmission to Canada.",
+      "maxStayDays": 1,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051766043",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Order of 29 December 2011 on entry into French Polynesia > Annexe II > 2 e) > second residence permit clause",
+        "pageSection": "Annexe II, 2 e) — cruise ship passengers",
+        "exactQuote": "le Canada, le Japon ou les Etats-Unis d'Amérique autorisant la réadmission"
+      },
+      "notes": "This visa exemption covers going ashore during the qualifying port call. The one-day field represents a ceiling of 24 hours for the entire call. A shorter excursion during a longer call does not qualify under this provision. Air arrivals and independent tourist stays need a separate check.",
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "country": "WF",
+      "countryName": "Wallis and Futuna",
+      "region": "oceania",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The ship must call at Wallis and Futuna for no more than 24 hours. Carry a valid passport and a valid Canadian permanent resident card allowing readmission to Canada.",
+      "maxStayDays": 1,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759404",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Order of 26 July 2011 on entry into Wallis and Futuna > Annexe II > 2 e) > second residence permit clause",
+        "pageSection": "Annexe II, 2 e) — cruise ship passengers",
+        "exactQuote": "le Canada, le Japon ou les Etats-Unis d'Amérique autorisant la réadmission"
+      },
+      "notes": "This visa exemption covers going ashore during the qualifying port call. The one-day field represents a ceiling of 24 hours for the entire call. A shorter excursion during a longer call does not qualify under this provision. Air arrivals and independent tourist stays need a separate check.",
+      "lastUpdated": "2026-12-24"
+    },
+    {
+      "country": "YT",
+      "countryName": "Mayotte",
+      "region": "africa",
+      "destinationType": "territory",
+      "conditions": "Cruise passengers only. The ship must call at Mayotte for no more than 24 hours. Carry a valid passport and a valid Canadian permanent resident card allowing readmission to Canada.",
+      "maxStayDays": 1,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759443",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Order of 4 February 2015 on entry into Mayotte > Annexe II > 2 e) > second residence permit clause",
+        "pageSection": "Annexe II, 2 e) — cruise ship passengers",
+        "exactQuote": "le Canada, le Japon ou les Etats-Unis d'Amérique autorisant la réadmission"
+      },
+      "notes": "This visa exemption covers going ashore during the qualifying port call. The one-day field represents a ceiling of 24 hours for the entire call. A shorter excursion during a longer call does not qualify under this provision. Air arrivals and independent tourist stays need a separate check.",
+      "lastUpdated": "2026-12-24"
     }
   ]
 }
