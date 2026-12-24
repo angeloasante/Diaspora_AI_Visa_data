@@ -7,11 +7,12 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 116,
+    "visa_free": 115,
     "evisa": 20,
-    "visa_on_arrival": 0,
-    "visa_required": 62,
-    "total": 198
+    "visa_on_arrival": 37,
+    "visa_required": 19,
+    "total": 198,
+    "eta": 7
   },
   "routes": [
     {
@@ -6058,32 +6059,32 @@
       "region": "africa",
       "popularFor": [],
       "visa": {
-        "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 90,
+        "required": true,
+        "policy": "voa",
+        "type": "Tourist (holiday) visa",
+        "freeDays": null,
         "maxStay": 90,
-        "evisa": false,
-        "onArrival": false,
-        "multipleEntry": false,
-        "notes": "United States citizens can visit Namibia visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "evisa": true,
+        "onArrival": true,
+        "multipleEntry": true,
+        "notes": "Ordinary passport holders need a tourist visa. Apply online before travel or at a designated port on arrival. Some crossings accept only an advance e-visa. A multiple-entry holiday visa is possible. Check the permitted stay on the entry stamp, subject to a maximum of 90 days per calendar year."
       },
       "documents": {
         "passport": {
           "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "blankPagesRequired": 3
         },
         "requirements": {
           "onwardTicket": true,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": true,
-            "mandatory": false
+            "mandatory": true
           },
-          "yellowFeverCertificate": false
+          "yellowFeverCertificate": true
         },
-        "notes": null
+        "notes": "Bring three blank visa pages, proof of accommodation and funds, an itinerary, travel and medical insurance, and a printout if approved online. Yellow fever certification depends on travel history. Check the rules for your itinerary."
       },
       "transit": {
         "visaRequired": null,
@@ -6095,7 +6096,37 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-24",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/namibia.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-24",
+        "confidence": "verified",
+        "verificationPath": "Travel.State.gov > Namibia > Travel requirements",
+        "pageSection": "Tourist visa requirements, Vaccinations and Valid passport requirements",
+        "exactQuote": "A visa is required to enter the country.",
+        "supportingSources": [
+          {
+            "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "confidence": "verified",
+            "verificationPath": "Namibia Ministry of Home Affairs > Visa fact sheet, version 4 > pp. 1, 2 and 4",
+            "pageSection": "Holiday visas, visa-on-arrival eligibility (Other Countries) and ports of entry",
+            "exactQuote": "56. United States of America"
+          },
+          {
+            "url": "https://mhaiss.gov.na/documents/292728/5839021/VISA%2Band%2BPERMITS%2BFAQ.pdf/3005c430-1833-f89a-a6b6-5bd8fa88fe5f",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-24",
+            "confidence": "verified",
+            "verificationPath": "Namibia Ministry of Home Affairs > Visa and permits FAQ > questions 11 and 12",
+            "pageSection": "Visa on arrival application documents",
+            "exactQuote": "What documents are required for a visa on arrival application?"
+          }
+        ],
+        "notes": "Covers ordinary tourist visas, their stay limit and supporting documents. Transit, special passports and non-tourist travel are outside this check."
+      }
     },
     {
       "to": {
