@@ -8,7 +8,8 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 117,
-    "evisa": 29,
+    "evisa": 28,
+    "eta": 1,
     "visa_on_arrival": 34,
     "visa_required": 18,
     "total": 198
@@ -1416,14 +1417,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorization (eTA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Visitors flying to Canada need an eTA and a valid passport. No visitor visa is required. Land and sea arrivals generally need a valid passport but no eTA. An eTA is required for non-cruise boats from Saint-Pierre-et-Miquelon."
       },
       "documents": {
         "passport": {
@@ -1452,7 +1453,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:04.754613"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "pageSection": "Travellers who need an electronic travel authorization (eTA) > If you’re travelling by air",
+        "verificationPath": "Government of Canada > What you need to enter Canada > Travellers who need an electronic travel authorization (eTA) > If you’re travelling by air",
+        "exactQuote": "You need an eTA and a valid passport to board your flight to Canada",
+        "confidence": "verified",
+        "notes": "Estonia, Latvia and Lithuania are listed under eTA-required countries or territories. See also the land or sea section and its Saint-Pierre-et-Miquelon exception. Only visitor travel authorization was checked."
+      }
     },
     {
       "to": {
