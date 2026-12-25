@@ -8488,12 +8488,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens enjoy visa-free access to Turkey. Check passport validity requirements before travel."
+        "notes": "Tourists using an ordinary U.S. passport may stay in Türkiye visa-free for a total of 90 days in any 180-day period. Days from earlier visits within that window count toward the limit. Official travel and diplomatic passports require a visa."
       },
       "documents": {
         "passport": {
@@ -8522,7 +8522,29 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://www.mfa.gov.tr/visa-information-for-foreigners.en.mfa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "pageSection": "United States of America",
+        "verificationPath": "Republic of Türkiye Ministry of Foreign Affairs > Visa Information For Foreigners > United States of America",
+        "exactQuote": "Ordinary passport holders are exempted from visa up to 90 days in any 180-day period.",
+        "confidence": "verified",
+        "notes": "Verification covers the visa exemption, passport category and stay limit for tourist visits only.",
+        "supportingSources": [
+          {
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/turkey.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "pageSection": "Tourist visa requirements",
+            "verificationPath": "Travel.State.gov > Turkey > About Turkey > Travel requirements > Tourist visa requirements",
+            "exactQuote": "No visa is required for 90 days or less using a tourist passport.",
+            "confidence": "verified",
+            "notes": "The U.S. Department of State also identifies the visa requirement for official travel and diplomatic passports. The rolling 180-day window comes from the Turkish ministry."
+          }
+        ]
+      }
     },
     {
       "to": {
