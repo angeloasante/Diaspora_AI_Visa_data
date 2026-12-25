@@ -7,10 +7,11 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 37,
-    "evisa": 43,
+    "visa_free": 38,
+    "evisa": 40,
     "visa_on_arrival": 32,
-    "visa_required": 86,
+    "visa_required": 87,
+    "eta": 1,
     "total": 198
   },
   "routes": [
@@ -2991,19 +2992,29 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Electronic Travel Authorisation (ETA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For ordinary passport holders visiting the UK for tourism, obtain an ETA before travel unless exempt. It permits repeat journeys while valid for visits of up to six months each. An ETA does not guarantee admission. Check GOV.UK for exceptions, including travellers with an existing UK visa or appropriate UK immigration permission."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "The document must cover the full stay. Zero additional months means no fixed buffer beyond the visit. The existing blank-page field is outside this check.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Overview > Check you meet the eligibility requirements",
+            "exactQuote": "It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -3027,7 +3038,51 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:13.11396"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "pageSection": "ETANL 1.1(c), item 34",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix ETA National List > ETANL 1.1(c) > 34. Papua New Guinea",
+        "exactQuote": "Papua New Guinea",
+        "confidence": "verified",
+        "notes": "Ordinary short tourist visits only. The classification and repeat travel were checked. See the passport field for the validity rule. Other document conditions, transit and route-wide confidence remain outside this correction.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "pageSection": "Who can apply now",
+            "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Papua New Guinea",
+            "exactQuote": "Papua New Guinea"
+          },
+          {
+            "url": "https://www.gov.uk/eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "pageSection": "Overview",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Overview",
+            "exactQuote": "for up to 6 months"
+          },
+          {
+            "url": "https://www.gov.uk/eta/apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "pageSection": "How long it lasts",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Apply for an ETA > How long it lasts",
+            "exactQuote": "as many times as you want"
+          },
+          {
+            "url": "https://www.gov.uk/eta/when-not-need-eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "pageSection": "When you do not need an ETA",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > When you do not need an ETA",
+            "exactQuote": "you have a UK visa"
+          }
+        ]
+      }
     },
     {
       "to": {
