@@ -6701,7 +6701,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -6714,7 +6714,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Visitor Visa applicants need at least 3 months of passport validity beyond the date they plan to leave New Zealand."
       },
       "transit": {
         "visaRequired": true,
@@ -6726,7 +6726,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:59.606339"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "pageSection": "Visitor Visa > passport validity",
+        "verificationPath": "Immigration New Zealand > Visitor Visa > search for 'passport or certificate of identity must be valid'",
+        "exactQuote": "valid for at least 3 months after the date you plan to leave New Zealand.",
+        "notes": "Only the Visitor Visa passport validity period and its reference date were checked. Other requirements remain unverified."
+      }
     },
     {
       "to": {
