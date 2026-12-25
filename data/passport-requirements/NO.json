@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 123,
+    "visa_free": 124,
     "evisa": 26,
-    "visa_on_arrival": 34,
+    "visa_on_arrival": 33,
     "visa_required": 15,
     "total": 198
   },
@@ -6659,14 +6659,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
-        "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "policy": "visa_free",
+        "type": "Tourist visa exemption",
+        "freeDays": 14,
+        "maxStay": 14,
         "evisa": false,
-        "onArrival": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Oman lists Norway in the first group for tourist visits of up to 14 days. The stay cannot be extended or converted to a residence visa."
       },
       "documents": {
         "passport": {
@@ -6674,16 +6674,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
-            "mandatory": false
+            "mandatory": true
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Carry a passport valid for at least six months, a return ticket, a confirmed hotel booking, health insurance and enough money for the stay."
       },
       "transit": {
         "visaRequired": null,
@@ -6691,11 +6691,20 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-25",
+        "source": "Foreign Ministry of Oman"
       },
-      "lastUpdated": "2026-01-19T04:10:48.52907"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "pageSection": "First group and Full text of the regulations (items 1–4)",
+        "verificationPath": "Visitors > Entry visas > First group > Norway, then Full text of the regulations",
+        "exactQuote": "exempt from entry visas for stays up to 14 days.",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
