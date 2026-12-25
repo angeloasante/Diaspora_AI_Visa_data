@@ -6,8 +6,74 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 35,
   "unlocks": [
+    {
+      "country": "HR",
+      "countryName": "Croatia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa in Croatia are exempt with a valid US Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States.",
+      "stayDeadline": "International transit area only, until the onward flight. No stay in Schengen territory is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Connect between two non-Schengen flights at the same airport without crossing border control. Confirm an airside transfer is possible with the airline, including any baggage transfer.",
+      "notes": "This does not cover a second Schengen stop, a landside transfer or a visit. Annex V lists unexpired Form I-551 and also recognizes cards without an expiration date.",
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2009/810/2024-06-28/eng",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "confidence": "verified",
+        "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)"
+      }
+    },
+    {
+      "country": "LU",
+      "countryName": "Luxembourg",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa in Luxembourg are exempt with a valid US Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States.",
+      "stayDeadline": "International transit area only, until the onward flight. No stay in Schengen territory is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Connect between two non-Schengen flights at the same airport without crossing border control. Confirm an airside transfer is possible with the airline, including any baggage transfer.",
+      "notes": "This does not cover a second Schengen stop, a landside transfer or a visit. Annex V lists unexpired Form I-551 and also recognizes cards without an expiration date.",
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2009/810/2024-06-28/eng",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "confidence": "verified",
+        "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)"
+      }
+    },
+    {
+      "country": "MT",
+      "countryName": "Malta",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Travelers who would otherwise need an airport transit visa in Malta are exempt with a valid US Permanent Resident Card (Form I-551) guaranteeing unconditional readmission to the United States.",
+      "stayDeadline": "International transit area only, until the onward flight. No stay in Schengen territory is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Connect between two non-Schengen flights at the same airport without crossing border control. Confirm an airside transfer is possible with the airline, including any baggage transfer.",
+      "notes": "This does not cover a second Schengen stop, a landside transfer or a visit. Annex V lists unexpired Form I-551 and also recognizes cards without an expiration date.",
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://eur-lex.europa.eu/eli/reg/2009/810/2024-06-28/eng",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "confidence": "verified",
+        "verificationPath": "EU Visa Code > Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551 (Permanent Resident Card)"
+      }
+    },
     {
       "country": "MX",
       "countryName": "Mexico",
@@ -1294,6 +1360,6 @@
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 7
   }
 }
