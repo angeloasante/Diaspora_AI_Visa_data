@@ -6941,7 +6941,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -6950,7 +6950,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For visa-free entry, hold a valid return ticket or a ticket to the next country of destination."
       },
       "transit": {
         "visaRequired": null,
@@ -6962,7 +6962,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:09:45.62609"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://newyorkpcg.org/pcgny/consular-services/visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "verificationPath": "Philippine Consulate General in New York > Consular Services > Visa > country table > Viet Nam",
+        "exactQuote": "Traveler must hold valid ticket for return journey to country of origin or next country of destination",
+        "notes": "Ticket requirement only. The listed stay duration differs from the dataset and is not verified by this change."
+      }
     },
     {
       "to": {
