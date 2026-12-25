@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 125,
+    "visa_free": 124,
     "evisa": 27,
-    "visa_on_arrival": 31,
+    "visa_on_arrival": 32,
     "visa_required": 15,
     "total": 198
   },
@@ -6267,31 +6267,31 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 90,
+        "policy": "voa",
+        "type": "Holiday visa",
+        "freeDays": null,
         "maxStay": null,
-        "evisa": false,
-        "onArrival": false,
-        "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "evisa": true,
+        "onArrival": true,
+        "multipleEntry": true,
+        "notes": "Tourists travelling on ordinary passports from Netherlands need a visa. Apply online before travel or obtain a visa on arrival at a designated port. Some ports accept only e-visas. Multiple entry is possible. Check the period granted on the visa. The 90-day limit is per calendar year."
       },
       "documents": {
         "passport": {
           "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "blankPagesRequired": 3
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
-            "mandatory": false
+            "mandatory": true
           },
-          "yellowFeverCertificate": false
+          "yellowFeverCertificate": true
         },
-        "notes": null
+        "notes": "For online applications allow three blank passport pages and at least six months of validity. For arrival applications carry a return ticket, proof of funds, a hotel booking and medical insurance for the visit. Yellow fever certification depends on travel through affected areas."
       },
       "transit": {
         "visaRequired": null,
@@ -6299,11 +6299,37 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-25",
+        "source": "Namibia Ministry of Home Affairs, Immigration, Safety and Security"
       },
-      "lastUpdated": "2026-01-19T04:08:28.68874"
+      "lastUpdated": "2026-12-25",
+      "source": {
+        "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-25",
+        "verificationPath": "Visa requirements fact sheet (version 4) > p. 2 > Other Countries > 35. Netherlands. See also pp. 1, 4 and 6.",
+        "exactQuote": "REQUIRE VISAS TO ENTER NAMIBIA AND CAN APPLY FOR VISAS-ON-ARRIVAL",
+        "confidence": "verified",
+        "pageSection": "Page 2, visa-on-arrival and e-visa eligibility",
+        "notes": "The ministry lists the designated arrival ports separately from e-visa-only ports. The day limit does not guarantee a 90-day stay.",
+        "additionalSources": [
+          {
+            "url": "https://www.namibiaembassy.be/visa_requirements.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "verificationPath": "Embassy of Namibia in Brussels > Visa Requirements > Tourist visa",
+            "exactQuote": "at least Three (3) or more blank pages"
+          },
+          {
+            "url": "https://www.namembassy.fi/index.php/consular-matters/do-i-need-visa/implementation-of-new-visa-requirements",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-25",
+            "verificationPath": "Embassy of Namibia in Finland > Consular matters > Implementation of new visa requirements > Visas upon arrival in Namibia > Entry and visa requirements",
+            "exactQuote": "Medical insurance covering the period of stay"
+          }
+        ]
+      }
     },
     {
       "to": {
