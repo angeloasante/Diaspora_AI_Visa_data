@@ -3926,17 +3926,19 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens enjoy visa-free access to Jamaica. Check passport validity requirements before travel."
+        "notes": "British citizens visiting Jamaica do not need a visa. Admission is usually for up to 90 days. Follow the departure deadline stamped in the passport."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "A full British citizen passport must remain valid throughout the stay and have two blank pages for the entry and exit stamps."
         },
         "requirements": {
           "onwardTicket": true,
@@ -3960,7 +3962,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/jamaica/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Jamaica > Entry requirements > Passport validity requirements",
+        "exactQuote": "your passport must be valid for the duration of your stay."
+      }
     },
     {
       "to": {
