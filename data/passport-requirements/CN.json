@@ -3501,8 +3501,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "Only for genuine transit to or from another country or territory. A PRC passport holder who meets normal immigration requirements, has valid documents for entry at the destination and holds a confirmed onward booking for the overseas journey may be admitted for up to seven days per landing without a prior Hong Kong entry permit. Separate rules apply to a visit to Hong Kong."
       },
       "meta": {
         "riskLevel": "medium",
@@ -3510,7 +3510,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.607666"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/overseas-chinese-entry-arrangement.html",
+        "accessedDate": "2026-12-26",
+        "governmentDomain": true,
+        "pageSection": "Mainland residents, Transit, paragraph 14",
+        "verificationPath": "Hong Kong Immigration Department > Entry Arrangements for Mainland, Macao, Taiwan & Overseas Chinese Residents > Mainland Residents > Transit > para. 14",
+        "exactQuote": "a stay of seven days on each landing without the prior need to obtain an entry permit",
+        "confidence": "verified",
+        "notes": "Transit with a PRC passport only. Paragraph 11 covers the separate visit route for Mainland residents."
+      }
     },
     {
       "to": {
@@ -5804,8 +5814,8 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": true,
-        "notes": null
+        "visaRequired": false,
+        "notes": "For qualifying PRC passport transit to or from a foreign country via Macao International Airport, the first stay is normally up to seven days. Carry the foreign entry visa and confirmed transport document specified in FAQ 30. On entry the passport must cover the intended stay plus at least 90 days. Failure to fly onward can shorten a return within 30 days to two days. A repeat violation or failure to proceed combined with overstay can prevent re-entry under FAQ 31. Separate rules apply to visits."
       },
       "meta": {
         "riskLevel": "medium",
@@ -5813,7 +5823,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.809922"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.gov.mo/en/services/ps-1474/faqs/",
+        "accessedDate": "2026-12-26",
+        "governmentDomain": true,
+        "pageSection": "PS-1474 Immigration FAQ, questions 30 and 31",
+        "verificationPath": "Macao SAR Government Portal > Immigration (PS-1474) > FAQs > Q30 (documents for PRC passport transit) and Q31 (length of stay)",
+        "exactQuote": "The maximum limit of stay is 7 days.",
+        "confidence": "verified",
+        "notes": "Transit only. The visa in FAQ 30 is for the foreign country. See also the Chinese Embassy in Botswana on prior Macao entry permission for PRC passport holders with a valid third-country visa or residence permit (https://bw.china-embassy.gov.cn/chn/lszj/lszj_144022/qwga/zggmqwam/202609/t20260908_12018648.htm)."
+      }
     },
     {
       "to": {
