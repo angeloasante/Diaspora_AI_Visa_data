@@ -2959,8 +2959,19 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Standard Visitor applicants need a travel document valid throughout the UK visit. Zero denotes the additional months required beyond the visit. It does not waive validity during the stay.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "Documents and information you’ll need to apply",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Documents and information you’ll need to apply",
+            "exactQuote": "whole of your stay",
+            "confidence": "verified"
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2984,7 +2995,7 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-26",
       "source": {
         "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
         "governmentDomain": true,
