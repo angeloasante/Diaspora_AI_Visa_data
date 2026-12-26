@@ -76,12 +76,12 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists Peoples Republic of China as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "Chinese citizens using an ordinary passport can visit visa-free for a total of 90 days in the 180 days starting on first entry. Separate visits count toward the same 90 days."
       },
       "documents": {
         "passport": {
@@ -107,24 +107,38 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-19",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-26",
+        "source": "UAE Ministry of Foreign Affairs, Embassy of China in the UAE and UAE Government Portal"
       },
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2026-12-26",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
-        "accessedDate": "2026-11-19",
+        "accessedDate": "2026-12-26",
         "pageSection": "Visa information to enter the country > Visa Exemptions > Peoples Republic of China",
         "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > Peoples Republic of China",
         "exactQuote": "Peoples Republic of China | Visa Free",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists Peoples Republic of China as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Chinese travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "The UAE list confirms visa-free entry. The embassy's April 2025 notice explains how to count repeat stays, and its August 2026 notice confirms the limit for ordinary passports.",
         "supportingSources": [
+          {
+            "url": "https://ae.china-embassy.gov.cn/lsyw/zytz/202504/t20250414_11594207.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "领事服务 > 重要通知 > 阿联酋调整对中国公民免签入境停留期限 (14 April 2025), first paragraph",
+            "exactQuote": "自首次入境之日开始计算180天"
+          },
+          {
+            "url": "https://ae.china-embassy.gov.cn/lsyw/zytz/202608/t20260819_12006834.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "领事服务 > 重要通知 > 提醒在阿中国公民注意暑期安全防范 (19 August 2026), 二、防范出入境受阻风险",
+            "exactQuote": "每180天内总停留时间不超过90天"
+          },
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
             "governmentDomain": true,
-            "accessedDate": "2026-11-19",
+            "accessedDate": "2026-12-26",
             "pageSection": "Check if you need a visa to enter the UAE; Visa eligibility; note",
             "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
           }
