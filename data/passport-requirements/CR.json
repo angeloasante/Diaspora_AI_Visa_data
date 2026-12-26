@@ -3509,13 +3509,13 @@
       "visa": {
         "required": false,
         "policy": "visa_free",
-        "type": null,
+        "type": "Visa-free visit on an ordinary passport",
         "freeDays": 30,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "notes": "An ordinary Costa Rican passport allows a visa-free visit of up to 30 days. A visit on a provisional passport or a Costa Rican Documento de Identidad y Viaje requires a visa."
       },
       "documents": {
         "passport": {
@@ -3535,8 +3535,9 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "airsideTransitAllowed": true,
+        "notes": "For the listed documents that require a visit visa, the transit exception applies only to a direct flight connection without leaving the airport transit area. Passing immigration counts as entry."
       },
       "meta": {
         "riskLevel": "medium",
@@ -3544,7 +3545,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:03.720271"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part II, paragraph 12, rows 49–51 and the rightmost column heading.",
+        "exactQuote": "Costa Rican Provisional passports",
+        "notes": "Only the visit period, travel document exceptions and direct airside transit rule were checked. All other fields retain their previous provenance."
+      }
     },
     {
       "to": {
