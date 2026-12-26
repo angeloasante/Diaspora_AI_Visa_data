@@ -5394,7 +5394,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visa required for Nigeria citizens. Apply at the Luxembourg embassy/consulate or authorized visa center."
+        "notes": "For ordinary short-stay visa applications made in Nigeria, the Embassy of Belgium in Abuja represents Luxembourg. Follow the embassy's instructions to complete Visa On Web and submit the printed form at the designated visa application centre."
       },
       "documents": {
         "passport": {
@@ -5423,7 +5423,28 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:40.953"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://nigeria.diplomatie.belgium.be/en/visa-luxembourg",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "pageSection": "Luxembourg representation in Abuja, submission procedure and Schengen representation table",
+        "verificationPath": "Embassy of Belgium in Nigeria > Visa for Luxembourg > Where, when and how can you submit a visa application? > Schengen representation for visa",
+        "exactQuote": "Luxembourg is only represented by the Belgian diplomatic authorities",
+        "confidence": "verified",
+        "notes": "The Belgian mission identifies the representative in Abuja and explains how to submit the form. The Luxembourg ministry confirms the short-stay contact. Only the application channel was checked. All other fields, including legacy verification metadata, were left unchanged.",
+        "additionalSources": [
+          {
+            "url": "https://mae.gouvernement.lu/en/missions-diplomatiques/missions-diplomatiques-et-consulaires-luxembourgeoises/nigeria.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "Visa, short-stay applications for Luxembourg submitted in Nigeria",
+            "verificationPath": "Ministry of Foreign and European Affairs of Luxembourg > Diplomatic and consular missions > Nigeria > Visa > short-stay applications",
+            "exactQuote": "Embassy of the Kingdom of Belgium in Abuja",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
