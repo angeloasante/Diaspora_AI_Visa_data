@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 22,
   "unlocks": [
     {
       "country": "MX",
@@ -418,6 +418,64 @@
       },
       "additionalRequirements": "Passport valid for at least six months, personal photo and a copy of the Canadian permanent resident card. ICP lists a 30-day window to enter and a 60-day stay from entry.",
       "notes": "This entry describes the ICP advance application. It grants one stay and cannot be extended. Separate visa-on-arrival options may be available under the UAE's applicable rules."
+    },
+    {
+      "country": "BL",
+      "countryName": "Saint Barthélemy",
+      "region": "caribbean",
+      "accessType": "cruise_only",
+      "conditions": "Cruise passengers may go ashore in Saint Barthélemy without a separate visa during a ship call of no more than 24 hours if they hold a valid Canadian permanent resident card authorizing readmission to Canada. The limit is on the port call itself.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm the scheduled duration of the ship’s call and carry the qualifying residence document and a valid travel document. A brief excursion during a longer call does not qualify under this provision.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759455",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Annexe II, cruise passengers, point e), second residence-permit alternative",
+        "verificationPath": "Légifrance > Order of 18 April 2012 for Saint-Barthélemy and Saint-Martin > Annexe II > find “Les passagers des navires de croisière” in e). Read its opening condition and the line naming Canada and the United States together."
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "verificationPath": "IRCC > Travelling outside Canada as a permanent resident > returning by commercial vehicle",
+          "notes": "Identifies the residence document for return to its issuing country. The destination exemption is in the French order."
+        }
+      ],
+      "notes": "Only for a cruise call of at most 24 hours. This entry does not authorize independent arrival by air or a general visitor stay.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "MF",
+      "countryName": "Saint Martin (French part)",
+      "region": "caribbean",
+      "accessType": "cruise_only",
+      "conditions": "Cruise passengers may go ashore in Saint Martin (French part) without a separate visa during a ship call of no more than 24 hours if they hold a valid Canadian permanent resident card authorizing readmission to Canada. The limit is on the port call itself.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm the scheduled duration of the ship’s call and carry the qualifying residence document and a valid travel document. A brief excursion during a longer call does not qualify under this provision.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759455",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Annexe II, cruise passengers, point e), second residence-permit alternative",
+        "verificationPath": "Légifrance > Order of 18 April 2012 for Saint-Barthélemy and Saint-Martin > Annexe II > find “Les passagers des navires de croisière” in e). Read its opening condition and the line naming Canada and the United States together."
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/permanent-residents/travel-outside-canada.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "verificationPath": "IRCC > Travelling outside Canada as a permanent resident > returning by commercial vehicle",
+          "notes": "Identifies the residence document for return to its issuing country. The destination exemption is in the French order."
+        }
+      ],
+      "notes": "Only for a cruise call of at most 24 hours. This entry does not authorize independent arrival by air or a general visitor stay. This is the French part of the island, distinct from Sint Maarten (SX).",
+      "lastUpdated": "2026-12-26"
     },
     {
       "country": "KR",
