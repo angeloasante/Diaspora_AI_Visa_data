@@ -4195,11 +4195,12 @@
         "policy": "voa",
         "type": null,
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": "Visa on arrival available for United Kingdom citizens at Cambodia ports of entry. Bring sufficient funds, return ticket, and hotel booking."
+        "notes": "Visa on arrival available for United Kingdom citizens at Cambodia ports of entry. Bring sufficient funds, return ticket, and hotel booking. The initial tourist stay is 30 days starting on the date of entry. This limit describes the stay granted on entry and excludes any separately approved extension.",
+        "maxStayDays": 30
       },
       "documents": {
         "passport": {
@@ -4228,7 +4229,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/cambodia/entry-requirements",
+        "accessedDate": "2026-12-26",
+        "governmentDomain": true,
+        "verificationPath": "GOV.UK > Cambodia travel advice > Entry requirements > Visa requirements, then Applying for a tourist visa",
+        "exactQuote": "valid for 30 days from the date of entry",
+        "confidence": "verified",
+        "notes": "Verified the ordinary visitor's initial tourist stay and the visa-on-arrival option. The 30 days measure time in Cambodia. This check does not cover visa application validity, extension eligibility, alternative application channels, entry points, health, transit or other document requirements."
+      }
     },
     {
       "to": {
