@@ -2991,13 +2991,20 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "For a standard tourism visit by a Omani passport holder, the UK uses an Electronic Travel Authorisation (ETA). See GOV.UK for exemptions and conditions."
+        "multipleEntry": true,
+        "notes": "Tourists normally need an ETA before travel unless exempt. A valid ETA allows repeat trips on the passport used to apply. It expires after two years or when that passport expires, whichever comes first. Each visit is usually limited to six months and entry is decided at the border. The passport must cover the entire visit, with no fixed six-month buffer.",
+        "cost": {
+          "amount": 20,
+          "currency": "GBP"
+        },
+        "applicationUrl": "https://www.gov.uk/eta/apply"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Zero means no fixed extra months. The passport must remain valid throughout the visit."
         },
         "requirements": {
           "onwardTicket": false,
@@ -3021,15 +3028,45 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-11-04",
+      "lastUpdated": "2026-12-26",
       "source": {
         "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
         "governmentDomain": true,
-        "accessedDate": "2026-11-04",
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Who can apply now",
         "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Oman",
         "exactQuote": "Oman",
-        "confidence": "verified",
-        "notes": "Verification is limited to ETA eligibility and visa.policy/evisa/type classification for tourism. Existing document, transit, stay-length and other fields were not reverified."
+        "notes": "Ordinary tourist visits only. The sources cover nationality, ETA fee and reuse, visit length and passport validity. Blank pages, other documents and transit are outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "whole of your stay",
+            "notes": "The passport validity test depends on the actual visit."
+          },
+          {
+            "url": "https://www.gov.uk/eta",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Overview",
+            "exactQuote": "costs £20",
+            "notes": "Application fee, exemptions and border decision."
+          },
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-electronic-travel-authorisation",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Immigration Rules > Appendix Electronic Travel Authorisation > Period of grant of an ETA > ETA 4.1 to 4.3",
+            "exactQuote": "make multiple journeys",
+            "notes": "Validity, visitor limit per trip and same-passport requirement."
+          }
+        ]
       }
     },
     {
