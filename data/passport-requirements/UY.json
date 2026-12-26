@@ -4322,7 +4322,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Uruguayan nationals can visit Japan for tourism for up to 90 days without a visa only with the older ordinary passport format showing the place of birth. Older-format passports issued after 16 April 2025 still qualify."
       },
       "documents": {
         "passport": {
@@ -4339,7 +4339,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Check the biographical page. Japan does not recognize the newer Uruguayan ordinary passport format that omits the place of birth. Holders cannot travel to Japan on that document. Check with the Japanese consulate before travel if the format is unclear."
       },
       "transit": {
         "visaRequired": null,
@@ -4351,7 +4351,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:00.763783"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "pageSection": "Uruguay, period of stay and Note 11",
+        "verificationPath": "Ministry of Foreign Affairs of Japan > Exemption of Visa (Short-Term Stay) > Latin America and the Caribbean > Uruguay > Note 11",
+        "exactQuote": "these new passports will not be eligible for travel to Japan.",
+        "confidence": "verified",
+        "notes": "Checked the short-stay exemption, 90-day duration and ordinary passport format. Other document requirements and transit remain unverified."
+      }
     },
     {
       "to": {
