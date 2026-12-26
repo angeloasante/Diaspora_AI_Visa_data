@@ -1864,16 +1864,18 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "notes": "Canadian tourists may be admitted without a visa for up to 180 days. The immigration officer determines the permitted stay on arrival."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "A regular Canadian passport must remain valid throughout the visit. There is no additional fixed-month buffer."
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -1881,7 +1883,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Bring evidence of a return or onward journey and enough funds for the visit."
       },
       "transit": {
         "visaRequired": null,
@@ -1893,7 +1895,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.69881"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/costa-rica",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Costa Rica > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for the duration of your stay."
+      }
     },
     {
       "to": {
