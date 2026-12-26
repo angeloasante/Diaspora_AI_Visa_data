@@ -4400,14 +4400,15 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "voa",
         "type": null,
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The initial tourist stay is 30 days starting on the date of entry. This limit describes the stay granted on entry and excludes any separately approved extension.",
+        "maxStayDays": 30
       },
       "documents": {
         "passport": {
@@ -4436,7 +4437,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:40.589627"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.smartraveller.gov.au/destinations/asia/cambodia",
+        "accessedDate": "2026-12-26",
+        "governmentDomain": true,
+        "verificationPath": "Smartraveller > Cambodia > Travel > Visas and border measures > Visas, then Visa overstays",
+        "exactQuote": "30 days from the date of your arrival",
+        "confidence": "verified",
+        "notes": "Verified the ordinary visitor's initial tourist stay and the visa-on-arrival option. The 30 days measure time in Cambodia. This check does not cover visa application validity, extension eligibility, alternative application channels, entry points, health, transit or other document requirements."
+      }
     },
     {
       "to": {

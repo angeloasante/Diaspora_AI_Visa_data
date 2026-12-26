@@ -4390,14 +4390,15 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "voa",
         "type": null,
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": null
+        "notes": "The initial tourist stay is 30 days starting on the date of entry. This limit describes the stay granted on entry and excludes any separately approved extension.",
+        "maxStayDays": 30
       },
       "documents": {
         "passport": {
@@ -4426,7 +4427,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.69881"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/cambodia",
+        "accessedDate": "2026-12-26",
+        "governmentDomain": true,
+        "verificationPath": "Government of Canada > Cambodia travel advice > Entry and exit requirements > Visas, then Visa on arrival",
+        "exactQuote": "30 days only, counting from the date of entry",
+        "confidence": "verified",
+        "notes": "Verified the ordinary visitor's initial tourist stay and the visa-on-arrival option. The 30 days measure time in Cambodia. This check does not cover visa application validity, extension eligibility, alternative application channels, entry points, health, transit or other document requirements."
+      }
     },
     {
       "to": {
