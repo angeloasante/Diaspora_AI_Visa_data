@@ -1,0 +1,142 @@
+{
+  "document": {
+    "type": "residence_permit",
+    "country": "SCHENGEN",
+    "countryName": "Schengen Area",
+    "categories": [
+      "residence_permit"
+    ],
+    "description": "Short visits by third-country nationals holding a valid residence permit issued by a Schengen state. Each destination has its own eligibility and stay limits. This partial list covers residence permits only."
+  },
+  "lastUpdated": "2026-12-26",
+  "totalUnlocked": 5,
+  "unlocks": [
+    {
+      "country": "AL",
+      "countryName": "Albania",
+      "region": "europe",
+      "accessType": "visa_free",
+      "conditions": "A valid Schengen residence permit allows a visa-free short visit of up to 90 days in 180, subject to applicable exceptions. Iranian nationals require a visa. Leave Albania at least 3 days before the permit expires.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "authority": "Albanian Ministry for Europe and Foreign Affairs",
+        "verificationPath": "Visa-free entry into Albania, first bullet, then Validity of travel documents.",
+        "exactQuote": "a valid residence permit issued by a Schengen Area country"
+      },
+      "additionalSources": [
+        {
+          "url": "https://asp.gov.al/wp-content/uploads/2025/11/Ligj-PER-TE-HUAJT-2021-06-24-79-perditesuar-2025-PDF.pdf",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "confidence": "verified",
+          "authority": "Albanian State Police",
+          "verificationPath": "Law 79/2021 on foreigners, updated text, p. 19, Article 29 (Hyrja pa vizë), paragraphs 2 and 3.",
+          "exactQuote": "deri në 90 ditë brenda 180 ditëve nga hyrja"
+        }
+      ],
+      "notes": "The passport must have been issued within the last 10 years and remain valid for at least 3 months beyond planned departure. The prior-use condition on the ministry page concerns the multiple-entry visa route.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "CY",
+      "countryName": "Cyprus",
+      "region": "europe",
+      "accessType": "visa_free",
+      "conditions": "Non-EU nationals with a valid Schengen residence permit may visit for up to 90 days in any 180-day period. Turkish and Azerbaijani citizens require a national Cyprus visa.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.gov.cy/mfa-embassyvienna/en/consular-services/visa-information/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "authority": "Embassy of the Republic of Cyprus in Vienna",
+        "verificationPath": "Visa Information, below the visa fees. Find the paragraph beginning “Furthermore, third-country nationals” and the exception after the list.",
+        "exactQuote": "or a Schengen country may enter Cyprus without an additional visa"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.gov.cy/mfa/en/documents/categories-of-persons-and-countries-whose-nationals-do-not-require-a-visa/",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "confidence": "verified",
+          "authority": "Cyprus Ministry of Foreign Affairs",
+          "verificationPath": "Categories of persons and countries whose nationals do not require a visa, bullet on double or multiple entry Schengen visas and residence permits.",
+          "exactQuote": "residence permits issued by Schengen Member States"
+        }
+      ],
+      "notes": "Carry a valid travel document and evidence of the purpose of travel, accommodation and funds for the stay and return. The exemption excludes travelers barred from entering Cyprus.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "ME",
+      "countryName": "Montenegro",
+      "region": "europe",
+      "accessType": "visa_free",
+      "conditions": "With a valid foreign travel document and a residence permit issued by a Schengen state, entry, transit or a stay is allowed for up to 30 days or until the permit expires, whichever comes first.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.gov.me/en/article/visas",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "authority": "Government of Montenegro",
+        "verificationPath": "Visas > Do I need a visa for Montenegro? See the residence permit bullet just below the visa-holder rule.",
+        "exactQuote": "who have a residence permit in the Schengen zone countries"
+      },
+      "notes": "If the permit has fewer than 30 days left, its expiry cuts the stay short. Check the travel document rules separately.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "MK",
+      "countryName": "North Macedonia",
+      "region": "europe",
+      "accessType": "visa_free",
+      "conditions": "Third-country nationals with temporary or permanent residence in a Schengen state may stay up to 15 days per entry, with a total limit of 90 days in any 180-day period.",
+      "maxStayDays": 15,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://mfa.gov.mk/en-GB/konzularni-uslugi/informacii-za-vlez-vo-rsm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "authority": "Ministry of Foreign Affairs and Foreign Trade of North Macedonia",
+        "verificationPath": "Visa requirements for entering the Republic of North Macedonia, successive paragraphs on temporary and permanent residence.",
+        "exactQuote": "may stay no longer than 15 (fifteen) days upon every entry"
+      },
+      "notes": "The two residence paragraphs have the same limits. The separate five-day validity buffer applies to the multiple-entry type C visa route.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "RS",
+      "countryName": "Serbia",
+      "region": "europe",
+      "accessType": "visa_free",
+      "conditions": "Foreign national passport holders with a valid Schengen residence permit may enter, transit or stay for up to 90 days in a six-month period, within the validity of the permit.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.mfa.gov.rs/en/citizens/travel-serbia/visa-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "authority": "Ministry of Foreign Affairs of the Republic of Serbia",
+        "verificationPath": "Visa Requirements, opening decision of October 30, 2014 and following paragraphs on stay limits and separate cards.",
+        "exactQuote": "having residence permit in the countries of the Schengen area"
+      },
+      "notes": "Present the valid national passport with a separate residence card. Emergency travel documents and travel documents issued under international conventions are outside this entry.",
+      "lastUpdated": "2026-12-26"
+    }
+  ]
+}
