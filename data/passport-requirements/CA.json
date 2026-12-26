@@ -247,11 +247,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Canadian tourists with a regular passport can visit without a visa for up to 90 days in any 180-day period. The passport must be valid for at least three months beyond the expected departure from Albania."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -264,7 +264,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A regular Canadian passport must remain valid for at least three months after the expected departure from Albania."
       },
       "transit": {
         "visaRequired": null,
@@ -276,7 +276,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.69881"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/albania",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Regular Canadian passport and Visas",
+        "verificationPath": "Government of Canada > Albania travel advice > Entry and exit requirements > Passport > Regular Canadian passport, then Visas",
+        "exactQuote": "3 months beyond the date you expect to leave from Albania.",
+        "notes": "This check covers the passport and visitor window for this route. Other fields retain their previous values and have not been reverified."
+      }
     },
     {
       "to": {

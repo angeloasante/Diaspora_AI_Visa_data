@@ -218,11 +218,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Albania visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "Visitors using a full British citizen passport can stay visa-free for tourism or business for up to 90 days in a 180-day period. At least three months of passport validity must remain after the planned departure from Albania."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -235,7 +235,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A full British citizen passport must remain valid for at least three months after the planned departure from Albania."
       },
       "transit": {
         "visaRequired": null,
@@ -247,7 +247,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.748"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/albania/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Passport validity requirements and Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Albania > Entry requirements > Passport validity requirements, then Visa requirements",
+        "exactQuote": "3 months after the day you plan to leave Albania.",
+        "notes": "This check covers the passport and visitor window for this route. Other fields retain their previous values and have not been reverified."
+      }
     },
     {
       "to": {
