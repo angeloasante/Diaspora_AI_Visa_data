@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "CW",
@@ -464,6 +464,37 @@
         "supportingQuote": "proof of vaccination against Measles, Rubella & Polio"
       },
       "additionalRequirements": "Bring proof of vaccination against measles, rubella and polio if traveling on a passport of Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania or Serbia. PICA's Honduras row lists the qualifying visa without that vaccination condition."
+    },
+    {
+      "country": "BS",
+      "countryName": "The Bahamas",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "conditions": "Indian passport holders only. A valid Schengen short-stay visa can support a visit to The Bahamas for up to 90 days without a separate Bahamian visa.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "For this visitor route, carry a passport valid for at least six months at entry, proof of onward or return travel, accommodation details and evidence of sufficient funds. Check any additional requirements for the itinerary.",
+      "source": {
+        "url": "https://www.bahighco.ca/visa-requirements/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "verificationPath": "Bahamas High Commission in Ottawa > eVisa requirements > visa-exempt travelers > India",
+        "exactQuote": "Indian Nationals who have visas for, or permanent resident status in, US, UK , Canada and Schengen countries do not require a visa"
+      },
+      "staySource": {
+        "url": "https://www.bahamas.com/plan-your-trip/island-faq/visa-immigration",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "verificationPath": "Bahamas Ministry of Tourism > Immigration and visa FAQ > visitor visas > Indian nationals, first visa waiver bullet"
+      },
+      "notes": "This entry covers Indian nationals presenting a valid Schengen visa. Other nationalities and residence permits need separate checks. Admission remains subject to Bahamian immigration controls.",
+      "lastUpdated": "2026-12-26"
     },
     {
       "country": "GB",
