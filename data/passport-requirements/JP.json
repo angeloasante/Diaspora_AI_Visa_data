@@ -6001,7 +6001,7 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "voa",
         "type": null,
         "freeDays": null,
         "maxStay": null,
@@ -6016,16 +6016,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a self-funded tourist seeking entry, carry confirmed return travel, a paid reservation at a registered property and evidence of funds for the visit. Sponsorship approved in advance by Maldives Immigration is an alternative to this itinerary package. Each arriving tourist must file an individual IMUGA Traveller Declaration during the 96 hours before arrival. Entry remains subject to immigration clearance."
       },
       "transit": {
         "visaRequired": null,
@@ -6037,7 +6037,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:39.882616"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+        "accessedDate": "2026-12-26",
+        "governmentDomain": true,
+        "verificationPath": "Maldives Immigration > Visa > Tourist Visa > Entry Requirements, then IMUGA Declaration Process",
+        "exactQuote": "a prepaid confirmed booking",
+        "confidence": "verified",
+        "notes": "The three flags describe ordinary self-funded tourism. See the second bullet for approved sponsorship and the fourth for the declaration. Only the arrival policy, self-funded itinerary and declaration are covered by this check. Passport rules, transit, vaccinations and admission duration were outside this change."
+      }
     },
     {
       "to": {
