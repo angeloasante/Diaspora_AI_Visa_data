@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 26,
   "unlocks": [
     {
       "country": "CW",
@@ -464,6 +464,139 @@
         "supportingQuote": "proof of vaccination against Measles, Rubella & Polio"
       },
       "additionalRequirements": "Bring proof of vaccination against measles, rubella and polio if traveling on a passport of Albania, Belarus, Bosnia and Herzegovina, Bulgaria, Croatia, Kazakhstan, Moldova, Montenegro, North Macedonia, Romania or Serbia. PICA's Honduras row lists the qualifying visa without that vaccination condition."
+    },
+    {
+      "country": "NC",
+      "countryName": "New Caledonia",
+      "region": "oceania",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "TH"
+      ],
+      "conditions": "Thai nationals with an ordinary passport bearing a valid multiple-entry short-stay Schengen visa issued by a French consular authority, with an original validity of six months to five years, are exempt from a separate short-stay visa for New Caledonia for up to three months per six-month period.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the issuer, multiple-entry designation and full validity period of the visa in the passport. A single-entry visa or one issued by another Schengen state does not establish this exemption.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759426",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Annexe II, paragraph 1, Thaïlande (ordinary passport)",
+        "verificationPath": "Légifrance > Order of 22 July 2011 for New Caledonia > Annexe II > point 1 for the duration, then Thaïlande > passeport ordinaire for the visa conditions.",
+        "exactQuote": "trois mois par période de six mois"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.france-visas.gouv.fr/en/thailande",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "verificationPath": "France-Visas > Thailand > Visa exemption for French overseas territories > ordinary passport bullet",
+          "notes": "The destination list includes New Caledonia. The ordinary passport clause specifies a French-issued multiple-entry visa and its validity range."
+        }
+      ],
+      "notes": "The period is expressed in calendar months in the order, so no fixed day count is supplied. This entry covers the ordinary Thai passport route only. Other nationality, diplomatic or cruise provisions are outside its scope.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "PF",
+      "countryName": "French Polynesia",
+      "region": "oceania",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "TH"
+      ],
+      "conditions": "Thai nationals with an ordinary passport bearing a valid multiple-entry short-stay Schengen visa issued by a French consular authority, with an original validity of six months to five years, are exempt from a separate short-stay visa for French Polynesia for up to three months per six-month period.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the issuer, multiple-entry designation and full validity period of the visa in the passport. A single-entry visa or one issued by another Schengen state does not establish this exemption.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051766043",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Annexe II, paragraph 1, Thaïlande (ordinary passport)",
+        "verificationPath": "Légifrance > Order of 29 December 2011 for French Polynesia > Annexe II > point 1 for the duration, then Thaïlande > passeport ordinaire for the visa conditions.",
+        "exactQuote": "trois mois par période de six mois"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.france-visas.gouv.fr/en/thailande",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "verificationPath": "France-Visas > Thailand > Visa exemption for French overseas territories > ordinary passport bullet",
+          "notes": "The destination list includes French Polynesia. The ordinary passport clause specifies a French-issued multiple-entry visa and its validity range."
+        }
+      ],
+      "notes": "The period is expressed in calendar months in the order, so no fixed day count is supplied. This entry covers the ordinary Thai passport route only. Other nationality, diplomatic or cruise provisions are outside its scope.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "WF",
+      "countryName": "Wallis and Futuna",
+      "region": "oceania",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "TH"
+      ],
+      "conditions": "Thai nationals with an ordinary passport bearing a valid multiple-entry short-stay Schengen visa issued by a French consular authority, with an original validity of six months to five years, are exempt from a separate short-stay visa for Wallis and Futuna for up to three months per six-month period.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the issuer, multiple-entry designation and full validity period of the visa in the passport. A single-entry visa or one issued by another Schengen state does not establish this exemption.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759404",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Annexe II, paragraph 1, Thaïlande (ordinary passport)",
+        "verificationPath": "Légifrance > Order of 26 July 2011 for Wallis and Futuna > Annexe II > point 1 for the duration, then Thaïlande > passeport ordinaire for the visa conditions.",
+        "exactQuote": "trois mois par période de six mois"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.france-visas.gouv.fr/en/thailande",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "verificationPath": "France-Visas > Thailand > Visa exemption for French overseas territories > ordinary passport bullet",
+          "notes": "The destination list includes Wallis and Futuna. The ordinary passport clause specifies a French-issued multiple-entry visa and its validity range."
+        }
+      ],
+      "notes": "The period is expressed in calendar months in the order, so no fixed day count is supplied. This entry covers the ordinary Thai passport route only. Other nationality, diplomatic or cruise provisions are outside its scope.",
+      "lastUpdated": "2026-12-26"
+    },
+    {
+      "country": "YT",
+      "countryName": "Mayotte",
+      "region": "africa",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "TH"
+      ],
+      "conditions": "Thai nationals with an ordinary passport bearing a valid multiple-entry short-stay Schengen visa issued by a French consular authority, with an original validity of six months to five years, are exempt from a separate short-stay visa for Mayotte for up to 90 days in any 180-day period.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "maxStayDays": 90,
+      "additionalRequirements": "Check the issuer, multiple-entry designation and full validity period of the visa in the passport. A single-entry visa or one issued by another Schengen state does not establish this exemption.",
+      "source": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759443",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Annexe II, paragraph 1, Thaïlande (ordinary passport)",
+        "verificationPath": "Légifrance > Order of 4 February 2015 for Mayotte > Annexe II > point 1 for the duration, then Thaïlande > passeport ordinaire for the visa conditions.",
+        "exactQuote": "90 jours sur toute période de 180 jours"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.france-visas.gouv.fr/en/thailande",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-26",
+          "verificationPath": "France-Visas > Thailand > Visa exemption for French overseas territories > ordinary passport bullet",
+          "notes": "The destination list includes Mayotte. The ordinary passport clause specifies a French-issued multiple-entry visa and its validity range."
+        }
+      ],
+      "notes": "The rolling 180-day window applies to the 90-day allowance. This entry covers the ordinary Thai passport route only. Other nationality, diplomatic or cruise provisions are outside its scope.",
+      "lastUpdated": "2026-12-26"
     },
     {
       "country": "GB",
