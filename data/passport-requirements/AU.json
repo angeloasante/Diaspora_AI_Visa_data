@@ -4353,12 +4353,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 60,
-        "maxStay": null,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "60 days visa-free stay"
+        "notes": "Australian visitors may spend a total of 30 days visa-free in each 60-day period. Longer stays require a suitable visa and registration with the State Registration Service."
       },
       "documents": {
         "passport": {
@@ -4387,7 +4387,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:40.832772"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.smartraveller.gov.au/destinations/asia/kyrgyz-republic",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Travel",
+        "verificationPath": "Smartraveller > Kyrgyz Republic > Travel",
+        "exactQuote": "up to 30 days within each 60-day period",
+        "notes": "This check covers the visitor stay for this route. Other fields retain their previous values and have not been reverified."
+      }
     },
     {
       "to": {

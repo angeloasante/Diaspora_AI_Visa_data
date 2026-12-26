@@ -4343,12 +4343,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 60,
-        "maxStay": null,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "60 days visa-free stay"
+        "notes": "Canadian tourists can spend up to 30 days visa-free in each 60-day period. Longer stays require an e-visa before arrival and registration in the country."
       },
       "documents": {
         "passport": {
@@ -4377,7 +4377,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/kyrgyzstan",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Visas, tourist visa",
+        "verificationPath": "Government of Canada > Kyrgyzstan travel advice > Entry and exit requirements > Visas",
+        "exactQuote": "up to 30 days in a 60-day period",
+        "notes": "This check covers the visitor stay for this route. Other fields retain their previous values and have not been reverified."
+      }
     },
     {
       "to": {
