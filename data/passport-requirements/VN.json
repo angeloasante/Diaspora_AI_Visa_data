@@ -3544,7 +3544,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -3552,7 +3552,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders need a visa before visiting Hong Kong unless separately exempt under Part I. The 14-day visitor exemption in remark # applies only to diplomatic and official passports."
       },
       "documents": {
         "passport": {
@@ -3573,7 +3573,8 @@
       },
       "transit": {
         "visaRequired": null,
-        "notes": null
+        "notes": "The visa exception is limited to direct transit by air while remaining in the airport transit area. Passing through immigration requires a visa unless separately exempt.",
+        "airsideTransitAllowed": true
       },
       "meta": {
         "riskLevel": "medium",
@@ -3581,7 +3582,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:09:45.421646"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "verificationPath": "Immigration Department > Our Services > Visas / Entry Permits > Visit Visa / Entry Permit Requirements > Part II > row 220 (VIETNAM), fourth column and remark #",
+        "exactQuote": "Always require VISA, except in direct transit by air and when the person does not leave the airport transit area",
+        "notes": "Row 220 shows \"Visa Required#\". Remark # says: \"Holders of Diplomatic and Official passports may visit the HKSAR visa-free for a stay not exceeding 14 days.\" This check covers the visitor visa requirement and the direct airside transit exception.",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
