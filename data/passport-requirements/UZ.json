@@ -6670,12 +6670,12 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
           "onwardTicket": false,
-          "proofOfFunds": false,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -6683,7 +6683,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a Visitor Visa, count the three months of passport validity from the planned departure from New Zealand. Show funds for the stay or evidence of an acceptable sponsor. For departure, show a ticket, separate funds to buy one or evidence that the sponsor will cover it."
       },
       "transit": {
         "visaRequired": true,
@@ -6695,7 +6695,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:52.625763"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "pageSection": "Documents you need > When you apply",
+        "verificationPath": "Immigration New Zealand > Visas > Visitor Visa. See the passport validity rule under application documents and the sections on living costs and departure.",
+        "exactQuote": "at least 3 months",
+        "notes": "Checked the Visitor Visa passport validity period, living expenses and evidence of departure only."
+      }
     },
     {
       "to": {
