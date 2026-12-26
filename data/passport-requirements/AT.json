@@ -4216,11 +4216,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The initial visa-free stay is 90 days. For a longer stay of up to six months in total under the bilateral arrangement, apply to the Regional Immigration Bureau for an extension before the permitted stay expires. Approval is required."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -4233,7 +4233,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short visit, the passport must be valid throughout the stay, including the day of departure from Japan. No extra months of validity are required."
       },
       "transit": {
         "visaRequired": null,
@@ -4245,7 +4245,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:47.432496"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.dus.emb-japan.go.jp/itpr_ja/Consular.service.eng.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "pageSection": "Immigration and customs > Visa Exemption",
+        "verificationPath": "Consulate-General of Japan in Düsseldorf > VISA & Consular Services > Immigration and customs > Visa Exemption. Follow the countries and regions link to the Ministry of Foreign Affairs and find Austria (Note 8).",
+        "exactQuote": "incl. day of departure",
+        "notes": "For the initial stay and extension, see https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html under Period of Stay and Note 8 (\"apply for an extension\"). Only passport validity and the stay rules were checked."
+      }
     },
     {
       "to": {
