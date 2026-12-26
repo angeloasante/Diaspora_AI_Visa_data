@@ -4147,12 +4147,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 60,
-        "maxStay": 60,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Kyrgyzstan visa-free for up to 60 days. Ensure your passport is valid for at least 6 months."
+        "notes": "Visitors using a full British citizen passport may spend up to 30 calendar days visa-free in each 60-day period. Count all visits within that period toward the limit."
       },
       "documents": {
         "passport": {
@@ -4181,7 +4181,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/kyrgyzstan/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "confidence": "verified",
+        "pageSection": "Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Kyrgyzstan > Entry requirements > Visa requirements",
+        "exactQuote": "30 calendar days without a visa, for each 60-day period.",
+        "notes": "This check covers the visitor stay for this route. Other fields retain their previous values and have not been reverified."
+      }
     },
     {
       "to": {
