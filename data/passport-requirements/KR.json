@@ -1820,7 +1820,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -1833,7 +1833,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a qualifying visa-free visit, the ordinary passport must cover the entire intended stay. Zero means no additional months beyond the stay. This rule does not cover temporary or emergency travel documents."
       },
       "transit": {
         "visaRequired": null,
@@ -1845,7 +1845,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:25.531003"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://cs.mfa.gov.cn/lh/lhqz_149493/cjwd/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "pageSection": "FAQs on Visa-free Entry into China, eligibility, effective dates and entry-document validity",
+        "verificationPath": "Chinese Consular Service > Visiting China > FAQs on Visa-free Entry into China > type and validity of entry documents",
+        "exactQuote": "valid for at least the duration of intended stay in China",
+        "confidence": "verified",
+        "notes": "Japan and the Republic of Korea are listed for visits of up to 30 days under the waiver in effect through 31 December 2028. This correction covers passport validity only. The blank-page count and other document fields have not been verified."
+      }
     },
     {
       "to": {
