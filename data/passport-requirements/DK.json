@@ -76,12 +76,12 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists Kingdom of Denmark as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "Holders of ordinary Danish passports may visit the UAE for tourism for up to 90 days in any 180-day period. Days from earlier visits within that window count toward the limit."
       },
       "documents": {
         "passport": {
@@ -107,24 +107,45 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-19",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-26",
+        "source": "UAE Ministry of Foreign Affairs, UAE embassies in Stockholm and Bucharest, Danish Ministry of Foreign Affairs and UAE Government Portal"
       },
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2026-12-26",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
-        "accessedDate": "2026-11-19",
+        "accessedDate": "2026-12-26",
         "pageSection": "Visa information to enter the country > Visa Exemptions > Kingdom of Denmark",
         "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > Kingdom of Denmark",
         "exactQuote": "Kingdom of Denmark | Visa Free",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists Kingdom of Denmark as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Danish travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "The UAE entry list confirms the exemption. The Stockholm mission names Denmark in the list above the stay limit. The Bucharest mission also gives the limit for EU visitors travelling to the UAE.",
         "supportingSources": [
+          {
+            "url": "https://www.mofa.gov.ae/en/missions/stockholm/services/services-for-individuals/Visas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "UAE Embassy in Stockholm > Visas > six-month EU passport list > Denmark > duration immediately below the list",
+            "exactQuote": "90 days in any 180 – day period."
+          },
+          {
+            "url": "https://www.mofa.gov.ae/en/Missions/Bucharest/Services/Services-for-Individuals/Visas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "UAE Embassy in Bucharest > Visas > EU citizens travelling to the UAE, second bullet",
+            "exactQuote": "90 days in any 180-day period."
+          },
+          {
+            "url": "https://um.dk/rejse-og-ophold/rejse-til-udlandet/pas-og-visum/de-forenede-arabiske-emirater",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "Udenrigsministeriet > De Forenede Arabiske Emirater pas og visum > Visum",
+            "exactQuote": "Visumfri (ophold i maks. 90 dage)."
+          },
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
             "governmentDomain": true,
-            "accessedDate": "2026-11-19",
+            "accessedDate": "2026-12-26",
             "pageSection": "Check if you need a visa to enter the UAE; Visa eligibility; note",
             "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
           }
