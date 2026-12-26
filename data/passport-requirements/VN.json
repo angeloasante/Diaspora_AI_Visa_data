@@ -6692,7 +6692,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -6705,7 +6705,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a New Zealand Visitor Visa, count the three months of passport validity from the planned departure date from New Zealand."
       },
       "transit": {
         "visaRequired": true,
@@ -6717,7 +6717,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:09:45.62609"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "pageSection": "Documents you need > When you apply",
+        "verificationPath": "Immigration New Zealand > Visas > Visitor Visa > Documents you need > When you apply > passport validity",
+        "confidence": "verified",
+        "notes": "Checked the validity period and its reference date for Visitor Visa applicants only. The blank-page count, transit and other requirements remain unverified."
+      }
     },
     {
       "to": {
