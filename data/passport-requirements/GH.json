@@ -5531,7 +5531,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "Visa required for Ghanaian citizens. Apply at the Latvia embassy/consulate or authorized visa center in Accra."
+        "notes": "For short-stay Schengen visa applications made in Ghana, the Embassy of Switzerland in Accra represents Latvia. Check the Swiss mission's instructions for where and how to apply."
       },
       "documents": {
         "passport": {
@@ -5560,7 +5560,28 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:05:53.123"
+      "lastUpdated": "2026-12-26",
+      "source": {
+        "url": "https://www.mfa.gov.lv/en/diplomatic-and-consular-missions-other-schengen-member-states-issuing-visas-enter-latvia",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-26",
+        "pageSection": "Country and missions table, Ghana (Accra) row",
+        "verificationPath": "Latvian Ministry of Foreign Affairs > Entry into Latvia > Diplomatic and Consular Missions of other Schengen Member States issuing visas to enter Latvia > Ghana (Accra)",
+        "exactQuote": "Ghana (Accra) Embassy of Switzerland",
+        "confidence": "verified",
+        "notes": "The table cells are quoted in reading order with whitespace normalized. Only the mission handling short-stay applications in Ghana was checked. The other fields, including the legacy verification metadata, were left unchanged.",
+        "additionalSources": [
+          {
+            "url": "https://www.mfa.gov.lv/en/applying-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-26",
+            "pageSection": "Foreign nationals submit their visa applications to the following authorities",
+            "verificationPath": "Latvian Ministry of Foreign Affairs > Entry into Latvia > Applying for a visa > representation by other Schengen Member States",
+            "exactQuote": "represent Latvia only in the issuance of short-stay visas",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
