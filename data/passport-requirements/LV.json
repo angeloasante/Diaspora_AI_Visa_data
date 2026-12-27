@@ -484,15 +484,19 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "eVisitor (subclass 651)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For tourism, obtain an appropriate visa before travel. Citizens with an eligible ordinary passport may apply for the free eVisitor from outside Australia. A non-citizen passport or certificate of identity does not qualify. The eVisitor permits multiple visits within 12 months of grant, up to 3 months per entry.",
+        "cost": {
+          "amount": 0,
+          "currency": "AUD"
+        }
       },
       "documents": {
         "passport": {
@@ -517,11 +521,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-27",
+        "source": "Australian Department of Home Affairs"
       },
-      "lastUpdated": "2026-01-19T04:15:05.624126"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+        "pageSection": "Eligibility > Have an eligible passport > Latvia",
+        "verificationPath": "eVisitor (subclass 651) > Eligibility > Have an eligible passport > Details > Latvia. See Overview for cost and About this visa > How long you can stay for entry terms.",
+        "exactQuote": "The visa has multiple entry",
+        "notes": "Eligibility requires both citizenship and a qualifying passport. The stay limit is in calendar months per visit, not a fixed number of days.",
+        "accessedDate": "2026-12-27",
+        "governmentDomain": true,
+        "confidence": "verified"
+      }
     },
     {
       "to": {
