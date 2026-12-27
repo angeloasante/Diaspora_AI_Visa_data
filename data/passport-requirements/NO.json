@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 123,
+    "visa_free": 122,
     "evisa": 26,
-    "visa_on_arrival": 34,
+    "visa_on_arrival": 35,
     "visa_required": 15,
     "total": 198
   },
@@ -6266,32 +6266,32 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "visa_free",
-        "type": null,
-        "freeDays": 90,
-        "maxStay": null,
-        "evisa": false,
-        "onArrival": false,
-        "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "required": true,
+        "policy": "voa",
+        "type": "Holiday visa",
+        "freeDays": null,
+        "maxStay": 90,
+        "evisa": true,
+        "onArrival": true,
+        "multipleEntry": true,
+        "notes": "Tourists with ordinary passports need a visa. On-arrival applications are available at designated ports including Hosea Kutako International Airport. Check the port before travel. Eros Airport accepts only advance e-visas. Bring a printout of any e-visa. Multiple entry may be granted. Observe the approved dates and the overall limit of 90 days per calendar year."
       },
       "documents": {
         "passport": {
           "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "blankPagesRequired": 3
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
-            "recommended": false,
-            "mandatory": false
+            "recommended": true,
+            "mandatory": true
           },
-          "yellowFeverCertificate": false
+          "yellowFeverCertificate": true
         },
-        "notes": null
+        "notes": "For an on-arrival application, bring the form, proof of funds, accommodation confirmation or invitation, travel/medical insurance, itinerary and return ticket. Check yellow fever certificate rules if travelling from an endemic area. Additional paperwork applies to children."
       },
       "transit": {
         "visaRequired": null,
@@ -6299,11 +6299,34 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-27",
+        "source": "Namibia Ministry of Home Affairs, Immigration, Safety and Security"
       },
-      "lastUpdated": "2026-01-19T04:10:48.52907"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://eservices.mhaiss.gov.na/form/FactSheetVisaRequirementstoNamibia.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "pageSection": "Fact Sheet v4, p. 2, visa on arrival, Other Countries, item 38",
+        "verificationPath": "Find Norway under the visa-on-arrival heading on p. 2. Check holiday limits on p. 1, ports on p. 4, printing on p. 5 and passport requirements on p. 6.",
+        "exactQuote": "38. Norway",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://mhaiss.gov.na/documents/292728/5839021/VISA%2Band%2BPERMITS%2BFAQ.pdf/3005c430-1833-f89a-a6b6-5bd8fa88fe5f",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Visa on arrival, questions 8 and 10 to 13. Check the passport and document list in question 12."
+          },
+          {
+            "url": "https://embassyofnamibia.se/index.php/consular-matters/visas-upon-arrival-in-namibia",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Embassy in Stockholm, entry checklist for the return ticket and conditional yellow fever certificate only"
+          }
+        ]
+      }
     },
     {
       "to": {
