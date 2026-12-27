@@ -2957,13 +2957,21 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "Visa required for Botswana nationals visiting the United Kingdom. Standard Visitor applications are made online before travel."
+        "multipleEntry": true,
+        "notes": "Ordinary Botswana passport holders normally need a visa before visiting the UK for tourism. GBP 135 is the standard fee for a visit of up to six months. Repeat trips are normally permitted within the visa validity period. Check the visa for a single-entry or dual-entry restriction. Longer-term visas have different fees.",
+        "cost": {
+          "amount": 135,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually 3 weeks after applying, proving identity and providing documents. A decision may take longer.",
+        "applicationUrl": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Standard Visitors must hold a passport or travel document valid throughout the visit. Zero means no extra fixed number of months beyond the stay. The blank-page field was not checked."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2987,15 +2995,63 @@
         "lastChecked": "2026-10-07",
         "source": "GOV.UK visa requirements for international carriers"
       },
-      "lastUpdated": "2026-10-07T00:00:00.000Z",
+      "lastUpdated": "2026-12-27",
       "source": {
-        "url": "https://www.gov.uk/government/publications/uk-visa-requirements-list-for-carriers/uk-visa-requirements-for-international-carriers",
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-v-visitor",
         "governmentDomain": true,
-        "accessedDate": "2026-10-07",
-        "verificationPath": "GOV.UK > UK visa requirements for international carriers > Nationals of countries and territories who need a visa to enter or transit the UK",
-        "exactQuote": "Botswana",
+        "accessedDate": "2026-12-27",
         "confidence": "verified",
-        "notes": "Scope limited to correcting the visitor-entry visa requirement. Transit exceptions are not changed."
+        "pageSection": "Immigration Rules > Appendix V: Visitor > Entry requirements for Visitors > V 1.2",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix V: Visitor > Entry requirements for Visitors > V 1.2",
+        "exactQuote": "enter and leave the UK multiple times",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > 13. Botswana",
+            "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > 13. Botswana",
+            "exactQuote": "Botswana"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Apply for a Standard Visitor visa > Visa fees > Standard Visitor visa",
+            "verificationPath": "GOV.UK > Apply for a Standard Visitor visa > Visa fees > Standard Visitor visa",
+            "exactQuote": "Standard Visitor visa | £135 | 6 months"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Apply for a Standard Visitor visa > How long it takes to get a decision",
+            "verificationPath": "GOV.UK > Apply for a Standard Visitor visa > How long it takes to get a decision",
+            "exactQuote": "within 3 weeks"
+          },
+          {
+            "url": "https://www.gov.uk/guidance/visa-processing-times-applications-outside-the-uk",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "verificationPath": "GOV.UK > Visa processing times: applications outside the UK > Visit visas > Standard Visitor",
+            "exactQuote": "3 weeks"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "whole of your stay"
+          }
+        ],
+        "notes": "Scope covers an ordinary tourist visit, the normal entry count and endorsement exceptions, the standard six-month fee, usual decision time and passport validity. Other document fields, special categories and transit were not reviewed."
       }
     },
     {
