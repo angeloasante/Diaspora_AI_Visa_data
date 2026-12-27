@@ -5154,11 +5154,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For short tourist visits, the Moldovan visa exemption requires an ICAO-compliant biometric passport. Count up to 90 days across the entire Schengen area in any rolling 180-day period. Other entry conditions apply."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -5171,7 +5171,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For ordinary short stays, the passport must have been issued within the previous 10 years at entry and normally remain valid for at least 3 months beyond planned departure from the Schengen area."
       },
       "transit": {
         "visaRequired": null,
@@ -5183,7 +5183,31 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:14.342799"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "verificationPath": "Your Europe > Travel documents for non-EU nationals > Passport, entry and visa requirements > EU visa rules and the Schengen area",
+        "exactQuote": "at least 3 months",
+        "notes": "Only the short-stay limit, biometric condition and passport validity were checked. Other fields and legacy metadata are unchanged.",
+        "additionalSources": [
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/pdf#page=23",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "verificationPath": "EUR-Lex > Regulation (EU) 2018/1806 > Annex II > Moldova, footnote 1 on page 23",
+            "exactQuote": "biometric passports issued by Moldova"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2016/399/2025-10-12/eng",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "verificationPath": "EUR-Lex > Schengen Borders Code > Article 6(1)(a)(i) and (ii)",
+            "exactQuote": "within the previous 10 years"
+          }
+        ]
+      }
     },
     {
       "to": {
@@ -5203,11 +5227,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For short tourist visits, the Moldovan visa exemption requires an ICAO-compliant biometric passport. Count up to 90 days across the entire Schengen area in any rolling 180-day period. Other entry conditions apply."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -5220,7 +5244,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For ordinary short stays, the passport must have been issued within the previous 10 years at entry and normally remain valid for at least 3 months beyond planned departure from the Schengen area."
       },
       "transit": {
         "visaRequired": null,
@@ -5232,7 +5256,31 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:14.516609"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "verificationPath": "Your Europe > Travel documents for non-EU nationals > Passport, entry and visa requirements > EU visa rules and the Schengen area",
+        "exactQuote": "at least 3 months",
+        "notes": "Only the short-stay limit, biometric condition and passport validity were checked. Other fields and legacy metadata are unchanged.",
+        "additionalSources": [
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/pdf#page=23",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "verificationPath": "EUR-Lex > Regulation (EU) 2018/1806 > Annex II > Moldova, footnote 1 on page 23",
+            "exactQuote": "biometric passports issued by Moldova"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2016/399/2025-10-12/eng",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "verificationPath": "EUR-Lex > Schengen Borders Code > Article 6(1)(a)(i) and (ii)",
+            "exactQuote": "within the previous 10 years"
+          }
+        ]
+      }
     },
     {
       "to": {
@@ -5252,11 +5300,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For short tourist visits, the Moldovan visa exemption requires an ICAO-compliant biometric passport. Count up to 90 days across the entire Schengen area in any rolling 180-day period. Other entry conditions apply."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -5269,7 +5317,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For ordinary short stays, the passport must have been issued within the previous 10 years at entry and normally remain valid for at least 3 months beyond planned departure from the Schengen area."
       },
       "transit": {
         "visaRequired": null,
@@ -5281,7 +5329,31 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:14.342799"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "verificationPath": "Your Europe > Travel documents for non-EU nationals > Passport, entry and visa requirements > EU visa rules and the Schengen area",
+        "exactQuote": "at least 3 months",
+        "notes": "Only the short-stay limit, biometric condition and passport validity were checked. Other fields and legacy metadata are unchanged.",
+        "additionalSources": [
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2018/1806/2025-12-30/eng/pdf#page=23",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "verificationPath": "EUR-Lex > Regulation (EU) 2018/1806 > Annex II > Moldova, footnote 1 on page 23",
+            "exactQuote": "biometric passports issued by Moldova"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/eli/reg/2016/399/2025-10-12/eng",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "verificationPath": "EUR-Lex > Schengen Borders Code > Article 6(1)(a)(i) and (ii)",
+            "exactQuote": "within the previous 10 years"
+          }
+        ]
+      }
     },
     {
       "to": {
