@@ -16,7 +16,7 @@
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 28,
+  "totalUnlocked": 29,
   "unlocks": [
     {
       "country": "KR",
@@ -342,6 +342,43 @@
         "confidence": "verified"
       },
       "notes": "Multiple entries allowed"
+    },
+    {
+      "country": "BS",
+      "countryName": "The Bahamas",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "Indian nationals only. For a tourist visit of up to 90 days, present an Indian passport and a valid US visa together at Bahamian immigration.",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "This entry covers visa holders. Permanent residence cards have separate conditions. Bring a passport valid for at least six months at entry, a return or onward ticket, accommodation details and proof of funds.",
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "verificationPath": "Bahamas Ministry of Foreign Affairs > Consular Services > Who needs visas to enter The Bahamas > India, exception for visa holders",
+        "exactQuote": "do not require a visa",
+        "supportingSources": [
+          {
+            "url": "https://www.bahamas.com/plan-your-trip/island-faq/visa-immigration",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Ministry of Tourism, Other Countries and Visa Waiver Policy for Indian Nationals, first bullet for visas"
+          },
+          {
+            "url": "https://www.bahconga.org/touristvisainformation",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Consulate General in Atlanta, India, documents to show together at entry"
+          }
+        ]
+      }
     },
     {
       "country": "DO",

@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 14,
   "unlocks": [
     {
       "country": "KR",
@@ -123,6 +123,43 @@
         "notes": "The government page states Last Updated: 15 August 2025; accessed on 20 October 2026. Its separate linked visitor detail page redirected to a bot challenge and was not used as evidence."
       },
       "notes": "This entry covers a Canadian visa, not a Canadian eTA or a work/study permit alone. The visa exemption does not guarantee admission or a 180-day stay: Mexican immigration officers decide admission and the permitted period. Other applicable entry requirements remain in force."
+    },
+    {
+      "country": "BS",
+      "countryName": "The Bahamas",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "conditions": "Indian nationals only. For a tourist visit of up to 90 days, present an Indian passport and a valid Canadian visa together at Bahamian immigration.",
+      "eligibleNationalities": [
+        "IN"
+      ],
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "This entry covers visa holders. Permanent residence cards have separate conditions. Bring a passport valid for at least six months at entry, a return or onward ticket, accommodation details and proof of funds.",
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://mofa.gov.bs/consular-services/needs-visas-enter-bahamas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "verificationPath": "Bahamas Ministry of Foreign Affairs > Consular Services > Who needs visas to enter The Bahamas > India, exception for visa holders",
+        "exactQuote": "do not require a visa",
+        "supportingSources": [
+          {
+            "url": "https://www.bahamas.com/plan-your-trip/island-faq/visa-immigration",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Ministry of Tourism, Other Countries and Visa Waiver Policy for Indian Nationals, first bullet for visas"
+          },
+          {
+            "url": "https://www.bahconga.org/touristvisainformation",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Consulate General in Atlanta, India, documents to show together at entry"
+          }
+        ]
+      }
     },
     {
       "country": "DO",
