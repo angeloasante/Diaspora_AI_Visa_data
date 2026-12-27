@@ -77,12 +77,12 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists The Republic of Singapore as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "Singapore passport holders visiting the UAE for tourism have a cumulative visa-free allowance of 90 days within a 180-day period. Count earlier stays in that period toward the limit."
       },
       "documents": {
         "passport": {
@@ -108,24 +108,31 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-21",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-27",
+        "source": "Singapore Ministry of Foreign Affairs, UAE Embassy in Singapore and UAE Government portal"
       },
-      "lastUpdated": "2026-11-21",
+      "lastUpdated": "2026-12-27",
       "source": {
-        "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+        "url": "https://www.mfa.gov.sg/travelling-overseas/travel-advisories-notices-and-visa-information/united-arab-emirates/",
         "governmentDomain": true,
-        "accessedDate": "2026-11-21",
-        "pageSection": "Visa information to enter the country > Visa Exemptions > The Republic of Singapore",
-        "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > The Republic of Singapore",
-        "exactQuote": "The Republic of Singapore | Visa Free",
+        "accessedDate": "2026-12-27",
+        "pageSection": "Entry and Exit",
+        "verificationPath": "Singapore Ministry of Foreign Affairs > Travelling overseas > United Arab Emirates > Entry and Exit, first sentence",
+        "exactQuote": "Singapore passport holders can stay visa free for up to 90 days in the UAE within a 180-day period.",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists The Republic of Singapore as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Singaporean travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "Singapore MFA specifies the time limit. The UAE embassy confirms the exemption for ordinary passports. The UAE portal gives the passport validity requirement.",
         "supportingSources": [
+          {
+            "url": "https://www.mofa.gov.ae/en/Missions/Singapore/Services/Services-for-Individuals/Visas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Visas, first bullet",
+            "exactQuote": "Holders of diplomatic, official, and ordinary passports are exempt from visa requirements when entering the United Arab Emirates."
+          },
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
             "governmentDomain": true,
-            "accessedDate": "2026-11-21",
+            "accessedDate": "2026-12-27",
             "pageSection": "Check if you need a visa to enter the UAE; Visa eligibility; note",
             "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
           }
