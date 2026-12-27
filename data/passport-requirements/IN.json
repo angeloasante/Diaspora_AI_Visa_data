@@ -81,7 +81,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists Republic of India as visa required. Indian ordinary-passport holders therefore generally need an entry visa in advance unless a specific traveler-based eligibility exception applies. The UAE government tourist-visa page says tourist visas can be arranged through eligible UAE-based airlines, hotels or licensed travel agencies. This verification does not cover work or residence visas, determine eligibility for a special exception, or guarantee a particular tourist-visa duration."
+        "notes": "Indian ordinary passport holders generally need a visa. UAE-based airlines, hotels and licensed travel agencies can arrange tourist visas for eligible visitors. For a short visit, eligible travelers and their family members can apply to the UAE's ICP for a 14- or 60-day entry visa. Qualifying documents include a valid US, UK or EU member state visa or residence permit, a US Green Card, or a valid residence permit from Japan, South Korea, Australia, Canada, Singapore or New Zealand. Passports must have at least six months of validity. The 14-day stay can be extended once for 14 days. The 60-day stay cannot be extended. These are conditional visa options, not visa-free entry."
       },
       "documents": {
         "passport": {
@@ -107,10 +107,10 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-12",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-28",
+        "source": "UAE Ministry of Foreign Affairs, UAE Government portal and ICP"
       },
-      "lastUpdated": "2026-11-12",
+      "lastUpdated": "2026-12-28",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
@@ -134,6 +134,22 @@
             "accessedDate": "2026-11-12",
             "pageSection": "Tourist visa; introductory guidance",
             "exactQuote": "A tourist visa is for those who are not eligible for visa on arrival or a visa-free entry to the UAE. You can apply for a tourist visa through airlines, hotels and travel agents."
+          },
+          {
+            "url": "https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Terms and Conditions",
+            "verificationPath": "ICP > 14-day entry visa service > Terms and Conditions > India, passport validity and duration of stay",
+            "exactQuote": "a valid residence permit issued by Japan, South Korea, Australia, Canada, Singapore, or New Zealand."
+          },
+          {
+            "url": "https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Terms and Conditions",
+            "verificationPath": "ICP > 60-day entry visa service > Terms and Conditions > India, passport validity and duration of stay",
+            "exactQuote": "The duration of stay within the United Arab Emirates is (60) days from the date of entry."
           }
         ]
       }
