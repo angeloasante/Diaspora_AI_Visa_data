@@ -7629,29 +7629,29 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 90,
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Visa-free for ordinary tourist visits. Apply for a Travel Authorisation before flying. A visitor's permit may be issued on arrival for up to three months initially, subject to the entry conditions. The authorisation carries a fee separate from the free initial permit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid until arrival back in the country of origin or residence. Carry a valid return or onward ticket, confirmed accommodation and proof of at least USD 150 per day or its equivalent. Check any itinerary-specific health requirements separately."
       },
       "transit": {
         "visaRequired": null,
@@ -7659,11 +7659,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-27",
+        "source": "Seychelles Immigration and Civil Status and Ministry of Foreign Affairs"
       },
-      "lastUpdated": "2026-01-19T04:15:32.074306"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.ics.gov.sc/index.php/visa-and-travel/visiting-seychelles",
+        "pageSection": "Visiting Seychelles, passport validity and visitor's permit conditions 3 to 5",
+        "verificationPath": "Immigration and Civil Status > Visa and Travel > Visiting Seychelles > passport paragraph and numbered requirements for visitors.",
+        "exactQuote": "has confirmed accommodation",
+        "notes": "See the Ministry's entry requirements for the Travel Authorisation (https://mfa.gov.sc/travelling-to-seychelles/) and the initial permit period under Visitors Permit (https://www.ics.gov.sc/index.php/permits/visitors-permit). The permit period is stated in calendar months. There is no fixed six-month buffer in the cited passport rule.",
+        "accessedDate": "2026-12-27",
+        "governmentDomain": true,
+        "confidence": "verified"
+      }
     },
     {
       "to": {
