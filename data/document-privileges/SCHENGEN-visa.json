@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "CW",
@@ -346,6 +346,33 @@
       },
       "notes": "Schengen visa recognition follows the treaty arrangements provisionally applied from 15 July 2026. The 90-day figure is a ceiling. Follow the conditions on the issued visa.",
       "lastUpdated": "2026-11-26"
+    },
+    {
+      "country": "MC",
+      "countryName": "Monaco",
+      "region": "europe",
+      "conditions": "A valid uniform Schengen short-stay visa (type C) covers a visit to Monaco. Stay within the dates and remaining days authorised on the visa and the 90-day limit in any 180-day period.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the territorial validity and number of entries on the visa for the itinerary through France. Long stays in Monaco require a separate procedure.",
+      "source": {
+        "url": "https://france-visas.gouv.fr/en/faq",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "verificationPath": "France-Visas > Frequently asked questions > Principality of Monaco > Short-stay visa",
+        "exactQuote": "The holder of a Schengen visa is also authorised to enter and stay in Monaco."
+      },
+      "staySource": {
+        "url": "https://france-visas.gouv.fr/en/visa-de-court-sejour",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "verificationPath": "France-Visas > Short-stay visa > Uniform Schengen short-stay visa",
+        "exactQuote": "It is not to exceed 90 days over any period of 180 consecutive days."
+      },
+      "lastUpdated": "2026-12-27"
     },
     {
       "country": "CO",
