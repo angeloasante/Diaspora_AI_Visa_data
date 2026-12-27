@@ -2991,13 +2991,21 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For tourism on an ordinary passport from Mauritius, an ETA is normally required unless exempt. A valid ETA permits repeat journeys using the linked passport. It expires after two years or at passport expiry, whichever is earlier. Visitors can request up to six months per visit. Admission is decided at the border.",
+        "cost": {
+          "amount": 20,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually within a day. Allow up to 3 working days for a decision.",
+        "applicationUrl": "https://www.gov.uk/eta/apply"
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Standard Visitors must hold a passport or travel document valid throughout the visit. Zero means no extra fixed number of months beyond the stay. The blank-page field was not checked."
         },
         "requirements": {
           "onwardTicket": false,
@@ -3021,16 +3029,54 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-12-03",
+      "lastUpdated": "2026-12-27",
       "source": {
-        "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
+        "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-electronic-travel-authorisation",
         "governmentDomain": true,
-        "accessedDate": "2026-12-03",
-        "pageSection": "Who can apply now",
-        "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Mauritius",
-        "exactQuote": "Mauritius",
+        "accessedDate": "2026-12-27",
         "confidence": "verified",
-        "notes": "Verification covers only the ETA classification for short visits. Other pre-existing route fields were not reverified."
+        "pageSection": "Immigration Rules > Appendix Electronic Travel Authorisation > Period of grant of an ETA > ETA 4.1 and 4.2(a)",
+        "verificationPath": "GOV.UK > Immigration Rules > Appendix Electronic Travel Authorisation > Period of grant of an ETA > ETA 4.1 and 4.2(a)",
+        "exactQuote": "may make multiple journeys to the UK",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-eta-national-list",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Immigration Rules > Appendix ETA National List > ETANL 1.1 > 28. Mauritius",
+            "verificationPath": "GOV.UK > Immigration Rules > Appendix ETA National List > ETANL 1.1 > 28. Mauritius",
+            "exactQuote": "Mauritius"
+          },
+          {
+            "url": "https://www.gov.uk/eta/apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Apply for an ETA > Application fee",
+            "verificationPath": "GOV.UK > Apply for an ETA > Application fee",
+            "exactQuote": "It costs £20 to apply"
+          },
+          {
+            "url": "https://www.gov.uk/eta/apply",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Apply for an ETA > After you apply",
+            "verificationPath": "GOV.UK > Apply for an ETA > After you apply",
+            "exactQuote": "up to 3 working days"
+          },
+          {
+            "url": "https://www.gov.uk/standard-visitor",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "confidence": "verified",
+            "pageSection": "Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "whole of your stay"
+          }
+        ],
+        "notes": "Scope covers ordinary tourist visits, ETA eligibility, repeat journeys, validity, fee, decision timing and passport validity. Other supporting-document fields, transit and special cases remain outside this check."
       }
     },
     {
