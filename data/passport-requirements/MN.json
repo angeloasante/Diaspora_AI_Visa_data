@@ -6621,12 +6621,12 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
           "onwardTicket": false,
-          "proofOfFunds": false,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -6634,7 +6634,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Visitor Visa: count the three months of passport validity from planned departure from New Zealand. Show NZD 1,000 per month, or NZD 400 per month with prepaid accommodation, unless covered by an acceptable sponsor."
       },
       "transit": {
         "visaRequired": true,
@@ -6646,7 +6646,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:50.815861"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.immigration.govt.nz/visas/visitor-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "pageSection": "Visitor Visa: passport validity and living expenses",
+        "notes": "Verification limited to passport validity and funds or sponsorship. Other fields have not been reviewed."
+      }
     },
     {
       "to": {
