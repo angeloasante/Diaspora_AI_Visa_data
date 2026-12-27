@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,99 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "BG",
+      "countryName": "Bulgaria",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. A traveler who would otherwise need a Type A airport transit visa for Bulgaria is exempt when holding a valid Canadian permanent resident card that guarantees unconditional readmission to Canada. This does not authorize entry into the Schengen area.",
+      "stayDeadline": "Only for the connection within the airport's international transit area. No landside stay.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm with the carrier that the entire transfer between non-Schengen flights can be made airside at the same airport. If passport control is needed to collect baggage, change airports or board an intra-Schengen flight, separate entry rules apply. Carry the documents required for the onward journey.",
+      "notes": "The qualifying document here is the Canadian PR card. This entry does not cover a visitor visa or proof of a pending residence application.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009, consolidated 28 June 2024 > Article 2(5) and Article 3(5)(b) > Annex V > CANADA",
+        "exactQuote": "permanent resident (PR) card",
+        "supportingSources": [
+          {
+            "url": "https://www.mfa.bg/upload/714/VISA_A_en.pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "verificationPath": "Bulgarian Ministry of Foreign Affairs > Visa for Bulgaria > Visa A (for airport transit) > more information, page 1",
+            "exactQuote": "not entitled to leave the transit room"
+          }
+        ]
+      }
+    },
+    {
+      "country": "LT",
+      "countryName": "Lithuania",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. A traveler who would otherwise need a Type A airport transit visa for Lithuania is exempt when holding a valid Canadian permanent resident card that guarantees unconditional readmission to Canada. This does not authorize entry into the Schengen area.",
+      "stayDeadline": "Only for the connection within the airport's international transit area. No landside stay.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm with the carrier that the entire transfer between non-Schengen flights can be made airside at the same airport. If passport control is needed to collect baggage, change airports or board an intra-Schengen flight, separate entry rules apply. Carry the documents required for the onward journey.",
+      "notes": "The qualifying document here is the Canadian PR card. This entry does not cover a visitor visa or proof of a pending residence application.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009, consolidated 28 June 2024 > Article 2(5) and Article 3(5)(b) > Annex V > CANADA",
+        "exactQuote": "permanent resident (PR) card",
+        "supportingSources": [
+          {
+            "url": "https://consulate-almaty.mfa.lt/en/travel-and-residence/general-information/visas/76",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "verificationPath": "Lithuanian Consulate General in Almaty > Visas > Schengen visa > Airport transit visa (A)",
+            "exactQuote": "international transit areas of one or more airports"
+          }
+        ]
+      }
+    },
+    {
+      "country": "SI",
+      "countryName": "Slovenia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. A traveler who would otherwise need a Type A airport transit visa for Slovenia is exempt when holding a valid Canadian permanent resident card that guarantees unconditional readmission to Canada. This does not authorize entry into the Schengen area.",
+      "stayDeadline": "Only for the connection within the airport's international transit area. No landside stay.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm with the carrier that the entire transfer between non-Schengen flights can be made airside at the same airport. If passport control is needed to collect baggage, change airports or board an intra-Schengen flight, separate entry rules apply. Carry the documents required for the onward journey.",
+      "notes": "The qualifying document here is the Canadian PR card. This entry does not cover a visitor visa or proof of a pending residence application.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009, consolidated 28 June 2024 > Article 2(5) and Article 3(5)(b) > Annex V > CANADA",
+        "exactQuote": "permanent resident (PR) card",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.si/en/representations/embassy-ankara/visa-information/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "verificationPath": "GOV.SI > Embassy in Ankara > Visa information > Type A visa",
+            "exactQuote": "in transit and not entering the Schengen Area"
+          }
+        ]
+      }
     }
   ]
 }

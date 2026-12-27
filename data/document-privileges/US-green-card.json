@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 35,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,11 +1289,104 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "BG",
+      "countryName": "Bulgaria",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. A traveler who would otherwise need a Type A airport transit visa for Bulgaria is exempt when holding a valid US Permanent Resident Card (Form I-551) that guarantees unconditional readmission to the United States. This does not authorize entry into the Schengen area.",
+      "stayDeadline": "Only for the connection within the airport's international transit area. No landside stay.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm with the carrier that the entire transfer between non-Schengen flights can be made airside at the same airport. If passport control is needed to collect baggage, change airports or board an intra-Schengen flight, separate entry rules apply. Carry the documents required for the onward journey.",
+      "notes": "This entry covers Form I-551 only. Annex V also recognizes a valid card without an expiry date. Do not rely on this entry for an expired card or a pending application.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009, consolidated 28 June 2024 > Article 2(5) and Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551",
+        "supportingSources": [
+          {
+            "url": "https://www.mfa.bg/upload/714/VISA_A_en.pdf",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "verificationPath": "Bulgarian Ministry of Foreign Affairs > Visa for Bulgaria > Visa A (for airport transit) > more information, page 1",
+            "exactQuote": "not entitled to leave the transit room"
+          }
+        ]
+      }
+    },
+    {
+      "country": "LT",
+      "countryName": "Lithuania",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. A traveler who would otherwise need a Type A airport transit visa for Lithuania is exempt when holding a valid US Permanent Resident Card (Form I-551) that guarantees unconditional readmission to the United States. This does not authorize entry into the Schengen area.",
+      "stayDeadline": "Only for the connection within the airport's international transit area. No landside stay.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm with the carrier that the entire transfer between non-Schengen flights can be made airside at the same airport. If passport control is needed to collect baggage, change airports or board an intra-Schengen flight, separate entry rules apply. Carry the documents required for the onward journey.",
+      "notes": "This entry covers Form I-551 only. Annex V also recognizes a valid card without an expiry date. Do not rely on this entry for an expired card or a pending application.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009, consolidated 28 June 2024 > Article 2(5) and Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551",
+        "supportingSources": [
+          {
+            "url": "https://consulate-almaty.mfa.lt/en/travel-and-residence/general-information/visas/76",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "verificationPath": "Lithuanian Consulate General in Almaty > Visas > Schengen visa > Airport transit visa (A)",
+            "exactQuote": "international transit areas of one or more airports"
+          }
+        ]
+      }
+    },
+    {
+      "country": "SI",
+      "countryName": "Slovenia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit only. A traveler who would otherwise need a Type A airport transit visa for Slovenia is exempt when holding a valid US Permanent Resident Card (Form I-551) that guarantees unconditional readmission to the United States. This does not authorize entry into the Schengen area.",
+      "stayDeadline": "Only for the connection within the airport's international transit area. No landside stay.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm with the carrier that the entire transfer between non-Schengen flights can be made airside at the same airport. If passport control is needed to collect baggage, change airports or board an intra-Schengen flight, separate entry rules apply. Carry the documents required for the onward journey.",
+      "notes": "This entry covers Form I-551 only. Annex V also recognizes a valid card without an expiry date. Do not rely on this entry for an expired card or a pending application.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/AUTO/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "EUR-Lex > Regulation (EC) No 810/2009, consolidated 28 June 2024 > Article 2(5) and Article 3(5)(b) > Annex V > UNITED STATES OF AMERICA",
+        "exactQuote": "valid, unexpired Form I-551",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.si/en/representations/embassy-ankara/visa-information/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "verificationPath": "GOV.SI > Embassy in Ankara > Visa information > Type A visa",
+            "exactQuote": "in transit and not entering the Schengen Area"
+          }
+        ]
+      }
     }
   ],
   "coverage": {
     "visitDestinationCount": 23,
     "territoryDestinationCount": 5,
-    "transitOnlyDestinationCount": 4
+    "transitOnlyDestinationCount": 7
   }
 }
