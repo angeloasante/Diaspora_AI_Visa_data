@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 18,
   "unlocks": [
     {
       "country": "KR",
@@ -332,6 +332,120 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for Canada, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from Canada. On a reasonable journey from Canada, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "BE",
+      "countryName": "Belgium",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "For travellers who would otherwise need an airport transit visa in Belgium, a Canadian visa valid on the transit date exempts a single airside connection from outside Schengen to Canada or another non-Schengen destination. A Canadian eTA alone does not establish this exemption.",
+      "stayDeadline": "Remain in the same airport's international transit zone until the onward flight. No visitor stay is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://dofi.ibz.be/sites/default/files/2024-06/Exemptions%20to%20the%20airport%20transit%20visa%20requirement%20Visa%20type%20A.pdf#page=1",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-27",
+        "verificationPath": "Belgian Immigration Office > Exemptions from the airport transit visa requirement (type A) > item 3, second bullet",
+        "exactQuote": "issued by Canada, the United States or Japan",
+        "supportingUrl": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en#page=16"
+      },
+      "additionalRequirements": "Carry valid onward travel documents and confirm that no passport control is needed, including to collect baggage. Check entry rules separately if you must go landside.",
+      "notes": "Belgium lists qualifying visas separately from residence permits. This covers travel to Canada or another non-Schengen country with a valid Canadian visa."
+    },
+    {
+      "country": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "For travellers who would otherwise need an airport transit visa in Germany, a Canadian visa valid on the transit date exempts a single airside connection from outside Schengen to Canada or another non-Schengen destination. A Canadian eTA alone does not establish this exemption.",
+      "stayDeadline": "Remain in the same airport's international transit zone until the onward flight. No visitor stay is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en#page=16",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-27",
+        "verificationPath": "European Commission > Visa Code Handbook I > section 3.3.1(b) > Frankfurt example on the next page",
+        "exactQuote": "A Nigerian national holding a valid Canadian visa"
+      },
+      "additionalRequirements": "Carry valid onward travel documents and confirm that no passport control is needed, including to collect baggage. Check entry rules separately if you must go landside.",
+      "notes": "The Commission gives the example of Lagos to Bogotá via Frankfurt. Confirm that the airport, terminals and operating hours allow the airside connection."
+    },
+    {
+      "country": "ES",
+      "countryName": "Spain",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "For travellers who would otherwise need an airport transit visa in Spain, a Canadian visa valid on the transit date exempts a single airside connection from outside Schengen to Canada or another non-Schengen destination. A Canadian eTA alone does not establish this exemption.",
+      "stayDeadline": "Remain in the same airport's international transit zone until the onward flight. No visitor stay is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://exteriores.gob.es/Consulados/toronto/en/ServiciosConsulares/Paginas/Consular/Visado-de-transito-aeroportuario.aspx",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-27",
+        "verificationPath": "Spanish Consulate in Toronto > Airport transit visas > exemptions immediately below the nationality lists",
+        "exactQuote": "or by Andorra, Canada, the United States of America, Japan, or San Marino",
+        "supportingUrl": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en#page=16"
+      },
+      "additionalRequirements": "Carry valid onward travel documents and confirm that no passport control is needed, including to collect baggage. Check entry rules separately if you must go landside.",
+      "notes": "A terminal change requiring border control falls outside the exemption. Check the actual connection with the airline."
+    },
+    {
+      "country": "FR",
+      "countryName": "France",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "For travellers who would otherwise need an airport transit visa in France, a Canadian visa valid on the transit date exempts a single airside connection from outside Schengen to Canada or another non-Schengen destination. A Canadian eTA alone does not establish this exemption.",
+      "stayDeadline": "Remain in the same airport's international transit zone until the onward flight. No visitor stay is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.france-visas.gouv.fr/en/visa-de-transit-aeroportuaire",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-27",
+        "verificationPath": "France-Visas > Airport Transit > section 1, metropolitan France > exemptions for valid visas",
+        "exactQuote": "the European Economic Area, Canada, the United States or Japan",
+        "supportingUrl": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en#page=16"
+      },
+      "additionalRequirements": "Carry valid onward travel documents and confirm that no passport control is needed, including to collect baggage. Check entry rules separately if you must go landside.",
+      "notes": "This entry covers metropolitan France. An airport change or overnight closure requiring entry into Schengen falls outside this exemption."
+    },
+    {
+      "country": "IT",
+      "countryName": "Italy",
+      "region": "europe",
+      "accessType": "transit_only",
+      "conditions": "For travellers who would otherwise need an airport transit visa in Italy, a Canadian visa valid on the transit date exempts a single airside connection from outside Schengen to Canada or another non-Schengen destination. A Canadian eTA alone does not establish this exemption.",
+      "stayDeadline": "Remain in the same airport's international transit zone until the onward flight. No visitor stay is granted.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "transitOnly": true,
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.esteri.it/en/servizi-opportunita/ingressosoggiornoinitalia/visto_ingresso/paesi_soggetti_visto_transito_aeroportuale/",
+        "governmentDomain": true,
+        "confidence": "verified",
+        "accessedDate": "2026-12-27",
+        "verificationPath": "Italian Ministry of Foreign Affairs > Countries whose nationals are subject to the requirement of an airport transit visa > visa exemption bullet",
+        "exactQuote": "or for Canada, Japan or the United States of America",
+        "supportingUrl": "https://home-affairs.ec.europa.eu/document/download/1d79f44d-49ba-4847-951e-129f924b1051_en#page=16"
+      },
+      "additionalRequirements": "Carry valid onward travel documents and confirm that no passport control is needed, including to collect baggage. Check entry rules separately if you must go landside.",
+      "notes": "The Italian ministry covers travel to the visa issuer or another third country. A connecting flight within Schengen would require entry."
     }
   ]
 }
