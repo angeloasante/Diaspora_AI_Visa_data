@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,10 +1289,33 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "GY",
+      "countryName": "Guyana",
+      "region": "south_america",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "GT"
+      ],
+      "conditions": "Only Guatemalan nationals visiting Guyana with an ordinary Guatemalan passport and a valid U.S. Permanent Resident Card (Green Card) qualify under this entry. The exemption covers up to 90 days.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://minfor.gov.gy/visa-information",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "pageSection": "Entry into Guyana, Central America, item 28 (Guatemala)",
+        "verificationPath": "Guyana Ministry of Foreign Affairs and International Cooperation > Visa Information > first list (inbound) > Central America > Guatemala",
+        "exactQuote": "US Permanent Resident Card"
+      },
+      "lastUpdated": "2026-12-27"
     }
   ],
   "coverage": {
-    "visitDestinationCount": 23,
+    "visitDestinationCount": 24,
     "territoryDestinationCount": 5,
     "transitOnlyDestinationCount": 4
   }

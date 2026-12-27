@@ -10,7 +10,7 @@
     "description": "A valid Schengen visa can unlock visa-free entry or simplified entry procedures in certain non-Schengen destinations, subject to each destination's conditions"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 22,
+  "totalUnlocked": 23,
   "unlocks": [
     {
       "country": "CW",
@@ -487,6 +487,29 @@
       },
       "additionalRequirements": "Arrive and depart by air, stay airside, and hold the documents required at the onward destination. Airside transit to Ireland or elsewhere in the Common Travel Area is unavailable.",
       "notes": "This limited route is for ADS group tourism visas. A general short-stay Schengen visa is insufficient for this exemption."
+    },
+    {
+      "country": "GY",
+      "countryName": "Guyana",
+      "region": "south_america",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "GT"
+      ],
+      "conditions": "Only Guatemalan nationals visiting Guyana with an ordinary Guatemalan passport and a valid Schengen visa qualify under this entry. The exemption covers up to 90 days.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://minfor.gov.gy/visa-information",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "pageSection": "Entry into Guyana, Central America, item 28 (Guatemala)",
+        "verificationPath": "Guyana Ministry of Foreign Affairs and International Cooperation > Visa Information > first list (inbound) > Central America > Guatemala",
+        "exactQuote": "a valid US/Canadian/Schengen Visa"
+      },
+      "lastUpdated": "2026-12-27"
     }
   ]
 }

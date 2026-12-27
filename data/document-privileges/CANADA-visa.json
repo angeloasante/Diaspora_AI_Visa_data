@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 14,
   "unlocks": [
     {
       "country": "KR",
@@ -332,6 +332,29 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for Canada, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from Canada. On a reasonable journey from Canada, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "GY",
+      "countryName": "Guyana",
+      "region": "south_america",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "GT"
+      ],
+      "conditions": "Only Guatemalan nationals visiting Guyana with an ordinary Guatemalan passport and a valid Canadian visa qualify under this entry. The exemption covers up to 90 days.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://minfor.gov.gy/visa-information",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "pageSection": "Entry into Guyana, Central America, item 28 (Guatemala)",
+        "verificationPath": "Guyana Ministry of Foreign Affairs and International Cooperation > Visa Information > first list (inbound) > Central America > Guatemala",
+        "exactQuote": "a valid US/Canadian/Schengen Visa"
+      },
+      "lastUpdated": "2026-12-27"
     }
   ]
 }
