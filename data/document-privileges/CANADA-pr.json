@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -270,6 +270,36 @@
         "exactQuote": "such persons may be allowed to remain for up to three months."
       },
       "notes": "An immigration officer decides whether to admit the visitor and may grant a stay of up to three months."
+    },
+    {
+      "country": "NC",
+      "countryName": "New Caledonia",
+      "region": "oceania",
+      "destinationType": "territory",
+      "accessType": "visa_free",
+      "conditions": "A cruise passenger with a valid Canadian PR card permitting readmission to Canada may go ashore in New Caledonia without a visa for the port call only.",
+      "stayDeadline": "Leave by the end of the ship's port call, within the overall short-stay limit of 90 days in 180.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Present the residence card at border control. Bring a passport issued less than 10 years ago with at least two blank pages and at least three months of validity beyond planned departure. Carry evidence of the cruise itinerary, sufficient funds and return travel.",
+      "notes": "A visitor visa from the card issuer cannot replace the residence card under this rule. Air arrivals and stays beyond the ship's departure require a separate eligibility check.",
+      "source": {
+        "url": "https://www.nouvelle-caledonie.gouv.fr/Demarches/Accueil-des-etrangers/Conditions-d-entree-des-etrangers-en-Nouvelle-Caledonie/Documents-necessaires-pour-un-court-sejour-inferieur-ou-egal-a-3-mois/Vous-etes-ressortissant-d-un-pays-qui-ne-fait-pas-partie-de-l-Union-europeenne",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "verificationPath": "New Caledonia High Commission > Démarches > Accueil des étrangers > Entry conditions > Short stays > Non-EU nationals > Cruise passengers",
+        "exactQuote": "du Canada, du Japon ou des Etats-Unis d’Amérique"
+      },
+      "legalSource": {
+        "url": "https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000051759426",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "confidence": "verified",
+        "verificationPath": "Légifrance > Order of 22 July 2011 on entry to New Caledonia > Annex II > 2(e) > Second indent",
+        "exactQuote": "autorisant la réadmission dans ces Etats"
+      },
+      "lastUpdated": "2026-12-27"
     },
     {
       "country": "MA",
