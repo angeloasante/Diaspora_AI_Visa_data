@@ -4279,7 +4279,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -4287,7 +4287,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary Vietnamese passport holders need a visa before travelling to Japan for tourism. For Vietnamese nationals residing in Viet Nam, the single-entry tourist eVISA covers a 15-day stay on a package tour organised by a designated travel agency. Apply through an accredited agency. Independent travellers residing in Viet Nam should follow the regular tourist visa procedure."
       },
       "documents": {
         "passport": {
@@ -4312,11 +4312,37 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-27",
+        "source": "Ministry of Foreign Affairs of Japan and Embassy of Japan in Viet Nam"
       },
-      "lastUpdated": "2026-01-19T04:09:45.421646"
+      "lastUpdated": "2026-12-27",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-27",
+        "pageSection": "JAPAN eVISA eligibility for Viet Nam and period of stay",
+        "verificationPath": "JAPAN eVISA > accredited agencies > (3) Viet Nam > single-entry tourism visa duration note",
+        "exactQuote": "Nationals of Viet Nam, who reside in Viet Nam and participate in a packaged tour organized by designated travel agencies",
+        "confidence": "verified",
+        "notes": "Verification covers the visa requirement and the package-tour eVISA conditions. The 15-day duration does not describe all tourist visas. Passport and transit fields are outside this correction.",
+        "supportingSources": [
+          {
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Exemption of Visa (Short-Term Stay) > Asia",
+            "notes": "Viet Nam is not listed for ordinary passport holders."
+          },
+          {
+            "url": "https://www.vn.emb-japan.go.jp/itpr_ja/11_000001_01782.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-27",
+            "pageSection": "Thông báo về việc cấp thị thực điện tử > Loại thị thực áp dụng",
+            "exactQuote": "Thị thực lưu trú ngắn hạn nhập cảnh 01 lần với mục đích du lịch trong vòng 15 ngày"
+          }
+        ]
+      }
     },
     {
       "to": {
