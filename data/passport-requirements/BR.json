@@ -2943,7 +2943,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": true,
-        "notes": "An ordinary Brazilian passport holder travelling for tourism normally needs an ETA before travel, unless exempt. The ETA is a travel authorisation rather than an eVisa; admission remains subject to border checks. It permits repeat journeys while valid, with tourist visits limited to six calendar months. Existing document and transit requirements are outside this verification."
+        "notes": "An ordinary Brazilian passport holder travelling for tourism normally needs an ETA before travel, unless exempt. The ETA is a travel authorisation rather than an eVisa; admission remains subject to border checks. It permits repeat journeys while valid, with tourist visits limited to six calendar months. Existing document and transit requirements are outside this verification.",
+        "cost": {
+          "amount": 20,
+          "currency": "GBP"
+        },
+        "processingDays": "Usually within a day by email, but allow up to 3 working days",
+        "applicationUrl": "https://www.gov.uk/eta/apply"
       },
       "documents": {
         "passport": {
@@ -2972,11 +2978,11 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-11-04",
+      "lastUpdated": "2026-12-27",
       "source": {
         "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
         "governmentDomain": true,
-        "accessedDate": "2026-11-04",
+        "accessedDate": "2026-12-27",
         "pageSection": "Who can apply now",
         "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Brazil",
         "exactQuote": "Brazil",
@@ -2986,16 +2992,20 @@
           {
             "url": "https://www.gov.uk/eta/apply",
             "governmentDomain": true,
-            "accessedDate": "2026-11-04",
-            "pageSection": "How long it lasts",
-            "notes": "An ETA permits repeated travel during its validity; it expires after two years or with the passport, if earlier."
+            "accessedDate": "2026-12-27",
+            "pageSection": "After you apply and How long it lasts",
+            "notes": "An ETA permits repeated travel during its validity; it expires after two years or with the passport, if earlier.",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Apply for an ETA > After you apply",
+            "exactQuote": "it can take up to 3 working days."
           },
           {
             "url": "https://www.gov.uk/eta",
             "governmentDomain": true,
-            "accessedDate": "2026-11-04",
+            "accessedDate": "2026-12-27",
             "pageSection": "Overview; Who needs an ETA",
-            "notes": "Tourism for up to six months; permission does not assure border admission."
+            "notes": "Tourism for up to six months; permission does not assure border admission.",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Overview",
+            "exactQuote": "An ETA (electronic travel authorisation) costs £20."
           },
           {
             "url": "https://www.gov.uk/eta/when-not-need-eta",
