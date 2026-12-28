@@ -594,11 +594,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Barbados visa-free for up to 180 days. Ensure your passport is valid for at least 6 months."
+        "notes": "United Kingdom citizens can visit Barbados visa-free for up to 180 days. The passport must cover the planned stay."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -611,7 +611,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A full British citizen passport must cover the entire planned stay. No additional validity period is specified."
       },
       "transit": {
         "visaRequired": null,
@@ -623,7 +623,16 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/barbados/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "pageSection": "Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Barbados > Entry requirements > Passport validity requirements",
+        "exactQuote": "Your passport must be valid for the planned length of your stay.",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
