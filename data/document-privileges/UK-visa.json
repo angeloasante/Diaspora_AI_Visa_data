@@ -14,7 +14,7 @@
     "description": "Valid UK visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 41,
+  "totalUnlocked": 42,
   "unlocks": [
     {
       "country": "AL",
@@ -753,6 +753,45 @@
       },
       "notes": "The 14-day stay cannot be extended or converted to a residence visa. Other nationalities and family-member exceptions are outside this entry.",
       "lastUpdated": "2026-12-07"
+    },
+    {
+      "country": "EG",
+      "countryName": "Egypt",
+      "region": "africa",
+      "accessType": "visa_on_arrival",
+      "eligibleNationalities": [
+        "MA"
+      ],
+      "conditions": "Moroccan citizens travelling for tourism may obtain a visa on arrival at Egyptian airports if their passport contains a valid, multiple-entry UK visa that they have already used.",
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://cs.mfa.gov.eg/en/MOR/faq?page=2",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "authority": "Embassy of Egypt in Rabat",
+        "verificationPath": "Embassy of Egypt in Rabat > FAQ > Page 2 > Entry Visa for Moroccan Citizens Holding a Schengen, US, or Other Specified Country Visa > Introduction and point 1",
+        "exactQuote": "This category covers holders of a valid visa for the Schengen area, Australia, New Zealand, Canada, the United States of America, Japan, or the United Kingdom. 1. Citizens holding a valid and previously used visa for those countries may obtain a visa on arrival at Egyptian airports."
+      },
+      "conditionsSource": {
+        "url": "https://moi.gov.eg/passports/foreigners/Regulationsforobtaining",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "authority": "Egyptian Ministry of Interior, General Administration of Passports, Immigration and Nationality",
+        "verificationPath": "Passports > Foreigners > التسهيلات المتاحة فيما يتعلق بتأشيرات الدخول > Paragraph listing visas for Australia through the Schengen area",
+        "exactQuote": "بشرط أن تكون تلك التأشيرات سارية وسبق إستخدامها ومتعددة"
+      },
+      "passportSource": {
+        "url": "https://egyptconsulate.co.uk/visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "authority": "Consulate General of Egypt in London",
+        "verificationPath": "Consular Services > Visas > Reminder to all travellers obtaining a visa on arrival",
+        "exactQuote": "passports must be valid for at least six (6) months beyond their intended departure date from Egypt."
+      },
+      "notes": "The passport must remain valid for at least six months beyond the planned departure from Egypt. With an unused visa, the Rabat embassy offers an advance application instead. The airport guidance does not specify the permitted length of stay.",
+      "lastUpdated": "2026-12-28"
     },
     {
       "country": "MA",
