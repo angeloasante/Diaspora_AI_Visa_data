@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1289,10 +1289,68 @@
       },
       "additionalRequirements": "Bring a valid passport, confirmed onward flight, visa for the third country where applicable, and sufficient funds. The Ministry's transit requirements also list a sponsor such as an airline or travel agent and a BND 5 fee payable in local currency.",
       "notes": "The maximum is 72 hours from the visa grant. The visa is issued only at Brunei International Airport and cannot be extended."
+    },
+    {
+      "country": "AR",
+      "countryName": "Argentina",
+      "region": "south_america",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "CN",
+        "IN",
+        "DO"
+      ],
+      "conditions": "Tourism with a valid US Permanent Resident Card and an ordinary passport. The limit is 30 days for citizens of the People’s Republic of China and 90 days for citizens of India or the Dominican Republic.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "nationalityRules": [
+        {
+          "nationality": "CN",
+          "maxStayDays": 30
+        },
+        {
+          "nationality": "IN",
+          "maxStayDays": 90
+        },
+        {
+          "nationality": "DO",
+          "maxStayDays": 90
+        }
+      ],
+      "additionalRequirements": "For Indian travelers, the Argentine embassy cautions that officials may require at least 90 days of remaining card validity on entry.",
+      "notes": "Apply the nationality-specific limit. The 90-day figure is the upper bound across these three groups. This entry covers tourism only. It does not evaluate US visa holders or other purposes of travel.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://catla.cancilleria.gob.ar/es/node/83693",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "verificationPath": "Consulado General en Atlanta > Admisión de Green Cards > separate paragraphs for China, India and the Dominican Republic",
+        "exactQuote": "la tarjeta de residencia permanente vigente (green card), no requieren visa para visitas por turismo de hasta 90 días",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://cshan.cancilleria.gob.ar/en/node/87364",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Consulate General in Shanghai > Visa exemption for Chinese citizens > ordinary passport and permanent residence",
+          "exactQuote": "a maximum period of 30 (thirty) days",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://eindi.cancilleria.gob.ar/en/01-tourist-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Embassy in India > Tourist visa > New exemption for Indian nationals > validity caveat",
+          "exactQuote": "with a maximum stay of 90 days",
+          "confidence": "verified"
+        }
+      ]
     }
   ],
   "coverage": {
-    "visitDestinationCount": 23,
+    "visitDestinationCount": 24,
     "territoryDestinationCount": 5,
     "transitOnlyDestinationCount": 4
   }
