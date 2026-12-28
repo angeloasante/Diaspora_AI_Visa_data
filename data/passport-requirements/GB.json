@@ -1719,10 +1719,10 @@
         "type": "Visa-free entry",
         "freeDays": 30,
         "maxStay": 30,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Until 31 December 2026, British citizens can enter China visa-free for up to 30 days for business, tourism, family/friend visits or transit. For work, long-term stays, journalism, or study, a visa must be obtained in advance from a Chinese Embassy/Visa Centre. Visa-free transit options available for up to 10 days depending on travel plans."
+        "notes": "Through 31 December 2028, holders of ordinary passports showing British citizen nationality (including qualifying Crown Dependency passports) can visit mainland China without a visa for tourism, business, visiting family or friends, exchanges or transit. The 30 calendar days start the day after entry. Temporary and emergency travel documents do not qualify. Obtain the appropriate visa in advance for longer stays, work, study or journalism."
       },
       "documents": {
         "passport": {
@@ -1748,10 +1748,36 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-28",
+        "source": "UK Foreign, Commonwealth & Development Office and Embassy of China in the UK"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/china/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "pageSection": "Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > China > Entry requirements > Visa requirements",
+        "exactQuote": "Until 31 December 2028, you can enter China visa free",
+        "confidence": "verified",
+        "notes": "Covers the ordinary British citizen short-stay waiver for mainland China. The policy end date is distinct from the length of each visit. It does not cover emergency travel documents.",
+        "supportingSources": [
+          {
+            "url": "https://gb.china-embassy.gov.cn/eng/visa/qzxz/202612/t20261207_12074556.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Notice Regarding the Extension of Unilateral Visa-Free Policy, opening paragraph and list of countries",
+            "notes": "The Chinese Embassy in London includes the UK in the extension and lists the eligible purposes, including exchanges."
+          },
+          {
+            "url": "https://gb.china-embassy.gov.cn/eng/visa/qzxz/202612/t20261207_12074557.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "FAQs on Visa-free Entry into China, questions on passport type, eligible purposes and calculating the 30-day stay",
+            "notes": "The day after entry counts as day one. The allowance is per qualifying visit. Temporary and emergency documents do not qualify."
+          }
+        ]
+      }
     },
     {
       "to": {
