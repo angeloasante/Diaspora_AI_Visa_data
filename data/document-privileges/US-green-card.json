@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -453,6 +453,45 @@
       },
       "notes": "Paid, single-entry tourism/business eVisa, valid for up to 180 days from issue, with a stay of up to 30 days. Residence renewal receipts, special certificates and work permits are excluded from accepted Category B evidence. Holders of several eVisas must leave after each permitted stay before beginning a new one. This eVisa route permits tourism/business visits and excludes an application for Moroccan residency.",
       "lastUpdated": "2026-10-20"
+    },
+    {
+      "country": "JP",
+      "countryName": "Japan",
+      "region": "asia",
+      "accessType": "evisa",
+      "conditions": "Residents of the United States who need a Japanese short-stay visa and hold an ordinary passport can apply online for single-entry tourism. A valid US Green Card can document residence status. The card alone gives no visa exemption.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "additionalRequirements": "Follow the checklist of the Japanese mission for your current address. Detroit asks for evidence of that address separately from the Green Card. Obtain the eVISA before flying and display the live visa issuance notice at the airport. A screenshot, PDF or printout is insufficient.",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "verificationPath": "Japan MOFA > The JAPAN eVISA system > Eligibility, item 1 and notes > Types of visa applicable",
+        "exactQuote": "up to 90 days",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.detroit.us.emb-japan.go.jp/itpr_ja/11_000001_00332.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Consulate-General of Japan in Detroit > Short term stay (eVisa) requirements > Proof of your U.S. immigration status, item a > Proof of current address",
+          "exactQuote": "Valid U.S. Permanent Resident Card (Green card)",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://www.us.emb-japan.go.jp/itpr_en/visa-faq.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Embassy of Japan in the United States > Frequently Asked Questions > I have a U.S. green card",
+          "exactQuote": "based on your nationality",
+          "confidence": "verified"
+        }
+      ],
+      "notes": "This record covers air travel for tourism only. The 90 days are a ceiling. The stay actually authorized may be shorter. Other purposes and sea itineraries require a separate check with the local mission.",
+      "lastUpdated": "2026-12-28"
     },
     {
       "country": "PH",
@@ -1292,7 +1331,7 @@
     }
   ],
   "coverage": {
-    "visitDestinationCount": 23,
+    "visitDestinationCount": 24,
     "territoryDestinationCount": 5,
     "transitOnlyDestinationCount": 4
   }
