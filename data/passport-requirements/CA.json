@@ -6546,14 +6546,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
-        "type": null,
+        "policy": "voa",
+        "type": "Tourist visa (multiple entry)",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": true,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Canadian tourists need a visa. Arrival issuance is available at Tribhuvan International Airport and certain border crossings. Nepal lists multiple-entry tourist visas for 15, 30 or 90 days with standard initial fees of USD 30, 50 or 125 respectively. The 90-day limit is for initial issuance. Extensions and any re-entry charges are separate."
       },
       "documents": {
         "passport": {
@@ -6582,7 +6582,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:01.085748"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/nepal",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Visas and tourist visa application locations",
+        "verificationPath": "Government of Canada > Travel advice and advisories > Nepal > Entry and exit requirements > Visas",
+        "exactQuote": "You can purchase a tourist visa, valid for up to 90 days",
+        "notes": "Ordinary Canadian adult passport holders travelling for tourism. The published fees are for initial issuance only. Special rates, extension fees and re-entry charges are outside this correction.",
+        "supportingSources": [
+          {
+            "url": "https://immigration.gov.np/eta-visa-nepal",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Tourist Visa - Fees & Durations table, 15-, 30- and 90-day tiers",
+            "verificationPath": "Nepal Department of Immigration > ETA Visa Nepal > Tourist Visa - Fees & Durations",
+            "exactQuote": "90 Day Multiple Entry"
+          }
+        ]
+      }
     },
     {
       "to": {
