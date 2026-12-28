@@ -16,7 +16,7 @@
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 28,
+  "totalUnlocked": 29,
   "unlocks": [
     {
       "country": "KR",
@@ -162,6 +162,49 @@
         }
       ],
       "lastUpdated": "2026-11-27"
+    },
+    {
+      "country": "KG",
+      "countryName": "Kyrgyzstan",
+      "region": "asia",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "CN",
+        "IN"
+      ],
+      "conditions": "Chinese and Indian citizens only. Fly into Manas International Airport with a valid US visa for a term of more than three years in the current valid passport. Indian citizens must hold a multiple-entry visa.",
+      "maxStayDays": 7,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Wait until 21 days have elapsed from departure from Kyrgyzstan before re-entering under this rule. A residence card, a visa in an expired passport or a land crossing cannot qualify under this route.",
+      "source": {
+        "url": "https://www.gov.kg/ru/npa/s/4495",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "verificationPath": "Kyrgyz Cabinet Decision 541 of 10 October 2023 > annex > Chapter 2 > long-term visa paragraph following the Manas voucher provision",
+        "exactQuote": "на срок более 3 года",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://kg.china-embassy.gov.cn/lsqws/lsfw/202406/t20240614_11436438.htm",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Chinese Embassy in Kyrgyzstan > 14 June 2024 reminder > paragraphs 1 and 2 on Manas, re-entry, residence cards and passport validity",
+          "exactQuote": "陆路口岸不适用",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://indembbishkek.gov.in/page.php?pageid=116",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Embassy of India in Bishkek > Visa-Free Facility > opening paragraph and conditions i, ii and iii",
+          "exactQuote": "long-term multiple-entry visas",
+          "confidence": "verified"
+        }
+      ],
+      "notes": "The Cabinet text uses a strict threshold. The consular notices use a three-year minimum. This record excludes visas for exactly three years. Confirm borderline cases and questions about remaining validity with the Kyrgyz authorities before travel. The separate travel voucher provision is outside this entry.",
+      "lastUpdated": "2026-12-28"
     },
     {
       "country": "PA",
