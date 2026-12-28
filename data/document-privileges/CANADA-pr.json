@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -293,6 +293,45 @@
       },
       "additionalRequirements": "At border checks, residence evidence, a return ticket, proof of means and hospital/repatriation insurance may be requested. Applicants under 18 must enter with a parent or legal representative.",
       "notes": "This is conditional eVisa eligibility, not visa-free entry or a visa on arrival. The approved eVisa allows a single entry, up to 30 days of stay and at most 180 days of validity from issue. Approval and admission are not guaranteed. Tourism/business only, not Moroccan residence; successive eVisas cannot extend one uninterrupted stay."
+    },
+    {
+      "country": "JP",
+      "countryName": "Japan",
+      "region": "asia",
+      "accessType": "evisa",
+      "conditions": "Residents of Canada who need a Japanese short-stay visa and hold an ordinary passport can apply online for single-entry tourism. A valid Canadian permanent resident card can document residence status. The card alone gives no visa exemption.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "additionalRequirements": "Follow the checklist of the Japanese mission for your current address. Vancouver asks for both sides of the card. Toronto requires validity through return to Canada and separate local residence evidence. Obtain the eVISA before flying and display the live visa issuance notice at the airport. A screenshot, PDF or printout is insufficient.",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "verificationPath": "Japan MOFA > The JAPAN eVISA system > Eligibility, item 1 and notes > Types of visa applicable",
+        "exactQuote": "up to 90 days",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.vancouver.ca.emb-japan.go.jp/itpr_en/visa_page_en_00003.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Consulate-General of Japan in Vancouver > eVisa required documents > 3. Residential permits in Canada",
+          "exactQuote": "PR Card (front and back)",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://www.toronto.ca.emb-japan.go.jp/itpr_en/11_000001_00775.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Consulate-General of Japan in Toronto > Online Visa Application > Typical Documents > permit or PR card and proof of residency",
+          "exactQuote": "valid until the date you return to Canada",
+          "confidence": "verified"
+        }
+      ],
+      "notes": "This record covers air travel for tourism only. The 90 days are a ceiling. The stay actually authorized may be shorter. Other purposes and sea itineraries require a separate check with the local mission.",
+      "lastUpdated": "2026-12-28"
     },
     {
       "country": "PH",
