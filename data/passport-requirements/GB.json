@@ -1294,16 +1294,16 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 30,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens enjoy visa-free access to Belize. Check passport validity requirements before travel."
+        "notes": "For full British citizen passports, the initial visa-free visit is 30 days. Additional 30-day periods require a paid extension through immigration."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -1316,7 +1316,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Passport validity must strictly exceed three months from arrival. Some airlines may require more than six months from arrival."
       },
       "transit": {
         "visaRequired": null,
@@ -1328,7 +1328,25 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/belize/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "pageSection": "Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Belize > Entry requirements > Visa requirements",
+        "exactQuote": "You can visit Belize without a visa for 30 days.",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/foreign-travel-advice/belize/entry-requirements",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Passport validity requirements",
+            "exactQuote": "more than 3 months after the date you arrive."
+          }
+        ]
+      }
     },
     {
       "to": {
