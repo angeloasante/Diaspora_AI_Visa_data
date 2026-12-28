@@ -2942,13 +2942,24 @@
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "For an ordinary Chilean passport holder visiting for tourism, an ETA is normally required unless an exemption applies. An ETA is permission to travel, not an eVisa, and does not guarantee admission. Visits are permitted for up to six calendar months; other purposes may require a visa. Scope: ETA classification only; existing document and transit fields have not been verified."
+        "multipleEntry": true,
+        "notes": "An ordinary Chilean passport holder normally needs an ETA for a tourist visit unless exempt. An ETA permits repeat journeys while valid. It does not guarantee entry. Each tourist visit is normally limited to six months."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "Keep the passport valid throughout the UK visit. Zero months means no additional fixed period beyond the visit.",
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor#check-you-meet-the-eligibility-requirements",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Check you meet the eligibility requirements",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Check you meet the eligibility requirements",
+            "exactQuote": "You must have a passport or travel document to enter the UK. It should be valid for the whole of your stay."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2972,16 +2983,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-10-24",
+      "lastUpdated": "2026-12-28",
       "source": {
         "url": "https://www.gov.uk/guidance/check-when-you-can-get-an-electronic-travel-authorisation-eta",
         "governmentDomain": true,
-        "accessedDate": "2026-10-24",
+        "accessedDate": "2026-12-28",
         "pageSection": "Who can apply now",
         "verificationPath": "GOV.UK > Check if you can get an electronic travel authorisation (ETA) > Who can apply now > Chile",
         "exactQuote": "Chile",
         "confidence": "verified",
-        "notes": "Verifies ETA nationality eligibility/classification only. See https://www.gov.uk/eta for tourism, exceptions and the absence of an admission guarantee. No document or transit field is verified by this source record."
+        "notes": "This check covers ETA eligibility, repeat travel and passport validity for ordinary tourist visits only. Blank pages, transit and other requirements have not been verified.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/eta/apply#how-long-it-lasts",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "How long it lasts",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Apply for an ETA > How long it lasts",
+            "exactQuote": "An ETA lasts for 2 years or until your passport expires, whichever is sooner. You can travel to the UK as many times as you want while you have an ETA."
+          },
+          {
+            "url": "https://www.gov.uk/eta",
+            "governmentDomain": true,
+            "pageSection": "Overview",
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "verificationPath": "GOV.UK > Get an electronic travel authorisation (ETA) to visit the UK > Overview",
+            "exactQuote": "An ETA does not guarantee entry to the UK, Jersey, Guernsey or the Isle of Man.",
+            "notes": "The overview covers visits of up to six months for tourism and explains that entry is not guaranteed."
+          }
+        ]
       }
     },
     {
