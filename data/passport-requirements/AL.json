@@ -1766,7 +1766,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Travelers with a valid ordinary Albanian passport can visit mainland China without a visa for up to 90 days in any 180-day period. Count all visits in that period. Apply for a visa before entry for a longer stay, work, study, residence, media activity or any activity requiring prior approval."
       },
       "documents": {
         "passport": {
@@ -1786,16 +1786,42 @@
         "notes": null
       },
       "transit": {
-        "visaRequired": null,
-        "notes": null
+        "visaRequired": false,
+        "notes": "The same waiver covers transit through ports open to international travelers. The 90-day total in 180 days and normal border formalities still apply."
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-28",
+        "source": "Albanian Official Gazette and the Albanian and Chinese embassies"
       },
-      "lastUpdated": "2026-01-19T04:15:15.009525"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://qbz.gov.al/pdf/4fba03eb126b2075b97ade717431711568fd91bd0e52e176a2b71d48c551d546.pdf?n=Fletore+Zyrtare+nr.+23%2C+viti+2023",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "pageSection": "Albanian Official Gazette No. 23 of 2023, p. 2303, Articles 1–3 (Neni 1–3)",
+        "verificationPath": "Open the official PDF at page 3. Under Decision 68, read Article 1 for passports, transit and duration, Article 2 for ports of entry and Article 3(2) for exceptions.",
+        "exactQuote": "90 (nëntëdhjetë) ditë, në çdo periudhë 180-ditore",
+        "confidence": "verified",
+        "notes": "The bilateral agreement covers ordinary passports in both directions. Prior visits in the same 180-day period count towards the 90 days.",
+        "supportingSources": [
+          {
+            "url": "https://ambasadat.gov.al/china/en/newsroom/news-1/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Embassy of Albania in China, mutual visa exemption notice of 18 March 2023, first two paragraphs",
+            "notes": "Confirms the date of entry into force and the cumulative limit for both countries."
+          },
+          {
+            "url": "https://al.china-embassy.gov.cn/lsfw/lszj/lhqz/202303/t20230301_11033372.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Embassy of China in Albania, notice of 1 March 2023, second paragraph",
+            "notes": "Confirms ordinary passport eligibility in both directions and the need for advance visas for longer stays, study, work and residence."
+          }
+        ]
+      }
     },
     {
       "to": {
