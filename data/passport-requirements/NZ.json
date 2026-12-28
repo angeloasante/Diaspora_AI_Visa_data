@@ -9471,14 +9471,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
-        "type": null,
+        "policy": "voa",
+        "type": "Visitor Visa",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Eligible tourists receive a free 90-day Visitor Visa on arrival. The visa does not permit employment."
       },
       "documents": {
         "passport": {
@@ -9486,16 +9486,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid for six months beyond planned departure from Samoa. Show a confirmed return or onward ticket, any visa needed for the next destination and evidence of sufficient funds. Give a local address or, for a private stay, the village and host family name."
       },
       "transit": {
         "visaRequired": null,
@@ -9503,11 +9503,30 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-28",
+        "source": "Samoa Immigration Department"
       },
-      "lastUpdated": "2026-01-19T04:10:45.394883"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://immigration.gov.ws/border-services/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "pageSection": "Entry requirements for visitors",
+        "verificationPath": "Samoa Immigration Department > Border services > Entry requirements for visitors",
+        "exactQuote": "a free 90-day Visitor Visa on arrival",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://immigration.gov.ws/visa/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Visiting Samoa",
+            "verificationPath": "Samoa Immigration Department > Visa > Visiting Samoa",
+            "exactQuote": "a confirmed return or onward ticket"
+          }
+        ]
+      }
     },
     {
       "to": {
