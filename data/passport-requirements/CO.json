@@ -76,12 +76,12 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists The Republic of Colombia as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "Colombian nationals with ordinary passports may visit the UAE for tourism without a visa for up to 90 days."
       },
       "documents": {
         "passport": {
@@ -107,26 +107,36 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-19",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-28",
+        "source": "Colombian Ministry of Foreign Affairs, UAE Ministry of Foreign Affairs and UAE Government portal"
       },
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2026-12-28",
       "source": {
-        "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+        "url": "https://cancilleria.gov.co/politica-exterior/asuntos-bilaterales/africa/emiratos-arabes-unidos",
         "governmentDomain": true,
-        "accessedDate": "2026-11-19",
-        "pageSection": "Visa information to enter the country > Visa Exemptions > The Republic of Colombia",
-        "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > The Republic of Colombia",
-        "exactQuote": "The Republic of Colombia | Visa Free",
+        "accessedDate": "2026-12-28",
+        "pageSection": "Visión general > Asuntos migratorios",
+        "verificationPath": "Cancillería de Colombia > Emiratos Árabes Unidos > Visión general > Asuntos migratorios",
+        "exactQuote": "actividades de turismo cuya permanencia no sea mayor a 90 días",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists The Republic of Colombia as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Colombian travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "The Colombian ministry specifies the tourist stay limit for ordinary passports. The UAE ministry confirms visa exemption and the UAE portal specifies passport validity.",
         "supportingSources": [
+          {
+            "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Visa information to enter the country > Visa Exemptions > The Republic of Colombia",
+            "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > The Republic of Colombia",
+            "exactQuote": "The Republic of Colombia Visa Free",
+            "confidence": "verified"
+          },
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
             "governmentDomain": true,
-            "accessedDate": "2026-11-19",
-            "pageSection": "Check if you need a visa to enter the UAE; Visa eligibility; note",
-            "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+            "accessedDate": "2026-12-28",
+            "pageSection": "Visa eligibility > Note",
+            "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE.",
+            "verificationPath": "UAE Government portal > Check if you need a visa to enter the UAE > Visa eligibility > Note"
           }
         ]
       }
