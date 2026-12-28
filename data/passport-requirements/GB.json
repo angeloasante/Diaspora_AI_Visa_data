@@ -494,13 +494,14 @@
       "visa": {
         "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "ASAN e-visa (single entry)",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "notes": "British citizens travelling for tourism need a visa. An ASAN e-visa permits one entry and a stay of up to 30 days within its 90-day validity. Urgent processing costs extra. Approval is subject to review.",
+        "processingDays": "Standard within 3 working days. Urgent within 3 hours, including holidays and non-working days."
       },
       "documents": {
         "passport": {
@@ -529,7 +530,37 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.748"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/azerbaijan/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Applying for a visa",
+        "verificationPath": "GOV.UK > Foreign travel advice > Azerbaijan > Entry requirements > Visa requirements",
+        "exactQuote": "allow a 30-day visit within a 90-day period of validity",
+        "notes": "Ordinary British citizen passport holders applying for an ASAN tourist e-visa. Emergency travel documents and consular routes are outside this change.",
+        "supportingSources": [
+          {
+            "url": "https://www.evisa.gov.az/en/conditions",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Item 5, standard and urgent processing, entry and validity",
+            "verificationPath": "ASAN Visa > Conditions for issuing electronic visas > items 3 and 5",
+            "exactQuote": "The standard e-visa is issued within 3 working days"
+          },
+          {
+            "url": "https://www.evisa.gov.az/en/countries",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Eligible countries list",
+            "verificationPath": "ASAN Visa > Countries eligible for e-visa > United Kingdom",
+            "exactQuote": "United Kingdom of Great Britain and Northern Ireland"
+          }
+        ]
+      }
     },
     {
       "to": {
