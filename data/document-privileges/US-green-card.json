@@ -6,7 +6,7 @@
     "description": "US permanent residence document privileges verified against destination government sources"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 32,
+  "totalUnlocked": 33,
   "unlocks": [
     {
       "country": "MX",
@@ -1159,6 +1159,37 @@
       "notes": "An immigration officer decides whether to admit the visitor and may grant a stay of up to three months."
     },
     {
+      "country": "BB",
+      "countryName": "Barbados",
+      "region": "caribbean",
+      "accessType": "visa_free",
+      "eligibleNationalities": [
+        "HT"
+      ],
+      "conditions": "Haitian nationals travelling on regular passports are exempt from the Barbados entry visa if they hold a US Permanent Resident Card (Green Card). A US visitor visa alone does not qualify.",
+      "defaultStayMonths": 6,
+      "stayRule": "The six-month stay follows the CARICOM visitor rules. The visa exemption does not guarantee admission or confer permission to work.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://immigration.gov.bb/images/Haitians.png",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "Barbados Immigration Department > Entry Requirements for Haitian Nationals > exemption below the visa application link",
+        "exactQuote": "No visa is required for holders of Diplomatic or Official passports, permanent residents of the United Kingdom, Canada, and Schengen countries, as well as permanent residents and Green Card holders of the United States."
+      },
+      "staySource": {
+        "url": "https://www.foreign.gov.bb/faqs-on-enhanced-cooperation-in-movement-of-caricom-nationals/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "verificationPath": "Barbados Ministry of Foreign Affairs and Foreign Trade > FAQs on enhanced cooperation in movement of CARICOM nationals > question 1 > temporary visits",
+        "exactQuote": "Finally, a CARICOM national can travel to another Member State temporarily and get a definite stay of six months without permission to work."
+      }
+    },
+    {
       "country": "SG",
       "countryName": "Singapore",
       "region": "asia",
@@ -1292,7 +1323,7 @@
     }
   ],
   "coverage": {
-    "visitDestinationCount": 23,
+    "visitDestinationCount": 24,
     "territoryDestinationCount": 5,
     "transitOnlyDestinationCount": 4
   }
