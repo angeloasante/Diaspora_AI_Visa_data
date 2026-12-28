@@ -2959,8 +2959,18 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "source": {
+            "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Documents and information you’ll need to apply",
+            "verificationPath": "GOV.UK > Visit the UK as a Standard Visitor > Apply for a Standard Visitor visa > Documents and information you’ll need to apply",
+            "exactQuote": "You must have a passport or travel document that is valid for the whole of your stay in the UK."
+          }
         },
         "requirements": {
           "onwardTicket": false,
@@ -2972,7 +2982,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a UK Standard Visitor, the passport or travel document must cover the entire stay. The zero-month value means no additional fixed period beyond the visit. The blank-page count was not checked."
       },
       "transit": {
         "visaRequired": true,
@@ -2984,7 +2994,7 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-12-08",
+      "lastUpdated": "2026-12-28",
       "source": {
         "url": "https://www.gov.uk/guidance/immigration-rules/immigration-rules-appendix-visitor-visa-national-list",
         "governmentDomain": true,
@@ -2993,7 +3003,7 @@
         "verificationPath": "GOV.UK > Immigration Rules > Appendix Visitor: Visa national list > VN 1.1(a) > Côte d’Ivoire (formerly Ivory Coast)",
         "exactQuote": "Côte d’Ivoire (formerly Ivory Coast)",
         "confidence": "verified",
-        "notes": "Limited verification: visitor visa-national listing, published six-month visitor base fee and normal outside-UK processing time only. Existing documents, transit, eVisa, entry multiplicity and other fields remain unchanged.",
+        "notes": "Limited verification: visitor visa-national listing, published six-month visitor base fee and normal outside-UK processing time only. Passport validity is sourced separately under documents.passport.source.",
         "supportingSources": [
           {
             "url": "https://www.gov.uk/standard-visitor/apply-standard-visitor-visa",
