@@ -76,12 +76,12 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists Federal Republic of Austria as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "Ordinary Austrian passport holders may visit the UAE visa-free for tourism for up to 90 days in any rolling 180-day period. Count prior days across visits. A new entry does not restart the allowance. The passport must be valid for at least six months on entry."
       },
       "documents": {
         "passport": {
@@ -107,20 +107,34 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-19",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-28",
+        "source": "UAE Ministry of Foreign Affairs, Embassy in Stockholm, and EU–UAE short-stay visa waiver agreement"
       },
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2026-12-28",
       "source": {
-        "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+        "url": "https://www.mofa.gov.ae/en/missions/stockholm/services/services-for-individuals/Visas",
         "governmentDomain": true,
-        "accessedDate": "2026-11-19",
-        "pageSection": "Visa information to enter the country > Visa Exemptions > Federal Republic of Austria",
-        "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > Federal Republic of Austria",
-        "exactQuote": "Federal Republic of Austria | Visa Free",
+        "accessedDate": "2026-12-28",
+        "pageSection": "Visas > EU passport list including Austria > immediately following stay limit",
+        "verificationPath": "UAE Ministry of Foreign Affairs > UAE Embassy in Stockholm > Services > Services for Individuals > Visas",
+        "exactQuote": "They may stay for a maximum period of 90 days in any 180 – day period.",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists Federal Republic of Austria as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Austrian travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "The exemption includes ordinary passports. Austria appears between Sweden and Malta. The next bullet gives the stay limit. Article 4(1) and the joint declaration in the EU–UAE agreement explain the moving window for EU citizens visiting the UAE.",
         "supportingSources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A22015A0521%2801%29",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Article 4(1) and joint declaration on the interpretation of the period of 90 days in any 180-day period",
+            "exactQuote": "Citizens of the Union may stay in the territory of the UAE for a maximum period of 90 days in any 180-day period."
+          },
+          {
+            "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
+            "governmentDomain": true,
+            "accessedDate": "2026-11-19",
+            "pageSection": "Visa information to enter the country > Visa Exemptions > Federal Republic of Austria",
+            "exactQuote": "Federal Republic of Austria | Visa Free"
+          },
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
             "governmentDomain": true,
