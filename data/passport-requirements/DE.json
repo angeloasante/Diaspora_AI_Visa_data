@@ -3779,8 +3779,9 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "notes": "An EU citizen entering Ireland can present a valid passport or a valid national identity card. The document must be valid on the travel date. Zero means no extra months of validity. Passport page counts do not apply to an identity card."
         },
         "requirements": {
           "onwardTicket": false,
@@ -3804,7 +3805,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:41.743902"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://ireland.representation.ec.europa.eu/live-work-study-eu/mobility-eu-frequently-asked-questions_en",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Travelling in the European Union",
+        "verificationPath": "European Commission in Ireland > Mobility in the EU: Frequently Asked Questions > Travelling in the European Union > first paragraph, second sentence",
+        "exactQuote": "or a valid national identity card.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/eu-citizen/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Documents you need for travel in the EU and Schengen countries",
+            "verificationPath": "Your Europe > Travel > Travel documents for EU nationals > Documents you need for travel in the EU and Schengen countries",
+            "exactQuote": "valid on the day of travel."
+          }
+        ],
+        "notes": "Only the EU citizen document choice and travel-date validity were checked. This does not cover non-EU family members, continuing travel to the UK or blank-page requirements for passports."
+      }
     },
     {
       "to": {
