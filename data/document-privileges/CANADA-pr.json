@@ -9,7 +9,7 @@
     "description": "Canadian permanent resident card: verified visitor visa exemptions, conditional eVisa access, and travel authorization eligibility, subject to destination-specific requirements. This is a partial destination list."
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 20,
+  "totalUnlocked": 21,
   "unlocks": [
     {
       "country": "MX",
@@ -510,6 +510,54 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside or landside Transit Without Visa using a valid Canadian permanent resident card issued after June 28, 2002."
+    },
+    {
+      "country": "NO",
+      "countryName": "Norway",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Airside transit at Oslo Airport (OSL) only. A traveler otherwise subject to the airport transit visa requirement can qualify with a valid Canadian permanent resident card guaranteeing unconditional readmission. Arrive from outside Schengen, stay in the international transit area and depart directly for a non-Schengen destination.",
+      "stayDeadline": "Onward connection while the non-Schengen transit area is open. The Norwegian embassy lists a nightly closure from 23:00 to 06:00 local time.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Arrange through-checking of any checked baggage. Collecting bags in Oslo, checking in landside or taking an onward Schengen flight requires separate permission to enter Schengen.",
+      "notes": "No visitor stay or overnight entry is granted. Confirm that the carrier can transfer the traveler airside for the booked itinerary.",
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A02009R0810-20240628",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "verificationPath": "Visa Code > Article 3(5)(b) > Annex V > Canada",
+        "exactQuote": "permanent resident (PR) card",
+        "confidence": "verified"
+      },
+      "additionalSources": [
+        {
+          "url": "https://www.udiregelverk.no/rettskilder/lover-og-forskrifter/lover-og-forskrifter-2/utlendingsforskriften/",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Utlendingsforskriften > § 3-11, second paragraph > exemption by reference to the Visa Code",
+          "exactQuote": "visumforordningen artikkel 3 nr. 5",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://www.norway.no/en/usa/services-info/visitors-visa-res-permit/visitors-visa/",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Visitor’s visa > Airport transit visa > overnight closure",
+          "exactQuote": "Oslo airport non-Schengen transit zone is closed between 2300 and 0600",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://www.avinor.no/en/airport/oslo/info/transfer/",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-28",
+          "verificationPath": "Oslo Airport > Transfer > From non-Schengen to non-Schengen",
+          "exactQuote": "If your baggage is checked through to your final destination",
+          "confidence": "verified"
+        }
+      ]
     }
   ]
 }
