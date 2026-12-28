@@ -2109,12 +2109,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The standard visa-free allowance is 90 days in any 180-day period across the Schengen area. Visits to other Schengen countries count toward the same limit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For a standard short visit with a regular Canadian passport, count at least three months from the planned departure from the Schengen area. The passport must also have been issued within the preceding ten years on entry."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2138,7 +2139,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/germany",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Entry and exit requirements > Schengen area and Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Germany > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "exactQuote": "previous 10 years"
+          }
+        ],
+        "notes": "The same advisory covers the cumulative limit under Schengen area. Scope is regular Canadian passports and ordinary Schengen short stays only. Other fields, including blank pages and transit, were not reviewed."
+      }
     },
     {
       "to": {
@@ -2599,12 +2621,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The standard visa-free allowance is 90 days in any 180-day period across the Schengen area. Visits to other Schengen countries count toward the same limit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For a standard short visit with a regular Canadian passport, count at least three months from the planned departure from the Schengen area. The passport must also have been issued within the preceding ten years on entry."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2628,7 +2651,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:01.270269"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/spain",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Entry and exit requirements > Schengen area and Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Spain > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "exactQuote": "previous 10 years"
+          }
+        ],
+        "notes": "The same advisory covers the cumulative limit under Schengen area. Scope is regular Canadian passports and ordinary Schengen short stays only. Other fields, including blank pages and transit, were not reviewed."
+      }
     },
     {
       "to": {
@@ -2844,12 +2888,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The standard visa-free allowance is 90 days in any 180-day period across the Schengen area. Visits to other Schengen countries count toward the same limit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For a standard short visit with a regular Canadian passport, count at least three months from the planned departure from the Schengen area. The passport must also have been issued within the preceding ten years on entry."
         },
         "requirements": {
           "onwardTicket": false,
@@ -2873,7 +2918,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/france",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Entry and exit requirements > Schengen area and Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > France > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "exactQuote": "previous 10 years"
+          }
+        ],
+        "notes": "The same advisory covers the cumulative limit under Schengen area. Scope is regular Canadian passports and ordinary Schengen short stays only. Other fields, including blank pages and transit, were not reviewed."
+      }
     },
     {
       "to": {
@@ -3319,12 +3385,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The standard visa-free allowance is 90 days in any 180-day period across the Schengen area. Visits to other Schengen countries count toward the same limit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For a standard short visit with a regular Canadian passport, count at least three months from the planned departure from the Schengen area. The passport must also have been issued within the preceding ten years on entry."
         },
         "requirements": {
           "onwardTicket": false,
@@ -3348,7 +3415,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/greece",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Entry and exit requirements > Schengen area and Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Greece > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "exactQuote": "previous 10 years"
+          }
+        ],
+        "notes": "The same advisory covers the cumulative limit under Schengen area. Scope is regular Canadian passports and ordinary Schengen short stays only. Other fields, including blank pages and transit, were not reviewed."
+      }
     },
     {
       "to": {
@@ -4103,12 +4191,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The standard visa-free allowance is 90 days in any 180-day period across the Schengen area. Visits to other Schengen countries count toward the same limit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For a standard short visit with a regular Canadian passport, count at least three months from the planned departure from the Schengen area. The passport must also have been issued within the preceding ten years on entry."
         },
         "requirements": {
           "onwardTicket": false,
@@ -4132,7 +4221,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.889782"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/italy",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Entry and exit requirements > Schengen area and Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Italy > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "exactQuote": "previous 10 years"
+          }
+        ],
+        "notes": "The same advisory covers the cumulative limit under Schengen area. Scope is regular Canadian passports and ordinary Schengen short stays only. Other fields, including blank pages and transit, were not reviewed."
+      }
     },
     {
       "to": {
@@ -7122,12 +7232,13 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The standard visa-free allowance is 90 days in any 180-day period across the Schengen area. Visits to other Schengen countries count toward the same limit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "For a standard short visit with a regular Canadian passport, count at least three months from the planned departure from the Schengen area. The passport must also have been issued within the preceding ten years on entry."
         },
         "requirements": {
           "onwardTicket": false,
@@ -7151,7 +7262,28 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:01.085748"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/portugal",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Entry and exit requirements > Schengen area and Passport > Regular Canadian passport",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Portugal > Entry and exit requirements > Passport > Regular Canadian passport",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave the Schengen area.",
+        "supportingSources": [
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "confidence": "verified",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "exactQuote": "previous 10 years"
+          }
+        ],
+        "notes": "The same advisory covers the cumulative limit under Schengen area. Scope is regular Canadian passports and ordinary Schengen short stays only. Other fields, including blank pages and transit, were not reviewed."
+      }
     },
     {
       "to": {
