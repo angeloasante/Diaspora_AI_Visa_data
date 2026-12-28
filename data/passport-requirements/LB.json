@@ -3529,7 +3529,7 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
         "type": null,
         "freeDays": null,
@@ -3537,7 +3537,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary Lebanese passport holders require a visa to visit Hong Kong. Direct airside transit is a separate case."
       },
       "documents": {
         "passport": {
@@ -3566,7 +3566,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:23.318033"
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "confidence": "verified",
+        "pageSection": "Item 12, row 110 (LEBANON)",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part II > Item 12 > LEBANON",
+        "exactQuote": "110. LEBANON - Visa Required",
+        "notes": "Verified the visa requirement for visits only. Application method and transit rules were not assessed."
+      },
+      "lastUpdated": "2026-12-28"
     },
     {
       "to": {
