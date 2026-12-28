@@ -8454,12 +8454,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens enjoy visa-free access to Trinidad and Tobago. Check passport validity requirements before travel."
+        "notes": "A full British citizen passport holder visiting from the UK may visit Trinidad and Tobago without a visa for up to 90 days. An extension requires a separate application. Check business and study rules separately."
       },
       "documents": {
         "passport": {
@@ -8468,7 +8468,7 @@
         },
         "requirements": {
           "onwardTicket": true,
-          "proofOfFunds": false,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": true,
@@ -8476,7 +8476,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Carry an onward or return ticket and proof of funds. The passport must remain valid for at least six months after arrival. Complete the online Arrival/Departure Card before each journey. The portal opens 72 hours before arrival or departure."
       },
       "transit": {
         "visaRequired": null,
@@ -8485,10 +8485,29 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-28",
+        "source": "UK FCDO and Trinidad and Tobago Ministry of Foreign and CARICOM Affairs"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-28",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/trinidad-and-tobago/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-28",
+        "pageSection": "Visa requirements",
+        "verificationPath": "GOV.UK > Trinidad and Tobago travel advice > Entry requirements > Passport validity requirements, Visa requirements and Arrival/Departure Card",
+        "exactQuote": "You can visit Trinidad and Tobago without a visa for up to 90 days.",
+        "confidence": "verified",
+        "notes": "The 90-day value describes the initial visit. The same guidance requires an onward or return ticket and evidence of funds.",
+        "supportingSources": [
+          {
+            "url": "https://foreign.gov.tt/w/launch-of-trinidad-and-tobago-online-arrival/departure-platform",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-28",
+            "pageSection": "Launch of Trinidad and Tobago Online Arrival/departure Platform",
+            "notes": "The Ministry confirms the switch from paper to online arrival and departure cards on 17 March 2026."
+          }
+        ]
+      }
     },
     {
       "to": {
