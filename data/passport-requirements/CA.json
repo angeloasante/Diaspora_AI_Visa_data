@@ -4883,16 +4883,17 @@
         "policy": "visa_free",
         "type": null,
         "freeDays": 42,
-        "maxStay": null,
+        "maxStay": 42,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "42 days visa-free stay"
+        "notes": "Canadian tourists may visit without a visa for up to six weeks (42 days)."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 2,
+          "notes": "A regular Canadian passport must remain valid for at least three months after the expected departure from Saint Lucia."
         },
         "requirements": {
           "onwardTicket": false,
@@ -4904,7 +4905,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Air travellers must submit one electronic immigration form per family or group within the three days before arrival. Customs may request evidence of return or onward travel, accommodation and funds for the stay."
       },
       "transit": {
         "visaRequired": null,
@@ -4916,7 +4917,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:01.085748"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/saint-lucia",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Passport > Regular Canadian passport / Visas / Electronic Immigration Form / Other entry requirements",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Saint Lucia > Entry and exit requirements",
+        "exactQuote": "Your passport must be valid for at least 3 months beyond the date you expect to leave Saint Lucia.",
+        "confidence": "verified",
+        "notes": "Regular Canadian passports and tourist visits only. No verification of other passport types, transit or blank-page counts."
+      }
     },
     {
       "to": {
