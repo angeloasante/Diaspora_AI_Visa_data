@@ -7543,12 +7543,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 90,
+        "freeDays": 30,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "The China–Seychelles agreement waives visas for visits of up to 30 days on a Chinese passport. A longer stay requires separate approval from Seychelles Immigration."
       },
       "documents": {
         "passport": {
@@ -7556,16 +7556,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Obtain Travel Authorisation before flying. Have a valid return or onward ticket, confirmed accommodation and evidence of sufficient funds for the stay."
       },
       "transit": {
         "visaRequired": null,
@@ -7577,7 +7577,18 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.993545"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://sc.china-embassy.gov.cn/chn/ywzn/lsfw/ptlm/202308/t20230809_11124254.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "pageSection": "Opening paragraph and section 1 (entry and extensions)",
+        "verificationPath": "驻塞舌尔使馆 > 业务指南 > 领事服务 > 重要通知 > 中国公民访问塞舌尔注意事项",
+        "exactQuote": "中国公民可免签进入塞舌尔，停留时间不超过30天。",
+        "supportingUrl": "https://www.ics.gov.sc/index.php/permits/visitors-permit",
+        "notes": "The embassy gives the bilateral limit for Chinese citizens. See Seychelles Immigration and Civil Status, Visitors Permit, items 3–5 and Visitor Requirements for Entry to Seychelles, for the supporting documents and pre-departure authorisation."
+      }
     },
     {
       "to": {
