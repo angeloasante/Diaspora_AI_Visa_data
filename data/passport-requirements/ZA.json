@@ -4024,13 +4024,19 @@
       "visa": {
         "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "30-day e-Tourist Visa (e-T1 V)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "multipleEntry": true,
+        "notes": "For eligible South African ordinary passport holders, the 30-day e-Tourist Visa costs USD 0 in both fee periods. Travelers still need approval before travel. Multiple entries share 30 days starting on first arrival, which must fall within the ETA entry window. The one-year and five-year tourist options each cost USD 25 before the 3% bank charge on applicable fees. Business and medical travel have separate rules.",
+        "cost": {
+          "amount": 0,
+          "currency": "USD"
+        },
+        "processingDays": "Apply at least 4 days before arrival. In September 2026 India reported processing about 95% of e-Visa applications within 72 hours across the program. Individual decisions can take longer.",
+        "applicationUrl": "https://indianvisaonline.gov.in/evisa/tvoa.html"
       },
       "documents": {
         "passport": {
@@ -4059,7 +4065,33 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:24:43.479"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Indian e-Visa portal > Instructions for Applicant > e-Tourist Visa fee table dated 8 September 2026 > page 1 column headings, page 3 row 147 and page 4 bank charge note",
+        "exactQuote": "147 South Africa 00 00 25 25"
+      },
+      "additionalSources": [
+        {
+          "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "confidence": "verified",
+          "verificationPath": "Indian e-Visa portal > eligibility list, item 148 > Instructions for Applicant > General Instructions > FAQs 5, 7 and 9",
+          "exactQuote": "minimum 4 days in advance of the date of arrival"
+        },
+        {
+          "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160178&id=160178&lang=1&reg=45",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "confidence": "verified",
+          "verificationPath": "Press Information Bureau > World Tourism Day 2026 (26 September 2026) > e-Visa, Making Travel Easier",
+          "exactQuote": "India also processes approximately 95% of e-Visa applications within 72 hours"
+        }
+      ]
     },
     {
       "to": {
