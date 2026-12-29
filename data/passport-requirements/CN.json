@@ -1173,12 +1173,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 90,
+        "freeDays": 30,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Ordinary PRC passport holders may visit The Bahamas without a visa for up to 30 days per entry. Check the admission stamp for the actual period granted. Apply in advance for stays over 30 days or for activities requiring prior approval, such as work, study or residence."
       },
       "documents": {
         "passport": {
@@ -1203,11 +1203,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-29",
+        "source": "Embassy of the People’s Republic of China in The Bahamas"
       },
-      "lastUpdated": "2026-01-19T04:05:40.434098"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://bs.china-embassy.gov.cn/chn/bhmgk/fbxz/202609/t20260919_12026332.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "pageSection": "一、签证、入境与海关 > 1、签证",
+        "verificationPath": "中国驻巴哈马大使馆 > 巴哈马概况 > 赴巴须知 > 中国公民赴巴哈马旅行须知 > 一、签证、入境与海关 > 1、签证",
+        "exactQuote": "免签入出境巴哈马，每次停留不超过30日。",
+        "notes": "The Chinese Embassy in The Bahamas gives the per-entry ceiling under the bilateral agreement. This check covers the short-visit exemption and its duration only."
+      }
     },
     {
       "to": {
