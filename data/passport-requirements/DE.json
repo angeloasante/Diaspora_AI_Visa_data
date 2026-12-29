@@ -1811,16 +1811,17 @@
         "policy": "visa_free",
         "type": null,
         "freeDays": 30,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "30 days visa-free stay"
+        "multipleEntry": true,
+        "notes": "Through 31 December 2028, German ordinary passport holders may visit China visa-free for business, tourism, visiting relatives or friends, exchanges or transit. Each qualifying visit allows up to 30 calendar days counted from the day after entry. Eligibility is checked on each visit. For longer stays or other purposes, obtain the appropriate visa in advance."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true
         },
         "requirements": {
           "onwardTicket": false,
@@ -1832,7 +1833,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "An ordinary passport must remain valid throughout the planned stay. Zero means no fixed extra months of validity. Travel documents and temporary or emergency documents other than ordinary passports do not qualify for this waiver."
       },
       "transit": {
         "visaRequired": null,
@@ -1840,11 +1841,21 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-29",
+        "source": "Embassy of the People’s Republic of China in Germany"
       },
-      "lastUpdated": "2026-01-19T04:04:41.566685"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://de.china-embassy.gov.cn/det/zytz2026/202612/t20261202_12071957.htm",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "FAQs on Visa-free Entry into China, questions 1, 2, 7, 10, 11 and 12",
+        "verificationPath": "Chinese Embassy in Germany > FAQs on Visa-free Entry into China (2 December 2026) > Q7 and Q12",
+        "exactQuote": "valid for at least the duration of intended stay in China",
+        "confidence": "verified",
+        "notes": "Q1 lists Germany and eligible purposes. Q2 gives the end date. Q7 covers the passport requirement. Q10 and Q11 cover duration. Q12 confirms repeat visits. No claim is made here about blank pages or transit outside this waiver."
+      }
     },
     {
       "to": {
