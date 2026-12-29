@@ -5698,29 +5698,29 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 90,
-        "maxStay": 90,
+        "freeDays": 60,
+        "maxStay": 60,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Mauritius visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "For tourists travelling from the UK on a full British citizen passport, the visa-free visit is up to 60 days. The entry stamp gives the actual end date. Longer stays and other purposes have separate requirements."
       },
       "documents": {
         "passport": {
           "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": true,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Carry a valid return ticket to the country of origin or residence and be eligible to re-enter it. Have adequate funds for the visit and either a confirmed hotel booking or a sponsor providing accommodation."
       },
       "transit": {
         "visaRequired": null,
@@ -5729,10 +5729,32 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-29",
+        "source": "UK Foreign, Commonwealth & Development Office and Mauritius Passport and Immigration Office"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/mauritius/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "pageSection": "Visa requirements and Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Mauritius > Entry requirements",
+        "exactQuote": "You can visit Mauritius without a visa for up to 60 days.",
+        "notes": "The UK guidance covers a full British citizen passport and specifies one blank page. The supporting source below documents the entry evidence. The passport validity period is outside the scope of this correction.",
+        "supportingSources": [
+          {
+            "url": "https://passport.govmu.org/passport/?page_id=587",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-29",
+            "confidence": "verified",
+            "pageSection": "Every person entering Mauritius shall",
+            "verificationPath": "Passport and Immigration Office > Travel Requirements > Every person entering Mauritius shall",
+            "exactQuote": "Have a confirmed hotel booking or sponsorship for accommodation",
+            "notes": "The visitor needs a return ticket, re-entry eligibility, funds and accommodation. Sponsorship is an alternative to a confirmed hotel booking."
+          }
+        ]
+      }
     },
     {
       "to": {
