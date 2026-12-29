@@ -7746,15 +7746,15 @@
       "region": "south_america",
       "popularFor": [],
       "visa": {
-        "required": true,
-        "policy": "visa_required",
-        "type": "Tourist/Business Visa",
-        "freeDays": null,
-        "maxStay": null,
+        "required": false,
+        "policy": "visa_free",
+        "type": null,
+        "freeDays": 90,
+        "maxStay": 90,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": true,
-        "notes": "Visa required for United Kingdom citizens. Apply at the Suriname embassy/consulate or authorized visa center."
+        "multipleEntry": false,
+        "notes": "British tourists can stay for up to 90 days without a visa. An entry fee normally applies before travel. Complete the Immigration and Customs Form for arrival and departure. Business, work, study and longer stays require a visa."
       },
       "documents": {
         "passport": {
@@ -7780,10 +7780,19 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-29",
+        "source": "UK Foreign, Commonwealth & Development Office"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/suriname/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "GOV.UK > Suriname travel advice > Entry requirements > Visa requirements and Arrival Report",
+        "exactQuote": "visit Suriname without a visa for tourism for up to 90 days.",
+        "confidence": "verified",
+        "notes": "Checked short tourist visits on a full British citizen passport. The entry fee and customs form are separate from the visa requirement."
+      }
     },
     {
       "to": {
