@@ -16,8 +16,113 @@
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 28,
+  "totalUnlocked": 33,
   "unlocks": [
+    {
+      "country": "CZ",
+      "countryName": "Czechia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "If the Czech airport transit rules cover your passport or travel document, a U.S. visa valid on the transfer date can exempt you from the airport transit visa requirement. The transfer must stay inside the international transit area of a single Czech airport.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the ministry's passport list before applying the exemption. Both the arriving and departing flights must connect to airports outside Schengen. Crossing the Czech border requires a separate entry check.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/airport_visa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Czech Ministry of Foreign Affairs > Entry & Residence > Schengen visas > Airport Transit Visa > exempt categories, fourth bullet",
+        "exactQuote": "holders of visas for stay in the states of the EEA and in Canada, Japan and the United States",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "DE",
+      "countryName": "Germany",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "A traveler who would otherwise need a German airport transit visa can use a U.S. visa valid on the transfer date for a confirmed airside connection to a destination outside Schengen. The itinerary must involve just one Schengen airport.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Baggage collection, a new check-in and open tickets fall outside this privilege. The German missions list Berlin Brandenburg, Frankfurt Main, Munich, Düsseldorf (06:00–21:00, with prior arrangements by the airline) and Hamburg (04:30–23:30). Confirm the airside transfer with the carrier.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.germany.info/resource/blob/917514/866be06154cffee060c3603d308b6485/airport-transit-country-list-data.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "German Missions in the United States > Airport Transit Visa (June 2026) > page 1, transit restrictions > page 2, Exhaustive list of exceptions, item 1",
+        "exactQuote": "they hold a valid visa for the United States of America",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "EE",
+      "countryName": "Estonia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Passengers subject to airport transit visa rules may use a U.S. visa valid on the transfer date for an airside connection in Estonia between two non-Schengen flights.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Check the flight connection with the carrier before relying on this exemption. Any transfer that requires crossing the Schengen border needs a separate assessment under the short-stay entry rules.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Estonian Ministry of Foreign Affairs > Application for a Schengen visa > airport transit visa (A visa) > exemption list, second bullet",
+        "exactQuote": "hold a visa valid for a Member State of the European Union or the European Economic Area, Canada, Japan or the United States",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "IT",
+      "countryName": "Italy",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Passengers covered by Italy's airport transit visa requirement can transfer within the international transit zone of one Italian airport with a U.S. visa valid on the transfer date and an onward flight outside Schengen.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that the itinerary stays airside. An I-797 approval notice or advance parole alone cannot substitute for a valid U.S. visa under this rule.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://conschicago.esteri.it/en/servizi-consolari-e-visti/servizi-per-il-cittadino-straniero/visti/visa-categories-and-requirements/airport-transit-schengen-short-term-visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Consulate General of Italy in Chicago > Airport Transit (Schengen/short term visa) > Exceptions, point 1 and the note after point 3",
+        "exactQuote": "if they hold a valid visa for the United States of America",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "PL",
+      "countryName": "Poland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "If a traveler's nationality normally requires a Polish type A visa, a U.S. visa valid on the transfer date can exempt the traveler for a connection confined to one airport's international transit area between non-Schengen flights.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Confirm that the onward flight can be reached without leaving the transit area. A connection involving another Schengen airport requires checking the rules for entering Schengen.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.pl/web/usa-en/a-type-airport-transit-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Gov.pl > Poland in the US > A-Type airport transit visa > What documents do I need to submit? > exemptions, last bullet",
+        "exactQuote": "hold a valid visa of a European Economic Area country or Canada, Japan or the United States of America",
+        "confidence": "verified"
+      }
+    },
     {
       "country": "KR",
       "countryName": "South Korea",
