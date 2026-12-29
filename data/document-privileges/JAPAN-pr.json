@@ -1,0 +1,159 @@
+{
+  "document": {
+    "type": "residence_permit",
+    "country": "JP",
+    "countryName": "Japan",
+    "categories": [
+      "permanent_resident"
+    ],
+    "description": "Japanese permanent residence, evidenced by a valid residence card. These five visitor and transit provisions depend on nationality, itinerary and purpose. They do not cover a Japanese visa alone."
+  },
+  "lastUpdated": "2026-12-29",
+  "totalUnlocked": 5,
+  "unlocks": [
+    {
+      "country": "GE",
+      "countryName": "Georgia",
+      "region": "asia",
+      "conditions": "Japanese permanent residence permits valid on arrival allow visa-free visits of up to 90 calendar days in any rolling 180-day period. Show proof of validity on entry. Unless exempt, tourists need health and accident insurance of at least GEL 30,000 covering the full stay, including arrival and departure. Have the policy in Georgian or English, on paper or electronically.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "Japan is item 17 of the main annex. The extra one-year validity test in condition 3 concerns specified Gulf-issued documents. It does not apply to a permit issued by Japan.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://gc-pfiles.mfa.gov.ge/DocFiles/2025/5/13/LegalAct/37/de83b55e-be80-48ba-b05c-081d4848616d.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "language": "Georgian",
+        "verificationPath": "MFA copy of Ordinance 256, p. 2, entry 17 (იაპონია), then p. 3, conditions 1–3.",
+        "exactQuote": "ნებისმიერ 180-დღიან პერიოდში, 90 კალენდარული დღის ვადით."
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.matsne.gov.ge/en/document/view/2867377",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "verificationPath": "Legislative Herald, Ordinance 256, original English text, annex 17 and conditions 1–2. See the Georgian text for the 2025 amendment."
+        },
+        {
+          "url": "https://switzerland.mfa.gov.ge/en/news/370174-saqartveloshi-mogzaurobis-msurvelta-sakuradghebod",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "verificationPath": "Embassy of Georgia in Switzerland, mandatory tourist insurance, 15 January 2026. See minimum coverage, dates and exceptions."
+        }
+      ]
+    },
+    {
+      "country": "MX",
+      "countryName": "Mexico",
+      "region": "north_america",
+      "conditions": "Visitors who would otherwise need a Mexican visa may present valid proof of permanent residence in Japan for tourism, business or other activities without remuneration in Mexico. A temporary residence card does not qualify under this provision. Present a valid passport or travel document, permanent residence evidence and proof of the visit's purpose, such as hotel reservations and a return ticket. Complete the FMM for land entry.",
+      "maxStayDays": 180,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "180 days is a ceiling. Follow the period authorised at entry. This provision concerns permanent residence, separate from the visa option in item b).",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.inm.gob.mx/gobmx/word/index.php/paises-requieren-visa-para-mexico/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "language": "Spanish",
+        "verificationPath": "Instituto Nacional de Migración, RECUERDA QUE, 180-day limit and alternative document a), then the entry inspection requirements.",
+        "exactQuote": "residencia permanente en Canadá, Estados Unidos de América, Japón"
+      }
+    },
+    {
+      "country": "OM",
+      "countryName": "Oman",
+      "region": "middle_east",
+      "conditions": "For a tourist resident in Japan, this 14-day exemption covers principal visitors with a second-group nationality only: Algeria, Azerbaijan, Bhutan, Costa Rica, Cuba, Egypt, El Salvador, Guatemala, Honduras, India, Jordan, Kyrgyzstan, Laos, Maldives, Mauritania, Mexico, Morocco, Nicaragua, Panama, Peru, Tajikistan, Tunisia, Turkmenistan and Vietnam. Carry proof of current Japanese residence, a passport valid for at least six months, a return ticket, a confirmed hotel booking, health insurance and adequate funds for the visit.",
+      "maxStayDays": 14,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "No extension or conversion to residence is permitted. Spouses and children are addressed separately by the ministry. The first group has a separate exemption independent of Japanese residence.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "language": "English",
+        "verificationPath": "Foreign Ministry, Entry visas, Second group, then Full text of the regulations, points 1–5. Japan appears in point 3.",
+        "exactQuote": "required to be either residents or have a valid entry visa"
+      }
+    },
+    {
+      "country": "PH",
+      "countryName": "Philippines",
+      "region": "asia",
+      "conditions": "Indian nationals travelling for tourism with a current Japanese permanent residence permit may visit without a visa for up to 30 days. They must have no derogatory record with the Philippine Bureau of Immigration. Present a passport valid for at least six months beyond the intended stay, a return or onward ticket and the residence permit. Ordinary foreign tourists must register in eTravel within the 72 hours before arrival and have proof ready before boarding.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "The 30-day stay is not extendible or convertible. It applies at any Philippine port of entry. Do not use it for transit or business. There is a separate 14-day rule with different requirements.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://evisa.gov.ph/page/policy",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "language": "English",
+        "verificationPath": "DFA eVisa, Visa Policy for Indian Nationals, second bullet and following paragraphs, effective 8 June 2025.",
+        "exactQuote": "(AJACSSUK) visas or residence permits"
+      },
+      "supportingSources": [
+        {
+          "url": "https://etravel.gov.ph/frequently-asked-questions",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "verificationPath": "eTravel FAQs, required registrants and registration before a flight."
+        }
+      ]
+    },
+    {
+      "country": "SG",
+      "countryName": "Singapore",
+      "region": "asia",
+      "conditions": "Transit only. Indian nationals travelling to or from a third country via Singapore may request entry for up to 96 hours under the VFTF. The Japanese document must qualify as a long-term pass valid for at least one month from entry into Singapore. Hold a valid onward air, ferry or cruise ticket departing within 96 hours. Arrival may be by any mode, departure only by air or sea. Meet Singapore's entry requirements and submit the SG Arrival Card with health declaration within three days including arrival day if clearing immigration as a visitor. If returning to Japan, check both residence card and re-entry permission.",
+      "maxStayDays": 4,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "notes": "Admission is at the ICA officer's discretion. No extension. The limit is 96 hours, not four additional calendar days. Remaining in the transit area without entering Singapore is a different case.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/entry-requirements/visa-free-transit-facility",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "language": "English",
+        "verificationPath": "ICA, Visa Free Transit Facility, Nationals of India, Transport and onward ticket, then Valid visa or long-term pass, Japan.",
+        "exactQuote": "valid for at least 1 month from your date of entry"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/sg-arrival-card-with-electronic-health-declaration",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "verificationPath": "ICA, SG Arrival Card, Who Needs to Submit and When to Submit."
+        },
+        {
+          "url": "https://www.ica.gov.sg/information-and-e-services/entry-and-departure/entering-singapore/transit-through-singapore",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "verificationPath": "ICA, Transit through Singapore, Qualifying as a Transit Traveller."
+        },
+        {
+          "url": "https://www.my.emb-japan.go.jp/itpr_en/visainfo_b.html",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-29",
+          "verificationPath": "Embassy of Japan in Malaysia, Re-entry to Japan, residence card and re-entry permission."
+        }
+      ]
+    }
+  ]
+}
