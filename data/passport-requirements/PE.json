@@ -2656,11 +2656,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "Short visits count toward a shared limit of 90 days in any 180-day period across the Schengen area, including Spain."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -2673,7 +2673,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short stay, the passport must have been issued within the 10 years before entry and remain valid for at least 3 months after the planned departure from the Schengen area."
       },
       "transit": {
         "visaRequired": null,
@@ -2685,7 +2685,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:58.381641"
+      "lastUpdated": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Your Europe > Travel > Travel documents for non-EU nationals > Passport, entry and visa requirements > EU visa rules and the Schengen area > Spain",
+        "exactQuote": "valid for at least 3 months",
+        "confidence": "verified",
+        "notes": "Scope limited to short-stay passport dates and the shared Schengen day limit. Spain’s Ministry of the Interior specifies the planned departure from Schengen as the reference date. See https://www.interior.gob.es/opencms/es/servicios-al-ciudadano/tramites-y-gestiones/extranjeria/regimen-general/entrada-requisitos-y-condiciones"
+      }
     },
     {
       "to": {
