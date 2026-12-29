@@ -5869,15 +5869,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "visa_on_arrival",
+        "required": true,
+        "policy": "evisa",
         "type": null,
         "freeDays": null,
         "maxStay": null,
-        "evisa": false,
-        "onArrival": true,
+        "evisa": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Australian tourists need to apply online and receive e-visa authorisation before travelling to Mauritania."
       },
       "documents": {
         "passport": {
@@ -5902,11 +5902,20 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-29",
+        "source": "Australian Department of Foreign Affairs and Trade"
       },
-      "lastUpdated": "2026-01-19T04:04:41.037332"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.smartraveller.gov.au/destinations/africa/mauritania",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Smartraveller > Mauritania > Travel",
+        "exactQuote": "You can no longer obtain a visa on arrival.",
+        "confidence": "verified",
+        "notes": "Checked the timing of the tourist visa application for ordinary passport holders. This check excludes document, transit and stay length requirements."
+      }
     },
     {
       "to": {

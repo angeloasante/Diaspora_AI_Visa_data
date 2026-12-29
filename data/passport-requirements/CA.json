@@ -5859,15 +5859,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "visa_on_arrival",
+        "required": true,
+        "policy": "evisa",
         "type": null,
         "freeDays": null,
         "maxStay": null,
-        "evisa": false,
-        "onArrival": true,
+        "evisa": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Canadian tourists must have a visa before arriving in Mauritania. An e-visa is accepted."
       },
       "documents": {
         "passport": {
@@ -5892,11 +5892,20 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-29",
+        "source": "Government of Canada"
       },
-      "lastUpdated": "2026-01-19T04:04:01.085748"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/mauritania",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Travel.gc.ca > Mauritania > Entry and exit requirements > Visas",
+        "exactQuote": "a visa or an e-visa before their arrival in Mauritania.",
+        "confidence": "verified",
+        "notes": "Checked the timing of the tourist visa application for ordinary passport holders. This check excludes document, transit and stay length requirements."
+      }
     },
     {
       "to": {
