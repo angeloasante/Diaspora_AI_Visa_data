@@ -3865,15 +3865,16 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "e-Tourist Visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Eligible ordinary-passport tourists need approval before travel unless independently exempt. The 30-day e-Tourist Visa costs USD 10 for April-June and USD 25 for July-March. The one-year fee is USD 40 and the five-year fee is USD 200. Add a 3% bank charge. Apply at least four days before arrival. The government reports about 95% of e-Visa applications processed within 72 hours across the programme. Individual decisions can take longer. For the 30-day option, repeat entries share the same 30 days from first arrival.",
+        "applicationUrl": "https://indianvisaonline.gov.in/evisa/tvoa.html"
       },
       "documents": {
         "passport": {
@@ -3881,7 +3882,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -3890,7 +3891,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Applicants should have a return or onward ticket and enough money for their stay. The e-Visa portal measures six months of passport validity from the application date."
       },
       "transit": {
         "visaRequired": null,
@@ -3902,7 +3903,49 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:14:56.231637"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://indianvisaonline.gov.in/evisa/images/Etourist_fee_final.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "page 2, row 52 (Finland)",
+        "verificationPath": "Indian Visa Online > e-Visa > e-Tourist Visa fees > page 2, row 52 (Finland)",
+        "exactQuote": "52 Finland 10 25 40 200",
+        "confidence": "verified",
+        "supportingQuote": "Bank charge of 3% will be charged additional on applicable e-Visa fees.",
+        "notes": "USD columns in order: 30 days April-June, 30 days July-March, one year and five years. See page 1 for headers and page 4 for the bank charge. Applies to eligible tourist applicants only.",
+        "supportingSources": [
+          {
+            "url": "https://indianvisaonline.gov.in/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-29",
+            "pageSection": "opening paragraph",
+            "verificationPath": "Indian Visa Online > opening paragraph",
+            "exactQuote": "a valid visa from an Indian Mission/Post or eVisa",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://indianvisaonline.gov.in/evisa/tvoa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-29",
+            "pageSection": "Eligibility and FAQ 5, 7 and 9",
+            "verificationPath": "Indian e-Visa portal > Eligibility and FAQ 5, 7 and 9",
+            "exactQuote": "minimum 4 days in advance of the date of arrival",
+            "confidence": "verified",
+            "countryQuote": "53. Finland",
+            "supportingQuote": "Multiple entries will be granted within the e-Visa validity period stamped on your Passport."
+          },
+          {
+            "url": "https://www.pib.gov.in/PressNoteDetails.aspx?ModuleId=3&NoteId=160178&id=160178&lang=1&reg=45",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-29",
+            "pageSection": "e-Visa",
+            "verificationPath": "Press Information Bureau > World Tourism Day 2026 > e-Visa",
+            "exactQuote": "India also processes approximately 95% of e-Visa applications within 72 hours",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
