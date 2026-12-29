@@ -265,11 +265,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Armenia visa-free for up to 180 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizens can visit Armenia visa-free for tourism or business for up to 180 days in a year."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": null,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -282,7 +282,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid throughout the visit. No fixed number of extra months is specified."
       },
       "transit": {
         "visaRequired": null,
@@ -294,7 +294,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.748"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/armenia/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Passport validity requirements / Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Armenia > Entry requirements > Passport validity requirements / Visa requirements",
+        "exactQuote": "If you are visiting Armenia, your passport must be valid for the duration of your stay.",
+        "confidence": "verified",
+        "notes": "Scope limited to the short-visit rules and passport conditions described in the updated notes. Other fields have not been reverified."
+      }
     },
     {
       "to": {
@@ -4527,13 +4537,13 @@
         "maxStay": 30,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Kazakhstan visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "multipleEntry": true,
+        "notes": "British citizens can visit Kazakhstan visa-free for business or tourism for up to 30 days per visit, with a total limit of 90 days in any 180-day period. Check QazETA requirements and exemptions before travel. The transition period ends on 30 June 2027."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": null,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -4545,7 +4555,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For visa-free entry, the passport must be valid for at least 30 days from arrival and have at least one blank page. For visa holders, it must expire at least 3 months after the visa expires."
       },
       "transit": {
         "visaRequired": null,
@@ -4557,7 +4567,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/kazakhstan/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Passport validity requirements / Visa requirements / Electronic Travel Authorisation (ETA)",
+        "verificationPath": "GOV.UK > Foreign travel advice > Kazakhstan > Entry requirements > Passport validity requirements / Visa requirements / Electronic Travel Authorisation (ETA)",
+        "exactQuote": "To enter Kazakhstan, your passport must be valid for at least 30 days from the date you arrive and have at least one blank page.",
+        "confidence": "verified",
+        "notes": "Scope limited to the short-visit rules and passport conditions described in the updated notes. Other fields have not been reverified."
+      }
     },
     {
       "to": {
@@ -4716,11 +4736,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Liechtenstein visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "For British citizens on short visits, the 90-day visa-free limit in any 180-day period applies across the Schengen area, including Liechtenstein. Count earlier short visits to other Schengen countries in that period."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -4733,7 +4753,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must have been issued less than 10 years before entry into the Schengen area and must remain valid for at least 3 months after the planned departure from that area."
       },
       "transit": {
         "visaRequired": null,
@@ -4745,7 +4765,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/liechtenstein/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Passport validity requirements / Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Liechtenstein > Entry requirements > Passport validity requirements / Visa requirements",
+        "exactQuote": "have an ‘expiry date’ at least 3 months after the day you plan to leave the Schengen area",
+        "confidence": "verified",
+        "notes": "Scope limited to the short-visit rules and passport conditions described in the updated notes. Other fields have not been reverified."
+      }
     },
     {
       "to": {
@@ -5092,11 +5122,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Morocco visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizens can visit Morocco visa-free for tourism for up to 90 days."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -5109,7 +5139,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid for at least 3 months from arrival in Morocco."
       },
       "transit": {
         "visaRequired": null,
@@ -5121,7 +5151,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/morocco/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Passport validity requirements / Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Morocco > Entry requirements > Passport validity requirements / Visa requirements",
+        "exactQuote": "To enter Morocco, your passport must have an ‘expiry date’ at least 3 months after the date you arrive.",
+        "confidence": "verified",
+        "notes": "Scope limited to the short-visit rules and passport conditions described in the updated notes. Other fields have not been reverified."
+      }
     },
     {
       "to": {
@@ -8835,11 +8875,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Uzbekistan visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizens can visit Uzbekistan visa-free for tourism or business for up to 30 days."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -8852,7 +8892,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must remain valid for at least 3 months from arrival in Uzbekistan."
       },
       "transit": {
         "visaRequired": null,
@@ -8864,7 +8904,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/uzbekistan/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Passport validity requirements / Visa requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > Uzbekistan > Entry requirements > Passport validity requirements / Visa requirements",
+        "exactQuote": "To enter Uzbekistan, your passport must have an ‘expiry date’ at least 3 months after the date you arrive.",
+        "confidence": "verified",
+        "notes": "Scope limited to the short-visit rules and passport conditions described in the updated notes. Other fields have not been reverified."
+      }
     },
     {
       "to": {
