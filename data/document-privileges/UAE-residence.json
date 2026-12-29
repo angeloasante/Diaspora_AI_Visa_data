@@ -1,0 +1,105 @@
+{
+  "document": {
+    "type": "residence_permit",
+    "country": "AE",
+    "countryName": "United Arab Emirates",
+    "categories": [
+      "resident"
+    ],
+    "description": "Selected short visits for foreign passport holders with valid UAE residence. Each entry describes one conditional route. A UAE visit visa alone does not establish residence."
+  },
+  "lastUpdated": "2026-12-29",
+  "totalUnlocked": 5,
+  "unlocks": [
+    {
+      "country": "AZ",
+      "countryName": "Azerbaijan",
+      "region": "asia",
+      "conditions": "For a tourist visa on arrival at an international airport, present a passport valid for at least four months and a UAE residence visa. The embassy excludes Syrian, Iraqi and Afghan citizens and does not accept other travel documents for this route.",
+      "maxStayDays": 30,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://abudhabi.mfa.gov.az/en/category/viza-resmilesdirilmesi",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Azerbaijan Embassy in Abu Dhabi > Required documents for visa > UAE resident visa holders",
+        "exactQuote": "UAE resident visa holders - except Syria, Iraq and Afghanistan citizen"
+      },
+      "notes": "Use more than six months of remaining UAE residence validity. The embassy says at least six months, but the airport specifies more than six. At exactly six months, confirm eligibility before flying. The airport also gives the 30-day ceiling (https://airport.az/en/procedures/)."
+    },
+    {
+      "country": "GE",
+      "countryName": "Georgia",
+      "region": "asia",
+      "conditions": "Up to 90 calendar days in any 180 days. Show a passport valid for at least 90 days and proof of UAE residence valid on arrival and departure. For nationals of AF, BD, GH, ET, ER, YE, CM, CI, CD, MA, NG, PK, SO, SY, SD, TZ and UG, the residence permit must have at least one year left on entry. Any visa used instead by these nationals must be multiple-entry and meet the same threshold.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://uae.mfa.gov.ge/en/visa-information",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Georgian Embassy in the UAE > Visa Information > first four paragraphs and nationality exceptions",
+        "exactQuote": "without a visa for 90 calendar days in any 180-day period"
+      },
+      "notes": "Annex 1 of Decree 122 identifies CD (DR Congo) at item 9 (https://www.matsne.gov.ge/ka/document/view/6478000). Unless exempt, tourists need health and accident cover of at least GEL 30,000 for the entire visit, with proof in English or Georgian (https://norway.mfa.gov.ge/en/news/749970-information-regarding-mandatory-insurance-for-tourists-entering-georgia)."
+    },
+    {
+      "country": "OM",
+      "countryName": "Oman",
+      "region": "middle_east",
+      "conditions": "GCC resident tourist visa for an approved profession. Apply at the port of entry with a completed form, valid UAE residence, a passport valid for at least six months, proof of occupation and evidence of travel from the UAE directly or via another GCC state.",
+      "maxStayDays": 28,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://www.rop.gov.om/arabic/Visas.aspx?VisaName=AgccVisa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Royal Oman Police > Visas > GCC resident visa (Arabic) > description, conditions and required documents",
+        "exactQuote": "ثمانية وعشرون يوما من تاريخ الدخول لسلطنة عمان"
+      },
+      "notes": "Single entry. The initial four weeks exclude a possible one-week extension. This is the resident visa, separate from the 14-day exemption available to some nationalities."
+    },
+    {
+      "country": "QA",
+      "countryName": "Qatar",
+      "region": "middle_east",
+      "conditions": "At Abu Samra, a GCC resident in an approved profession needs at least six months of validity on both passport and residence permit, a confirmed round-trip ticket, a confirmed hotel reservation for the visit and health insurance from an approved provider.",
+      "maxStayDays": 30,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://portal.moi.gov.qa/wps/portal/MOIInternet/departmentcommittees/abusamraport/%21ut/p/z1/pVLJbsIwEP2WHjhanixkOZoUNSQsrQKF-IKcxKGuyIJxoe3X1yAOvUCQ8GmWN--90RhTvMK0ZgexYUo0NdvqPKXOeuoDMfwZxLPAH-qQxPNZ-GqSxMXLM2BEPDs0wIi9EDwgyTyaD2aBCWBges88XHkEuubfcTrA6USRptpcyG6g6W2thMn1G9E09IyMwucRWAnEL2PH0luNJ4EZvAF4_Qvg1tpdWqn26l71alp4eRD8iBd1Iyt9iOTE2OaiwCkrM3Bcr0CWZXJkG6WDMgdcZHh537J98IuixGGXwsh-UKGD3niQPuq6vP6a4nO3owTTvKkV_1Z4dcyrrciQ0KmsuUJM9mDPUMFbJlXFa5U3VSWU4rwHLde-6v-1spHqg-si2_ATuClZ9rVnlWRZIwsuW93vwV3u22qxqH9QNCwnQ8tOo8PvYIpo-vQHRz-BUA%21%21/dz/d5/L0lHSkovd0RNQUprQUVnQSEhLzROVkUvZW5fVVM%21/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Qatar Ministry of Interior > Abu Samra Border Port > Entry Requirements for GCC residents and accompaniers of GCC citizens > Residents of GCC countries",
+        "exactQuote": "Residents of GCC countries: single entry on-arrival visa"
+      },
+      "notes": "Single entry. The initial 30 days exclude any renewal. This describes the resident applying in their own right at this port, not an accompanying person or a Hayya advance application."
+    },
+    {
+      "country": "UZ",
+      "countryName": "Uzbekistan",
+      "region": "asia",
+      "conditions": "Foreign citizens with UAE resident status may enter visa-free for 30 days from entry. Present the original UAE residence visa with at least 90 days of remaining validity when entering Uzbekistan.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "source": {
+        "url": "https://lex.uz/ru/docs/512233#7806902",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "LexUZ > Cabinet of Ministers Resolution No. 408 of 21 November 1996 > Annex 5, paragraph 6 (Uzbek)",
+        "exactQuote": "амал қилиш муддати 90 кундан кам бўлмаган резидентлик визасининг асл нусхасини тақдим этадилар"
+      },
+      "notes": "The 90 days refer to the residence document, not the permitted stay. The residence provision took effect on 1 January 2020. See also the Russian text at https://lex.uz/ru/docs/513096#7807012."
+    }
+  ]
+}
