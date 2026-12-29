@@ -5682,15 +5682,15 @@
       "region": "africa",
       "popularFor": [],
       "visa": {
-        "required": false,
-        "policy": "voa",
+        "required": true,
+        "policy": "evisa",
         "type": null,
         "freeDays": null,
         "maxStay": null,
-        "evisa": false,
-        "onArrival": true,
+        "evisa": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": "Visa on arrival available for United States citizens at Mauritania ports of entry. Bring sufficient funds, return ticket, and hotel booking."
+        "notes": "U.S. tourists who need a new visa must complete e-visa pre-registration before travel. The visa fee is payable on arrival."
       },
       "documents": {
         "passport": {
@@ -5716,10 +5716,19 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-29",
+        "source": "U.S. Department of State"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://travel.state.gov/content/travel/en/international-travel/International-Travel-Country-Information-Pages/Mauritania.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Travel.State.gov > Mauritania > Travel requirements > Tourist visa requirements",
+        "exactQuote": "You must complete the electronic visa (e-visa) pre-registration prior to travel.",
+        "confidence": "verified",
+        "notes": "Checked the timing of the tourist visa application for ordinary passport holders. This check excludes document, transit and stay length requirements."
+      }
     },
     {
       "to": {
