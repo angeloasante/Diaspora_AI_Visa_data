@@ -3566,7 +3566,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -3575,7 +3575,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Ordinary visitors must have a return or onward ticket. The ticket exception applies to transit to the Chinese Mainland or the Macao SAR. Visitors need enough funds for their stay without working."
       },
       "transit": {
         "visaRequired": null,
@@ -3587,7 +3587,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:06:24.703476"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Part II, paragraph 5 and paragraph 12, row 172",
+        "verificationSteps": "Open the Hong Kong Immigration Department visit requirements. See Part II paragraph 5 for the ticket rule and paragraph 12 for the Singapore row.",
+        "exactQuote": "unless in transit to Chinese Mainland or the Macao Special Administrative Region, to hold onward or return tickets.",
+        "confidence": "verified",
+        "notes": "Scope: ticket requirement for ordinary visits and the existing 90-day visa-free period. The funds rule does not specify a particular document in paragraph 5. No change to the financial evidence or transit visa fields."
+      }
     },
     {
       "to": {
