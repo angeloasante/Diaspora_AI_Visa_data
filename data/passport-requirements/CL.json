@@ -8,11 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 106,
-    "evisa": 33,
+    "evisa": 32,
     "visa_on_arrival": 35,
     "visa_required": 23,
     "total": 198,
-    "eta": 1
+    "eta": 2
   },
   "routes": [
     {
@@ -9071,14 +9071,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
-        "freeDays": null,
-        "maxStay": null,
-        "evisa": true,
+        "policy": "eta",
+        "type": "ESTA (Visa Waiver Program)",
+        "freeDays": 90,
+        "maxStay": 90,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Eligible Chilean visitors using the Visa Waiver Program for tourism or business need an e-passport and ESTA approval before travel. A valid ESTA can cover multiple trips. Each visit is limited to 90 days and entry is decided at the border. Check all VWP eligibility conditions before relying on the waiver."
       },
       "documents": {
         "passport": {
@@ -9107,7 +9107,16 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:56.550379"
+      "lastUpdated": "2026-12-29T00:00:00.000Z",
+      "source": {
+        "url": "https://www.usa.gov/visa-waiver-esta",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "USAGov > Visa Waiver Program and ESTA application > How to request a travel authorization to the U.S. through ESTA",
+        "exactQuote": "you may stay up to 90 days per visit",
+        "confidence": "verified",
+        "notes": "Scope limited to eligible VWP visits. Chile’s consular service confirms nationality and e-passport requirements (https://www.consulado.gob.cl/programa-visa-waiver). The U.S. embassy in Chile describes the advance authorization (https://cl.usembassy.gov/visa-waiver-program/). Other document and transit fields have not been checked."
+      }
     },
     {
       "to": {
