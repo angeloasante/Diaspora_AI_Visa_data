@@ -76,12 +76,14 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists Kingdom of Spain as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "For short visits without paid activity, count all UAE stays together. The allowance is 90 days in any rolling 180-day period, not 90 days per entry.",
+        "visaFreeDays": 90,
+        "maxStayDays": 90
       },
       "documents": {
         "passport": {
@@ -107,10 +109,10 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-19",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-29",
+        "source": "EU–UAE short-stay visa waiver agreement, Article 4(1), read with Article 3"
       },
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2026-12-29",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
@@ -119,7 +121,7 @@
         "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > Kingdom of Spain",
         "exactQuote": "Kingdom of Spain | Visa Free",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists Kingdom of Spain as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Spanish travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "The UAE ministry confirms visa-free access. The EU–UAE agreement supplies the cumulative stay limit.",
         "supportingSources": [
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
@@ -127,6 +129,14 @@
             "accessedDate": "2026-11-19",
             "pageSection": "Check if you need a visa to enter the UAE; Visa eligibility; note",
             "exactQuote": "Passports must be valid for at least 6 months from the date of entry into the UAE."
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/ALL/?uri=CELEX%3A22015A0521%2801%29",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-29",
+            "verificationPath": "EU–UAE short-stay visa waiver agreement, Article 4(1), read with Article 3",
+            "exactQuote": "Citizens of the Union may stay in the territory of the UAE for a maximum period of 90 days in any 180-day period.",
+            "confidence": "verified"
           }
         ]
       }
