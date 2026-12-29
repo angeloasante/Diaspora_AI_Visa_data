@@ -81,7 +81,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Ordinary Kenyan passport holders generally need a visa. The UAE Ministry of Foreign Affairs announces conditional 14- or 60-day visas on arrival for eligible Kenyan travelers and accompanying family members with a valid residence permit from the US, an EU member state, the UK, Singapore, Japan, South Korea, Australia, New Zealand or Canada. The 14-day arrival visa may be extended once for the same duration, and the 60-day option is single-stay and non-extendable. ICP separately lists an online 14-day entry visa that can also accept a qualifying US, EU or UK visa, subject to its service terms. Travelers should confirm eligibility for the specific route before departure."
+        "notes": "Ordinary Kenyan passport holders generally need a visa. The UAE Ministry of Foreign Affairs announces conditional 14- or 60-day visas on arrival for eligible Kenyan travelers and accompanying family members with a valid residence permit from the US, an EU member state, the UK, Singapore, Japan, South Korea, Australia, New Zealand or Canada. The 14-day arrival visa may be extended once for the same duration, and the 60-day option is single-stay and non-extendable. For either duration, eligible travelers can also apply in advance through ICP with one of those residence permits or a valid US, EU or UK visa. The passport must be valid for at least six months. The 30-day window to enter is separate from the stay, which starts on entry. ICP lists an issuance fee of AED 100 for 14 days or AED 250 for 60 days, plus a separate AED 100 smart services fee for either online application."
       },
       "documents": {
         "passport": {
@@ -107,10 +107,10 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-26",
+        "lastChecked": "2026-12-30",
         "source": "UAE Ministry of Foreign Affairs and Federal Authority for Identity, Citizenship, Customs and Port Security"
       },
-      "lastUpdated": "2026-11-26",
+      "lastUpdated": "2026-12-30",
       "source": {
         "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/6/25/uae-grants-visa-on-arrival",
         "governmentDomain": true,
@@ -131,9 +131,20 @@
           {
             "url": "https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404",
             "governmentDomain": true,
-            "accessedDate": "2026-11-26",
-            "pageSection": "Terms and Conditions",
-            "notes": "The separate online 14-day route lists specific visas or residence permits, six months of passport validity, 30 days of validity before entry, and one 14-day extension."
+            "accessedDate": "2026-12-30",
+            "pageSection": "Terms and Conditions (second nationality group) and Service fees",
+            "notes": "ICP Smart Services lists an additional AED 100 for the online service. One extension of 14 days is possible.",
+            "verificationPath": "ICP > Services > Issuance of a 14-day visa for nationals of certain countries residing Abroad > Service fees > Issuance fees",
+            "exactQuote": "100 AED"
+          },
+          {
+            "url": "https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Terms and Conditions (second nationality group) and Service fees",
+            "verificationPath": "ICP > Services > Issuance of a 60-day visa for nationals of certain countries residing Abroad > Service fees > Issuance fees",
+            "exactQuote": "250 AED",
+            "notes": "ICP Smart Services lists an additional AED 100 for the online service. The 60-day stay cannot be extended."
           }
         ]
       }

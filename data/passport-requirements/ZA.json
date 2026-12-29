@@ -104,7 +104,7 @@
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Ordinary South African passport holders generally need a UAE entry visa. Eligible travelers and accompanying family members may qualify for a 14- or 60-day visa on arrival with a valid residence permit from the US, an EU member state, the UK, Singapore, Japan, South Korea, Australia, New Zealand or Canada. The 14-day option can be extended once for another 14 days. The 60-day option is for a single stay and cannot be extended. ICP also offers a separate online 14-day application with its own document requirements. Check the requirements for the chosen route before travel."
+        "notes": "Ordinary South African passport holders generally need a UAE entry visa. Eligible travelers and accompanying family members may qualify for a 14- or 60-day visa on arrival with a valid residence permit from the US, an EU member state, the UK, Singapore, Japan, South Korea, Australia, New Zealand or Canada. The 14-day option can be extended once for another 14 days. The 60-day option is for a single stay and cannot be extended. For either duration, eligible travelers can also apply in advance through ICP with one of those residence permits or a valid US, EU or UK visa. The passport must be valid for at least six months. The 30-day window to enter is separate from the stay, which starts on entry. ICP lists an issuance fee of AED 100 for 14 days or AED 250 for 60 days, plus a separate AED 100 smart services fee for either online application."
       },
       "documents": {
         "passport": {
@@ -130,18 +130,18 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-26",
+        "lastChecked": "2026-12-30",
         "source": "UAE Ministry of Foreign Affairs and ICP"
       },
-      "lastUpdated": "2026-11-26",
+      "lastUpdated": "2026-12-30",
       "source": {
         "url": "https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404",
         "governmentDomain": true,
-        "accessedDate": "2026-11-26",
-        "verificationPath": "ICP > Services > Issuance of a 14-day visa for nationals of certain countries residing Abroad > Terms and Conditions",
-        "exactQuote": "The beneficiary’s passport must be valid for at least (6) months",
+        "accessedDate": "2026-12-30",
+        "verificationPath": "ICP > Services > Issuance of a 14-day visa for nationals of certain countries residing Abroad > Service fees > Issuance fees",
+        "exactQuote": "100 AED",
         "confidence": "verified",
-        "notes": "Verification covers the conditional visa route and its passport/entry/stay conditions only; other pre-existing document and transit fields were not reverified. ICP announced the expanded eligibility on 2026-06-25: https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/",
+        "notes": "ICP Smart Services lists an additional AED 100 for the online service. One extension of 14 days is possible. This check covers only the conditional ICP application. Other entry and transit requirements are unchanged. ICP eligibility announcement: https://icp.gov.ae/en/media-center/icp-expands-eligibility-for-uae-entry-visa-for-nationals-of-certain-countries/",
         "supportingSources": [
           {
             "url": "https://www.mofa.gov.ae/en/MediaHub/News/2026/6/25/uae-grants-visa-on-arrival",
@@ -150,8 +150,18 @@
             "pageSection": "Eligibility and permitted stays",
             "exactQuote": "eligible to obtain a 14-day or 60-day visa on arrival",
             "notes": "Qualifying residence permits are required for the arrival exception. The route flags continue to describe the general passport-based policy."
+          },
+          {
+            "url": "https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Terms and Conditions (second nationality group) and Service fees",
+            "verificationPath": "ICP > Services > Issuance of a 60-day visa for nationals of certain countries residing Abroad > Service fees > Issuance fees",
+            "exactQuote": "250 AED",
+            "notes": "ICP Smart Services lists an additional AED 100 for the online service. The 60-day stay cannot be extended."
           }
-        ]
+        ],
+        "pageSection": "Terms and Conditions (second nationality group) and Service fees"
       }
     },
     {

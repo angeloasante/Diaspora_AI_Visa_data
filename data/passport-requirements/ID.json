@@ -81,7 +81,7 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "Ordinary Indonesian passport holders generally need a UAE entry visa. Eligible travelers and accompanying family members may qualify for a 14- or 60-day visa on arrival with a valid residence permit from the US, an EU member state, the UK, Singapore, Japan, South Korea, Australia, New Zealand or Canada. The 14-day option can be extended once for another 14 days. The 60-day option is for a single stay and cannot be extended. ICP also offers a separate online 14-day application with its own document requirements. Check the requirements for the chosen route before travel."
+        "notes": "Ordinary Indonesian passport holders generally need a UAE entry visa. Eligible travelers and accompanying family members may qualify for a 14- or 60-day visa on arrival with a valid residence permit from the US, an EU member state, the UK, Singapore, Japan, South Korea, Australia, New Zealand or Canada. The 14-day option can be extended once for another 14 days. The 60-day option is for a single stay and cannot be extended. For either duration, eligible travelers can also apply in advance through ICP with one of those residence permits or a valid US, EU or UK visa. The passport must be valid for at least six months. The 30-day window to enter is separate from the stay, which starts on entry. ICP lists an issuance fee of AED 100 for 14 days or AED 250 for 60 days, plus a separate AED 100 smart services fee for either online application."
       },
       "documents": {
         "passport": {
@@ -107,10 +107,10 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-26",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2026-12-30",
+        "source": "UAE Ministry of Foreign Affairs, official UAE visa portal and ICP"
       },
-      "lastUpdated": "2026-11-26",
+      "lastUpdated": "2026-12-30",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
@@ -146,9 +146,20 @@
           {
             "url": "https://icp.gov.ae/en/services-details/?serviceid=68e3532c5ae59b0011738404",
             "governmentDomain": true,
-            "accessedDate": "2026-11-26",
-            "pageSection": "Terms and Conditions",
-            "notes": "The separate online 14-day visa applies to eligible holders of specified visas or residence permits."
+            "accessedDate": "2026-12-30",
+            "pageSection": "Terms and Conditions (second nationality group) and Service fees",
+            "notes": "ICP Smart Services lists an additional AED 100 for the online service. One extension of 14 days is possible.",
+            "verificationPath": "ICP > Services > Issuance of a 14-day visa for nationals of certain countries residing Abroad > Service fees > Issuance fees",
+            "exactQuote": "100 AED"
+          },
+          {
+            "url": "https://icp.gov.ae/en/services-details/?serviceid=68f5bcdb8c587a0011cb16d5",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Terms and Conditions (second nationality group) and Service fees",
+            "verificationPath": "ICP > Services > Issuance of a 60-day visa for nationals of certain countries residing Abroad > Service fees > Issuance fees",
+            "exactQuote": "250 AED",
+            "notes": "ICP Smart Services lists an additional AED 100 for the online service. The 60-day stay cannot be extended."
           }
         ]
       }
