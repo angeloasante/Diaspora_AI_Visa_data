@@ -12,7 +12,7 @@
     "description": "Valid Canadian visas can unlock visa-free or simplified access beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 13,
+  "totalUnlocked": 18,
   "unlocks": [
     {
       "country": "KR",
@@ -332,6 +332,117 @@
       "additionalRequirements": "Arrive and leave by air and carry the documents required to enter your onward destination. Airside transfers depart from the same airport and have no UK border crossing. The carrier must be able to verify an electronic visa or residence permit with its issuer for airside transit. Foreign electronic visas and residence permits are excluded for landside transit; the UK border officer decides admission.",
       "notes": "This entry concerns airport transit outside the Common Travel Area. Check the Home Office's nationality lists and use GOV.UK's visa checker for the specific itinerary.",
       "conditions": "Visa nationals can qualify for airside Transit Without Visa with a valid entry visa for Canada, even when traveling elsewhere. Landside transit using that visa requires a reasonable itinerary to or from Canada. On a reasonable journey from Canada, the Home Office also lists a visa for that country when less than six months have passed since the last entry there using a valid visa."
+    },
+    {
+      "country": "CH",
+      "countryName": "Switzerland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "For a traveller who would otherwise need an airport transit visa in Switzerland, a Canadian visa valid at the time of the connection permits airside transit between two non-Schengen flights at the same airport. A Canadian eTA alone does not qualify.",
+      "stayDeadline": "Until the onward flight within the international transit area. No permission to enter the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry onward travel documents and any visa needed at the destination. Confirm that baggage and boarding passes can be handled airside. This record excludes airport changes, landside transfers and expired visas.",
+      "notes": "Use an authorised scheduled service with the connection booked before arrival. Carry a recognised travel document issued within the last ten years and valid for the transfer. Check the remaining Swiss clearance conditions in section 2.1.1.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.sem.admin.ch/dam/en/sd-web/7NZ28Ysdu5a2/sem-anh01-liste2-e.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Swiss SEM > Annex CH-1, list 2 > 2.1.1 and 2.1.3(2) > Canada, visa list",
+        "exactQuote": "Holders of a valid visa issued by any of the following states:",
+        "supportingQuote": "Canada*"
+      }
+    },
+    {
+      "country": "CZ",
+      "countryName": "Czechia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "For a traveller who would otherwise need an airport transit visa in Czechia, a Canadian visa valid at the time of the connection permits airside transit between two non-Schengen flights at the same airport. A Canadian eTA alone does not qualify.",
+      "stayDeadline": "Until the onward flight within the international transit area. No permission to enter the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry onward travel documents and any visa needed at the destination. Confirm that baggage and boarding passes can be handled airside. This record excludes airport changes, landside transfers and expired visas.",
+      "notes": "Check the Czech list by citizenship and passport. Use the visa exemption in the fourth bullet, separate from the residence permit provision in the preceding bullet.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://mzv.gov.cz/jnp/en/information_for_aliens/short_stay_visa/airport_visa.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Czech Ministry of Foreign Affairs > Entry & Residence > Schengen visas > Airport Transit Visa > exemptions, fourth bullet",
+        "exactQuote": "holders of visas for stay in the states of the EEA and in Canada"
+      }
+    },
+    {
+      "country": "DK",
+      "countryName": "Denmark",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "For a traveller who would otherwise need an airport transit visa in Denmark, a Canadian visa valid at the time of the connection permits airside transit between two non-Schengen flights at the same airport. A Canadian eTA alone does not qualify.",
+      "stayDeadline": "Until the onward flight within the international transit area. No permission to enter the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry onward travel documents and any visa needed at the destination. Confirm that baggage and boarding passes can be handled airside. This record excludes airport changes, landside transfers and expired visas.",
+      "notes": "The exemption can cover travel to Canada or another third country. Check section VI even when continuing on the same aircraft.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://nyidanmark.dk/-/media/Files/US/Visum/Diverse-filer/Overview-of-travel-documents-visa-requirements-and-border-crossing-points130426.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Danish Immigration Service > Overview of 13 April 2026 > VI. Airport transit visa requirements > exemption (2)",
+        "exactQuote": "holders of a valid visa issued by Canada"
+      }
+    },
+    {
+      "country": "EE",
+      "countryName": "Estonia",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "For a traveller who would otherwise need an airport transit visa in Estonia, a Canadian visa valid at the time of the connection permits airside transit between two non-Schengen flights at the same airport. A Canadian eTA alone does not qualify.",
+      "stayDeadline": "Until the onward flight within the international transit area. No permission to enter the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry onward travel documents and any visa needed at the destination. Confirm that baggage and boarding passes can be handled airside. This record excludes airport changes, landside transfers and expired visas.",
+      "notes": "Use the visa provision in the second bullet. Confirm with the airline that a transfer is available inside the international area without passport control.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.vm.ee/en/consular-visa-and-travel-information/visa-information/application-schengen-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Estonian Ministry of Foreign Affairs > Application for a Schengen visa > Airport transit visa (A visa) > exemptions, second bullet",
+        "exactQuote": "hold a visa valid for a Member State of the European Union or the European Economic Area, Canada"
+      }
+    },
+    {
+      "country": "PL",
+      "countryName": "Poland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "For a traveller who would otherwise need an airport transit visa in Poland, a Canadian visa valid at the time of the connection permits airside transit between two non-Schengen flights at the same airport. A Canadian eTA alone does not qualify.",
+      "stayDeadline": "Until the onward flight within the international transit area. No permission to enter the Schengen area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Carry onward travel documents and any visa needed at the destination. Confirm that baggage and boarding passes can be handled airside. This record excludes airport changes, landside transfers and expired visas.",
+      "notes": "This is the exemption from the Polish type A visa. A connection requiring admission to Poland, including a flight to another Schengen airport, needs a separate entry assessment.",
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.pl/web/usa-en/a-type-airport-transit-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "confidence": "verified",
+        "verificationPath": "Poland in the US > A-Type airport transit visa > What documents do I need to submit? > A-Type exemptions, final bullet",
+        "exactQuote": "hold a valid visa of a European Economic Area country or Canada"
+      }
     }
   ]
 }
