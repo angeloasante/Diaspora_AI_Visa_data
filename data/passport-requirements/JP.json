@@ -6687,14 +6687,16 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 14,
         "maxStay": null,
         "evisa": false,
-        "onArrival": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For tourism, Japan is in the first group. Carry a passport valid for at least six months, return ticket, confirmed hotel reservation, health insurance and sufficient funds. The 14-day stay cannot be extended or converted to residence.",
+        "visaFreeDays": 14,
+        "maxStayDays": 14
       },
       "documents": {
         "passport": {
@@ -6702,12 +6704,12 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
-            "mandatory": false
+            "mandatory": true
           },
           "yellowFeverCertificate": false
         },
@@ -6719,11 +6721,19 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-29",
+        "source": "Entry visas > First group > Japan, then controls 1, 2 and 4"
       },
-      "lastUpdated": "2026-01-19T04:05:39.882616"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "verificationPath": "Entry visas > First group > Japan, then controls 1, 2 and 4",
+        "exactQuote": "exempt from entry visas for stays up to 14 days",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
