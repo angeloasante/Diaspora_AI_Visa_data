@@ -2986,17 +2986,19 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 90,
-        "maxStay": 90,
+        "freeDays": 28,
+        "maxStay": 28,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit The Gambia visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "British citizens travelling from the UK can visit without a visa. The initial stamp grants 28 days. Visitors may apply for two separate 28-day extensions at the Immigration Office in Banjul or at tourist police stations in the Tourism Development Area. Longer stays require a residence permit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 2,
+          "validForEntireStayRequired": true,
+          "notes": "The passport must cover the entire visit. Zero indicates no extra fixed-month validity buffer."
         },
         "requirements": {
           "onwardTicket": true,
@@ -3020,7 +3022,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2026-12-29",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/the-gambia/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-29",
+        "pageSection": "Visa requirements / Passport validity requirements",
+        "verificationPath": "GOV.UK > Foreign travel advice > The Gambia > Entry requirements",
+        "exactQuote": "allows you to stay for 28 days when you arrive.",
+        "confidence": "verified",
+        "notes": "Initial visitor permission, extensions and passport validity only. Blank pages, transit and other pre-existing fields were not reverified."
+      }
     },
     {
       "to": {
