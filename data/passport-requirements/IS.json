@@ -5973,31 +5973,31 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "voa",
         "type": null,
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 30,
         "evisa": false,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": null
+        "notes": "A standard tourist visa is issued on arrival without a fee for up to 30 days. Immigration decides admission at the port of entry."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 1,
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Use a passport with a machine-readable zone and at least one month of validity. Passports whose expiry has been extended are not accepted. For self-funded travel, bring confirmed return tickets, a prepaid booking at a registered property and funds for the stay. Sponsorship approved by Maldives Immigration is an alternative to that itinerary evidence. Meet the entry conditions for the next destination. Every visitor must submit the IMUGA Traveller Declaration during the 96 hours before arrival."
       },
       "transit": {
         "visaRequired": null,
@@ -6006,10 +6006,30 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-30",
+        "source": "Maldives Immigration and Embassy of Maldives in Germany"
       },
-      "lastUpdated": "2026-01-19T04:15:10.656314"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.immigration.gov.mv/visa/tourist-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "Tourist Visa Requirements and Process > Entry Requirements, bullets 1–4",
+        "verificationPath": "Maldives Immigration > Visa > Tourist Visa > Entry Requirements",
+        "exactQuote": "1 month's validity",
+        "confidence": "verified",
+        "notes": "Scope covers the tourist visa on arrival, initial stay, passport validity, self-funded itinerary or approved sponsorship, and declaration. No inference about blank pages, insurance, extensions or transit. The embassy FAQ gives the initial stay limit and repeats the evidence rules.",
+        "additionalSources": [
+          {
+            "url": "https://mdvmission.gov.mv/de/articles/frequently-asked-questions-4",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "1. Entry Requirements and Visas, first two questions",
+            "verificationPath": "Embassy of Maldives in Germany > FAQ > Travel Information for Foreign Nationals Visiting the Maldives > Entry Requirements and Visas",
+            "exactQuote": "up to 30 days"
+          }
+        ]
+      }
     },
     {
       "to": {
