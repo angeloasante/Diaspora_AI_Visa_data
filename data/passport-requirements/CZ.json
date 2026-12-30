@@ -484,15 +484,19 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "eVisitor (subclass 651)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "A visa is required before travel. Eligible citizens using a valid passport from this country can apply from outside Australia for a free eVisitor. It allows multiple visits within 12 months of grant, with up to 3 months per visit.",
+        "cost": {
+          "amount": 0,
+          "currency": "AUD"
+        }
       },
       "documents": {
         "passport": {
@@ -521,7 +525,45 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:14:58.281949"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "eVisitor (subclass 651) overview, Stay, Cost and You must",
+        "verificationPath": "Home Affairs > Visas > Visa listing > eVisitor (subclass 651) > Overview",
+        "exactQuote": "3 months",
+        "confidence": "verified",
+        "notes": "Scope is short tourist visits by eligible ordinary passport holders. The stay is measured in calendar months. Other visa subclasses, document requirements and transit have not been checked.",
+        "additionalSources": [
+          {
+            "url": "https://www.legislation.gov.au/F2023L01264/2023-09-18/2023-09-18/text/original/epub/OEBPS/document_1/document_1.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Schedule 1, item 7 (Czech Republic)",
+            "verificationPath": "Federal Register of Legislation > LIN 23/064 > Schedule 1 > Czech Republic",
+            "exactQuote": "Czech Republic",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Can I go to Australia?",
+            "verificationPath": "Home Affairs > Entering Australia > Can I go to Australia? > Opening paragraphs, above Find the right visa",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.legislation.gov.au/F1996B03551/2026-12-16/2026-12-16/text/original/epub/OEBPS/document_2/document_2.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Schedule 2, clauses 651.211, 651.212, 651.411 and 651.511",
+            "verificationPath": "Migration Regulations 1994 > Compilation 296 > Volume 2 > Subclass 651 > When visa is in effect",
+            "exactQuote": "multiple occasions",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
