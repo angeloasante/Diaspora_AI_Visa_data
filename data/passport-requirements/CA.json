@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 117,
-    "evisa": 25,
+    "evisa": 22,
     "visa_on_arrival": 37,
     "visa_required": 19,
-    "total": 198
+    "total": 198,
+    "eta": 3
   },
   "routes": [
     {
@@ -484,15 +485,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
-        "policy": "evisa",
-        "type": null,
+        "required": true,
+        "policy": "eta",
+        "type": "Electronic Travel Authority (subclass 601)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Eligible tourists using an ordinary Canadian passport can apply for a subclass 601 ETA before travel. This electronic visa permits multiple visits of up to three months each. It is valid for travel for 12 months or until the linked passport expires, whichever comes first. Use the same passport for travel. Australian citizens, including dual citizens, cannot apply for an ETA."
       },
       "documents": {
         "passport": {
@@ -521,7 +522,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.69881"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "Have an eligible passport / How long you can stay",
+        "verificationPath": "Australian Department of Home Affairs > Visa list > Electronic Travel Authority (subclass 601) > Eligibility > Have an eligible passport > Canada. See About this visa > How long you can stay for validity and repeat visits.",
+        "exactQuote": "The visa is granted with multiple entry.",
+        "confidence": "verified",
+        "notes": "The per-visit limit is in calendar months, so the day-count fields remain empty. The electronic visa flag follows the U.S. and UK records for Australia. See also https://travel.gc.ca/destinations/australia under Visas for the Canadian ETA requirement and passport link. Review limited to visitor visa conditions."
+      }
     },
     {
       "to": {
