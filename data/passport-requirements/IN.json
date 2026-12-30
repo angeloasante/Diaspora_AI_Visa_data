@@ -4225,15 +4225,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Single-entry tourist eVISA",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders need a visa before travel. Eligible residents of India submit applications through Japan Visa Application Centers (VFS Global) and receive the visa electronically. The single-entry tourist eVISA allows up to 90 days. If you live elsewhere, check with the Japanese mission for your residence. At the airport, display the live visa issuance notice online. Screenshots, PDFs and printouts are not accepted."
       },
       "documents": {
         "passport": {
@@ -4258,11 +4258,50 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-30",
+        "source": "Ministry of Foreign Affairs of Japan and Embassy of Japan in India"
       },
-      "lastUpdated": "2026-01-19T04:03:59.963199"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "pageSection": "Eligibility 2(4) and 3, Types of visa applicable and its note",
+        "verificationPath": "MOFA > Consular Services > VISA > The JAPAN eVISA system > Eligibility 2(4) > Types of visa applicable",
+        "exactQuote": "India",
+        "notes": "Verified the ordinary-passport tourist visa and the eVISA option for eligible residents flying to Japan. The stay limit here applies to that eVISA. Document and transit fields were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "Asia",
+            "verificationPath": "MOFA > VISA > Exemption of Visa (Short-Term Stay) > Asia",
+            "exactQuote": "74 Countries and Regions for Visa Exemptions"
+          },
+          {
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/page22e_000999.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "Q1, Q2 and Q4",
+            "verificationPath": "MOFA > VISA > The JAPAN eVISA system > FAQ about JAPAN eVISA > Q1",
+            "exactQuote": "electronic visa (eVISA) required for entry to Japan"
+          },
+          {
+            "url": "https://www.in.emb-japan.go.jp/itpr_ja/11_000001_01148.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "The JAPAN eVISA system, application channel",
+            "verificationPath": "Embassy of Japan in India > The JAPAN eVISA system, application channel",
+            "exactQuote": "Japan Visa Application Centers (VFS Global)"
+          }
+        ]
+      }
     },
     {
       "to": {
