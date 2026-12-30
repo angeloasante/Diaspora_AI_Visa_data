@@ -1424,13 +1424,16 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (temporary resident visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "notes": "The standard individual visitor visa application fee is CAD 100 for either entry type. An officer decides whether to issue a single-entry or multiple-entry visa. If biometrics are required and a fee applies, the separate individual biometrics charge is CAD 85.",
+        "cost": {
+          "amount": 100,
+          "currency": "CAD"
+        }
       },
       "documents": {
         "passport": {
@@ -1459,7 +1462,37 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:36.041095"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.cic.gc.ca/english/information/fees/fees.asp",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "Temporary residence > Visitor visa, and Other applications and services > Biometrics",
+        "verificationPath": "IRCC > Fee list > Visitor visa - per person, then Biometrics > per individual",
+        "exactQuote": "Visitor visa - per person",
+        "confidence": "verified",
+        "notes": "Scope is the ordinary visitor visa, the individual base fee and entry discretion. Family rates, other document requirements and transit are outside this check. The government fee link redirects to ircc.canada.ca.",
+        "additionalSources": [
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/entry-requirements-country.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Visa-required countries or territories > Zimbabwe",
+            "verificationPath": "Canada.ca > What you need to enter Canada > Travellers who need a visa > Zimbabwe",
+            "exactQuote": "Zimbabwe",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://www.canada.ca/en/immigration-refugees-citizenship/services/visit-canada/about-visitor-visa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Most travellers need a visitor visa",
+            "verificationPath": "Canada.ca > Visit Canada > Visitor visa > Who needs a visitor visa > Most travellers need a visitor visa",
+            "exactQuote": "A visa officer has discretion",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
