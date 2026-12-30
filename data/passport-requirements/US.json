@@ -8,10 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 116,
-    "evisa": 20,
-    "visa_on_arrival": 0,
-    "visa_required": 62,
-    "total": 198
+    "evisa": 19,
+    "visa_on_arrival": 36,
+    "visa_required": 20,
+    "total": 198,
+    "eta": 7
   },
   "routes": [
     {
@@ -1715,14 +1716,14 @@
       "popularFor": [],
       "visa": {
         "required": true,
-        "policy": "evisa",
-        "type": null,
+        "policy": "visa_required",
+        "type": "Tourist visa (L)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": "Electronic visa (e-Visa) required. Apply online before travel. Processing typically takes 3-7 business days."
+        "multipleEntry": true,
+        "notes": "For ordinary U.S. passport holders, a tourist trip to mainland China generally requires a visa in advance. In the U.S., online review is followed by submission of the physical passport by the applicant or an agent. Most U.S. citizens can apply for a multiple-entry visa. Check the entries and stay printed on the visa. A separate waiver allows qualifying tourist visits of up to 30 days within Hainan only."
       },
       "documents": {
         "passport": {
@@ -1743,15 +1744,62 @@
       },
       "transit": {
         "visaRequired": null,
-        "notes": "Check specific transit requirements with your airline."
+        "notes": "U.S. ordinary passport holders continuing to a third country or region may qualify for up to 240 hours without a visa at designated ports. A confirmed onward ticket with seat and departure date is required. Travel is restricted to permitted areas."
       },
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-30",
+        "source": "U.S. Department of State, Chinese Embassy in the U.S. and China's National Immigration Administration"
       },
-      "lastUpdated": "2026-01-19T03:59:12.399"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/china.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "pageSection": "Entry, exit, and visa requirements",
+        "verificationPath": "Travel.State.gov > China > Entry, exit, and visa requirements > Entry and exit requirements",
+        "exactQuote": "You must obtain a visa before arriving in China, with limited exceptions.",
+        "supportingSources": [
+          {
+            "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202309/t20230919_11144908.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "How to apply for a Chinese visa? > III. Online Review and Submit your Passport",
+            "verificationPath": "Chinese Embassy in the U.S. > Consular Services > Applications > Visa Application > Chinese Visa Application Frequently Asked Questions",
+            "exactQuote": "the applicant or agent should visit the Visa office of the Embassy to submit the passport"
+          },
+          {
+            "url": "https://us.china-embassy.gov.cn/eng/lsfw/zj/qz2021/202509/t20250920_11712385.htm",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "Visa Types and Required Documents > L",
+            "verificationPath": "Chinese Embassy in the U.S. > Consular Services > Applications > Visa Application > Requirements and Procedures for Chinese Visa Application > L",
+            "exactQuote": "Issued to those who intend to go to China for tourism"
+          },
+          {
+            "url": "https://en.nia.gov.cn/n147418/n147463/c183412/content.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "II. 240-Hour Visa-Free Transit Policy",
+            "verificationPath": "National Immigration Administration > Open Government > Policy Interpretation > Visa-Free Transit Policies > II > North America",
+            "exactQuote": "North America (2 countries): Canada, United States"
+          },
+          {
+            "url": "https://en.nia.gov.cn/n147418/n147463/c180637/content.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "I. 30-Day Visa-free Entry Policy for Foreign Nationals Entering Hainan Province",
+            "verificationPath": "National Immigration Administration > Open Government > Policy Interpretation > Regional Visa-Free Entry Policies for Foreign Nationals > I > list of 61 countries",
+            "exactQuote": "within the administrative region of Hainan Province for a maximum of 30 days without a visa"
+          }
+        ]
+      }
     },
     {
       "to": {
