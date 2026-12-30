@@ -1,0 +1,168 @@
+{
+  "document": {
+    "type": "residence_permit",
+    "country": "SA",
+    "countryName": "Saudi Arabia",
+    "categories": [
+      "resident"
+    ],
+    "description": "Selected visitor routes for foreign residents holding a Saudi Iqama. Check nationality, permit validity and route-specific conditions."
+  },
+  "lastUpdated": "2026-12-30",
+  "totalUnlocked": 5,
+  "unlocks": [
+    {
+      "country": "AE",
+      "countryName": "United Arab Emirates",
+      "region": "middle_east",
+      "conditions": "ICP electronic entry permit for GCC residents. Hold a Saudi residence permit valid for a period of at least one year and qualify under an authorized entry category or as a skilled worker at level 1, 2 or 3. Obtain approval for this route before travel.",
+      "maxStayDays": 30,
+      "visaOnArrival": false,
+      "evisaRequired": true,
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://icp.gov.ae/wp-content/themes/ica_v3/assets/images/servicesGuideEN2024.pdf#page=91",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "verificationPath": "UAE ICP Services Guide > pp. 91-93 > GCC residents > conditions and limitations",
+        "exactQuote": "The permitted period of stay is (30) days",
+        "language": "en"
+      },
+      "notes": "ICP lists a passport valid for more than six months, UAE health cover, photo, residence evidence, fees and financial guarantee. The 60-day window to enter is distinct from the initial 30-day stay. One equal extension is discretionary. Separate rules apply to companions of GCC citizens."
+    },
+    {
+      "country": "AM",
+      "countryName": "Armenia",
+      "region": "asia",
+      "conditions": "Temporary exemption from 1 July 2026 to 1 July 2027 for nationals on the Armenian MFA list of 111 countries only. The Saudi permit must remain valid for at least six months from entry. Stay limit is 180 days in one year.",
+      "maxStayDays": 180,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.mfa.am/en/visa/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "verificationPath": "Armenia MFA > Visa > Temporary Visa Exemption",
+        "exactQuote": "up to 180 days within a one-year period",
+        "language": "en"
+      },
+      "supportingSources": [
+        {
+          "url": "https://www.mfa.am/filemanager/consular/visa/2025/2026-06-30-LIST-OF-COUNTRIES-TEMPORARY-VISA-EXEMPTION.pdf",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-30",
+          "confidence": "verified",
+          "verificationPath": "Temporary Visa Exemption > introductory paragraph and numbered nationality list",
+          "exactQuote": "the Kingdom of Saudi Arabia",
+          "language": "en"
+        }
+      ],
+      "notes": "Show a physical card or passport sticker. Border checks include Latin-script document title, given name, surname and nationality, with birth date and validity in the Gregorian calendar. Recheck the country list and expiry before travel."
+    },
+    {
+      "country": "AZ",
+      "countryName": "Azerbaijan",
+      "region": "asia",
+      "conditions": "Tourists holding a Saudi Iqama valid for more than six months can obtain a visa on arrival at international airports in Azerbaijan for up to 30 days. Exactly six months does not meet this test.",
+      "maxStayDays": 30,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://riyadh.mfa.gov.az/en/category/visa-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "verificationPath": "Riyadh embassy > Visa requirements > TOURIST VISA > Iqama",
+        "exactQuote": "residence permit (Iqama) valid for more than 6 months",
+        "language": "en"
+      },
+      "supportingSources": [
+        {
+          "url": "https://migration.gov.az/en/oyq/",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-30",
+          "confidence": "verified",
+          "verificationPath": "State Migration Service > Registration upon place of stay > first rule",
+          "exactQuote": "for more than 30 days for citizens of the Republic of Kazakhstan",
+          "language": "en"
+        }
+      ],
+      "notes": "Airport issuance only. Check registration at the place of stay for visits over 15 days. The State Migration Service lists a 30-day threshold for Kazakhstani citizens."
+    },
+    {
+      "country": "GE",
+      "countryName": "Georgia",
+      "region": "europe",
+      "conditions": "Show a Saudi residence permit valid at border crossing for up to 90 calendar days in any 180 days. Annex 1 nationals must show at least one year of remaining validity on entry (AF, BD, GH, ET, ER, YE, CM, CI, CD, MA, NG, PK, SO, SY, SD, TZ, UG).",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://gc-pfiles.mfa.gov.ge/DocFiles/2026/5/15/LegalAct/37/8666f08b-7c74-45e7-984f-2a0c9c00dd03.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "verificationPath": "Georgian MFA > Ordinance 256 > p. 3 item 41 and paragraphs 1-3 > p. 4 Annex 1",
+        "exactQuote": "შეუძლიათ საქართველოში უვიზოდ შემოსვლა და ყოფნა ნებისმიერ 180-დღიან პერიოდში",
+        "language": "ka"
+      },
+      "supportingSources": [
+        {
+          "url": "https://new.matsne.gov.ge/en/document/view/2867377?publication=1",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-30",
+          "confidence": "verified",
+          "verificationPath": "Matsne > Ordinance 256 > item 41 and Notes 1-2 (base rule)",
+          "exactQuote": "90 calendar days in any 180-day period",
+          "language": "en"
+        },
+        {
+          "url": "https://slovenia.mfa.gov.ge/en/samogzauro_dazgveva",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-30",
+          "confidence": "verified",
+          "verificationPath": "Georgian Embassy in Slovenia > Travel Insurance > coverage and validity",
+          "exactQuote": "The minimum insurance coverage must be at least 30,000 GEL.",
+          "language": "en"
+        }
+      ],
+      "notes": "The one-year rule applies to the listed nationalities under paragraph 3. Unless exempt, tourists need health and accident insurance of at least GEL 30,000 for the entire stay, presented in Georgian or English on paper or electronically."
+    },
+    {
+      "country": "OM",
+      "countryName": "Oman",
+      "region": "middle_east",
+      "conditions": "GCC resident tourist visa at a port of entry for a main traveller in an approved occupation. Present a valid Saudi residence permit, passport valid for at least six months and proof of occupation. Show travel from Saudi Arabia directly or via another GCC country.",
+      "maxStayDays": 28,
+      "visaOnArrival": true,
+      "evisaRequired": false,
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.rop.gov.om/arabic/Visas.aspx?VisaName=AgccVisa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "verificationPath": "Royal Oman Police > Visa types > GCC residents > description, conditions and documents",
+        "exactQuote": "ثمانية وعشرون يوما من تاريخ الدخول لسلطنة عمان",
+        "language": "ar"
+      },
+      "supportingSources": [
+        {
+          "url": "https://gov.om/en/w/get-a-gcc-resident-visa",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-30",
+          "confidence": "verified",
+          "verificationPath": "Gov.om > Get GCC Resident Visa > Royal Oman Police service description",
+          "exactQuote": "approved professionals residing in GCC countries",
+          "language": "en"
+        }
+      ],
+      "notes": "Submit the application to the entry officer. Single entry for 28 days from arrival, renewable for one week only. Accompanying travellers have separate eligibility conditions."
+    }
+  ]
+}
