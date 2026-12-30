@@ -484,15 +484,16 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Visitor visa (subclass 600, Tourist stream)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary Fiji passport holders need a suitable visa before travelling to Australia. The offshore subclass 600 Tourist stream is an option; apply through ImmiAccount and await a grant. The visa grant determines stay length and permitted entries. Eligible Fiji passport holders who submit a valid application from 1 July 2026 qualify for a lower application charge; confirm the amount using the official pricing estimator or ImmiAccount.",
+        "applicationUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
       },
       "documents": {
         "passport": {
@@ -517,11 +518,36 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-30",
+        "source": "Australian Department of Home Affairs (visitor visa requirement and cost concession)"
       },
-      "lastUpdated": "2026-01-19T04:16:11.680215"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Entering Australia > Can I go to Australia? > Find the right visa",
+        "exactQuote": "All other passport holders need the right visa to come to Australia.",
+        "confidence": "verified",
+        "notes": "This section distinguishes the Australian and New Zealand passport exceptions from other nationals. The offshore subclass 600 Tourist stream page specifically names Fiji in the Pacific Island cost-concession list, applicable for eligible valid applications lodged from 1 July 2026. No fixed fee, stay duration, entry count, passport buffer or transit policy is asserted by this change.",
+        "supportingSources": [
+          {
+            "url": "https://fiji.highcommission.gov.au/suva/12345.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Australian visa-free scam",
+            "exactQuote": "foreign nationals are required to obtain a visa prior to travel."
+          },
+          {
+            "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "About this visa > Cost concession for eligible Pacific Island and Timor-Leste Visitor visa applicants",
+            "exactQuote": "Fiji"
+          }
+        ]
+      }
     },
     {
       "to": {
