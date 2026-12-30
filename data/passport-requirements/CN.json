@@ -2113,7 +2113,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -2126,7 +2126,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short-stay Schengen visa application, count three months from the planned departure from the Schengen area. For multiple visits use the last planned departure. This is not measured from arrival or a transfer between Schengen countries."
       },
       "transit": {
         "visaRequired": true,
@@ -2138,7 +2138,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.607666"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "What documents are needed to apply?",
+        "verificationPath": "European Commission > Applying for a Schengen visa > What documents are needed to apply? > A valid passport",
+        "exactQuote": "at least 3 months after the date of your departure from the Schengen area",
+        "confidence": "verified",
+        "notes": "Evidence for minimum passport validity only. Other fields on this route have not been reverified."
+      }
     },
     {
       "to": {
@@ -2603,7 +2613,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -2616,7 +2626,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short-stay Schengen visa application, count three months from the planned departure from the Schengen area. For multiple visits use the last planned departure. This is not measured from arrival or a transfer between Schengen countries."
       },
       "transit": {
         "visaRequired": true,
@@ -2628,7 +2638,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.993545"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "What documents are needed to apply?",
+        "verificationPath": "European Commission > Applying for a Schengen visa > What documents are needed to apply? > A valid passport",
+        "exactQuote": "at least 3 months after the date of your departure from the Schengen area",
+        "confidence": "verified",
+        "notes": "Evidence for minimum passport validity only. Other fields on this route have not been reverified."
+      }
     },
     {
       "to": {
@@ -2848,7 +2868,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -2861,7 +2881,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short-stay Schengen visa application, count three months from the planned departure from the Schengen area. For multiple visits use the last planned departure. This is not measured from arrival or a transfer between Schengen countries."
       },
       "transit": {
         "visaRequired": true,
@@ -2873,7 +2893,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.607666"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "What documents are needed to apply?",
+        "verificationPath": "European Commission > Applying for a Schengen visa > What documents are needed to apply? > A valid passport",
+        "exactQuote": "at least 3 months after the date of your departure from the Schengen area",
+        "confidence": "verified",
+        "notes": "Evidence for minimum passport validity only. Other fields on this route have not been reverified."
+      }
     },
     {
       "to": {
@@ -4073,7 +4103,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -4086,7 +4116,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short-stay Schengen visa application, count three months from the planned departure from the Schengen area. For multiple visits use the last planned departure. This is not measured from arrival or a transfer between Schengen countries."
       },
       "transit": {
         "visaRequired": true,
@@ -4098,7 +4128,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.607666"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "What documents are needed to apply?",
+        "verificationPath": "European Commission > Applying for a Schengen visa > What documents are needed to apply? > A valid passport",
+        "exactQuote": "at least 3 months after the date of your departure from the Schengen area",
+        "confidence": "verified",
+        "notes": "Evidence for minimum passport validity only. Other fields on this route have not been reverified."
+      }
     },
     {
       "to": {
@@ -6425,7 +6465,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -6438,7 +6478,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short-stay Schengen visa application, count three months from the planned departure from the Schengen area. For multiple visits use the last planned departure. This is not measured from arrival or a transfer between Schengen countries."
       },
       "transit": {
         "visaRequired": true,
@@ -6450,7 +6490,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:40.809922"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "What documents are needed to apply?",
+        "verificationPath": "European Commission > Applying for a Schengen visa > What documents are needed to apply? > A valid passport",
+        "exactQuote": "at least 3 months after the date of your departure from the Schengen area",
+        "confidence": "verified",
+        "notes": "Evidence for minimum passport validity only. Other fields on this route have not been reverified."
+      }
     },
     {
       "to": {
