@@ -1,0 +1,50 @@
+{
+  "document": {
+    "type": "visa",
+    "country": "IE",
+    "countryName": "Ireland",
+    "categories": [
+      "visitor",
+      "business",
+      "conference/event"
+    ],
+    "description": "Irish short-stay visas endorsed under the British-Irish Visa Scheme (BIVS)"
+  },
+  "lastUpdated": "2026-12-30",
+  "totalUnlocked": 1,
+  "unlocks": [
+    {
+      "country": "GB",
+      "countryName": "United Kingdom",
+      "region": "europe",
+      "conditions": "Only Indian and Chinese nationals with a valid Irish short-stay visa endorsed BIVS qualify. Apply in the country of nationality through a participating visa application centre for tourism, visiting family or friends, business, or a conference or event. Unaccompanied children are excluded. For an onward UK visit, enter Ireland first and travel from Ireland while Irish permission to stay is still valid. The UK visit is limited to the remaining time on the Irish permission stamp, originally up to 90 days.",
+      "maxStayDays": 90,
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "notes": "No separate UK visit visa is required under these conditions. Use the end date on the Irish admission stamp. The visa sticker sets the window for initial travel to Ireland. Entering the UK does not extend that permission. Irish work and study visas do not qualify. This entry excludes transit, the Channel Islands and the Isle of Man.",
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.gov.uk/government/publications/common-travel-area/common-travel-area-accessible",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "pageSection": "5.3 UK: arrival from Ireland on a BIVS visa only",
+        "verificationPath": "Common travel area (accessible) > 5. British-Irish Visa Scheme (BIVS) > 5.3 UK: arrival from Ireland on a BIVS visa only",
+        "exactQuote": "duration of their permission to land or stay in Ireland.",
+        "notes": "Sections 5 and 5.1 cover nationality, the endorsement, application centres and order of travel. Section 5.3 sets the limit for a visit from Ireland.",
+        "supportingSources": [
+          {
+            "url": "https://www.gov.uk/government/publications/british-irish-visa-scheme/british-irish-visa-scheme",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "5. Visiting the UK and Ireland",
+            "verificationPath": "British-Irish visa scheme > 5. Visiting the UK and Ireland",
+            "exactQuote": "you must travel to Ireland first.",
+            "notes": "Section 1 lists the eligible Irish visa categories. Section 4 covers visa application centres."
+          }
+        ]
+      }
+    }
+  ]
+}
