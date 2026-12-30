@@ -4268,15 +4268,15 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Single-entry tourist eVISA",
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 90,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary passport holders need a visa before travel. Eligible residents of Saudi Arabia can apply directly on the JAPAN eVISA website. The single-entry tourist eVISA allows up to 90 days. If you live elsewhere, check with the Japanese mission for your residence. At the airport, display the live visa issuance notice online. Screenshots, PDFs and printouts are not accepted."
       },
       "documents": {
         "passport": {
@@ -4301,11 +4301,50 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2026-12-30",
+        "source": "Ministry of Foreign Affairs of Japan and Embassy of Japan in Saudi Arabia"
       },
-      "lastUpdated": "2026-01-19T04:09:42.651982"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.mofa.go.jp/j_info/visit/visa/visaonline.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "pageSection": "Eligibility 1 and 3, Types of visa applicable and its note",
+        "verificationPath": "MOFA > Consular Services > VISA > The JAPAN eVISA system > Eligibility 1 > Types of visa applicable",
+        "exactQuote": "Saudi Arabia",
+        "notes": "Verified the ordinary-passport tourist visa and the eVISA option for eligible residents flying to Japan. The stay limit here applies to that eVISA. Document and transit fields were outside this check.",
+        "supportingSources": [
+          {
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/short/novisa.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "Middle East",
+            "verificationPath": "MOFA > VISA > Exemption of Visa (Short-Term Stay) > Middle East",
+            "exactQuote": "74 Countries and Regions for Visa Exemptions"
+          },
+          {
+            "url": "https://www.mofa.go.jp/j_info/visit/visa/page22e_000999.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "Q1, Q2 and Q4",
+            "verificationPath": "MOFA > VISA > The JAPAN eVISA system > FAQ about JAPAN eVISA > Q1",
+            "exactQuote": "electronic visa (eVISA) required for entry to Japan"
+          },
+          {
+            "url": "https://www.ksa.emb-japan.go.jp/itpr_ja/00_000128.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "JAPAN eVISA (Apply for VISA online)",
+            "verificationPath": "Embassy of Japan in Saudi Arabia > JAPAN eVISA (Apply for VISA online)",
+            "exactQuote": "Single entry visa for a stay up to 90 days"
+          }
+        ]
+      }
     },
     {
       "to": {
