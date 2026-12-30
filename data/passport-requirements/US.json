@@ -3401,12 +3401,12 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Hong Kong visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "Ordinary U.S. passport holders may visit Hong Kong without a visa for up to 90 days. Longer visits require a visa in advance."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 1,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -3418,7 +3418,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must be valid on entry, with at least one month remaining after the planned departure from Hong Kong. Reserve one blank page for entry. Check onward destinations separately."
       },
       "transit": {
         "visaRequired": null,
@@ -3427,10 +3427,21 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-30",
+        "source": "U.S. Department of State"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/hong-kong.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "Valid passport requirements",
+        "verificationPath": "U.S. Department of State > Hong Kong Travel Advisory > Valid passport requirements > first two bullets",
+        "exactQuote": "at least 1 month’s validity beyond your intended date of departure.",
+        "supportingQuote": "1 blank page required for entry stamp.",
+        "confidence": "verified",
+        "notes": "Passport validity and page count for visitors travelling on ordinary U.S. passports. The adjacent visa guidance confirms the existing 90-day limit."
+      }
     },
     {
       "to": {
