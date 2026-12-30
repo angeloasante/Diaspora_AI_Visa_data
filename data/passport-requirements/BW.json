@@ -7590,16 +7590,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Ordinary tourists flying to Seychelles need Travel Authorisation before travel even when visa-exempt. Provide a flight confirmation showing arrival and departure and proof of accommodation throughout the visit. A host's invitation letter can document a stay with friends or family. Carry a valid onward or return ticket and be ready to demonstrate sufficient funds. The visitor's permit is issued on arrival subject to entry conditions."
       },
       "transit": {
         "visaRequired": null,
@@ -7611,7 +7611,26 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:37.50345"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://tourism.gov.sc/?p=8181",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "General visitor requirements in the paragraph before the closing advisory",
+        "verificationPath": "Tourism Seychelles > Seychelles Extends Travel Authorisation Requirements to Travellers entering by Sea > paragraph on accommodation, tickets and funds",
+        "exactQuote": "a valid return or onward ticket",
+        "supportingSources": [
+          {
+            "url": "https://mfa.gov.sc/travelling-to-seychelles/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Entry requirements, first paragraph and booking checklist",
+            "verificationPath": "Travelling to Seychelles > Entry requirements > airline and accommodation booking confirmations",
+            "exactQuote": "apply for a Travel Authorisation (TA)"
+          }
+        ],
+        "notes": "Scope covers the ordinary tourist's pre-travel authorisation, accommodation, ticket and funds. It does not verify passport validity or a fixed length of stay."
+      }
     },
     {
       "to": {
