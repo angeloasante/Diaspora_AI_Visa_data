@@ -2973,17 +2973,17 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 360,
-        "maxStay": 360,
+        "freeDays": 365,
+        "maxStay": 365,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Georgia visa-free for up to 360 days. Ensure your passport is valid for at least 6 months."
+        "notes": "U.S. citizens traveling to Georgia as tourists on ordinary U.S. passports can visit without a visa for up to 365 days. Separate rules apply to dual Georgian citizens and to employment."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 0,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -2991,11 +2991,11 @@
           "accommodation": false,
           "travelInsurance": {
             "recommended": true,
-            "mandatory": false
+            "mandatory": true
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "The passport must be valid at entry with at least one blank page for the entry stamp. Since 1 January 2026, ordinary tourists must show health and accident insurance of at least GEL 30,000 covering the entire visit, including arrival and departure. Proof may be printed or electronic, in English or Georgian. Specific exemptions apply, including official passport holders. Transit countries may impose additional passport requirements."
       },
       "transit": {
         "visaRequired": null,
@@ -3007,7 +3007,27 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://japan.mfa.gov.ge/en/news/859509-attention-regarding-the-mandatory-presentation-of-overseas-travel-insurance-when-entering-georgia",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Georgia MFA > Embassy of Georgia to Japan > News > Attention regarding the mandatory presentation of overseas travel insurance when entering Georgia > coverage and exceptions",
+        "exactQuote": "all tourists entering Georgia are required to hold a valid health and accident insurance policy.",
+        "confidence": "verified",
+        "notes": "Ordinary U.S. tourist passports only. The State Department gives the stay limit, blank page count and validity at entry. Zero extra months means a valid passport is still necessary. The Georgian notice lists exceptions, the minimum cover and proof rules. Unrelated fields were not reviewed.",
+        "supportingSources": [
+          {
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/georgia.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "verificationPath": "Travel.State.gov > Georgia > Travel requirements > Tourist visa requirements and Valid passport requirements, then Entry, exit, and visa requirements > Entry requirements",
+            "exactQuote": "No visa is required for stays of 365 days or less.",
+            "confidence": "verified",
+            "passportQuote": "Your passport must be valid at the time of entry."
+          }
+        ]
+      }
     },
     {
       "to": {
