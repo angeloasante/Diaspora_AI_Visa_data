@@ -16,8 +16,119 @@
     "description": "Valid US visa allows visa-free or simplified access to additional countries beyond passport privileges"
   },
   "lastUpdated": "2026-11-27",
-  "totalUnlocked": 28,
+  "totalUnlocked": 33,
   "unlocks": [
+    {
+      "country": "BE",
+      "countryName": "Belgium",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Holders of a valid U.S. visa who would otherwise need a Belgian airport transit visa (A-visa) are exempt when traveling to or from the United States and remaining inside the international transit zone of a single Belgian airport, with an onward destination outside the Schengen Area.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit zone.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Leaving the international transit zone (for example to change terminals or recheck luggage) or transiting through more than one Schengen airport requires a regular Schengen visa. Note that the Belgian Embassy page specifically states 'traveling to or from the USA'.",
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://unitedstates.diplomatie.belgium.be/en/visa-belgium/airport-transit-visa-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Embassy and Consulates of Belgium in the United States > Visa for Belgium > Airport Transit visa (A-visa) > categories that do not require an airport transit visa",
+        "exactQuote": "Holders of a valid US visa, traveling to or from the USA;",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "CH",
+      "countryName": "Switzerland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Nationals otherwise subject to a Swiss airport transit visa are exempt if they hold a valid visa issued by the United States of America and stay inside the international transit area of a Swiss airport with a confirmed connecting ticket and entry documents for their final destination.",
+      "stayDeadline": "Until the onward flight, while remaining in the airport transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Per the SEM note, the visa must be valid when leaving the issuing country; if expired before transiting Switzerland, the exemption applies only when returning directly from the United States, not from another third country. Travel document must be issued within the previous 10 years.",
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.sem.admin.ch/dam/en/sd-web/7NZ28Ysdu5a2/sem-anh01-liste2-e.pdf",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Swiss State Secretariat for Migration (SEM) > Directive on Visas, Annex CH-1, list 2 (28.06.2024) > Section 2.1.3 Special provisions, item 2 and footnote",
+        "exactQuote": "Holders of a valid visa issued by any of the following states: − Schengen member state − Cyprus* − Ireland* − Japan* − Canada* − United States of America*",
+        "supportingQuote": "The visa must be valid at the time the person leaves the country that issued the visa but can be expired by the time the person transits Switzerland.",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "CY",
+      "countryName": "Cyprus",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Passengers whose nationality normally requires a Category A airport transit visa for Cyprus are exempt under Article 3(5)(c) of the EU Visa Code when holding a valid U.S. visa, traveling to the United States or another third country, or returning from the United States after using the visa, provided they remain in the international transit area.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Verify whether your nationality appears on Cyprus's airport transit visa list and ensure baggage is checked through so you do not enter Cypriot territory. Cyprus is an EU member state outside the Schengen Area that applies EU Visa Code Article 3(5) ATV exemptions.",
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.gov.cy/en/information/visas/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Gov.cy > Information > Visas > Airport Transit Visa (category A) > exceptions referencing Article 3(5) of the Visa Code",
+        "exactQuote": "See also the exceptions to the above obligation in Article 3(5) of the Visa Code).",
+        "supportingSourceUrl": "https://www.legislation.gov.uk/eur/2009/810/data.xht?view=snippet&wrap=true",
+        "supportingQuote": "third-country nationals holding a valid visa for a Member State which does not take part in the adoption of this Regulation, or for a Member State which does not yet apply the provisions of the Schengen acquis in full, or for Canada, Japan or the United States of America",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "FI",
+      "countryName": "Finland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Nationals otherwise subject to a Finnish Schengen Category A airport transit visa are exempt under Article 3(5)(c) of the EU Visa Code when holding a valid U.S. visa and traveling to the United States or another third country, or returning from the United States after having used the visa, while staying inside the international transit area.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Both the arriving and departing flights must connect to airports outside the Schengen Area. Crossing border control into Finland or continuing to another Schengen airport requires a regular entry check or short-stay visa.",
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://finlandabroad.fi/web/usa/types-of-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Finland Abroad (Embassy of Finland in the United States) > Visa types > Airport transit visa (category A)",
+        "exactQuote": "See Article 3(5) of the EU Visa Code for the categories of persons who are exempt from the requirement to hold an airport transit visa.",
+        "supportingSourceUrl": "https://www.legislation.gov.uk/eur/2009/810/data.xht?view=snippet&wrap=true",
+        "supportingQuote": "third-country nationals holding a valid visa for a Member State which does not take part in the adoption of this Regulation, or for a Member State which does not yet apply the provisions of the Schengen acquis in full, or for Canada, Japan or the United States of America",
+        "confidence": "verified"
+      }
+    },
+    {
+      "country": "IS",
+      "countryName": "Iceland",
+      "region": "europe",
+      "accessType": "transit_only",
+      "transitOnly": true,
+      "conditions": "Citizens of states that require an airport transit visa in Iceland are exempt when holding a valid visa for the United States of America and traveling to the United States or any other third country, or when returning from the United States after having used the visa, provided transit stays airside between two non-Schengen flights.",
+      "stayDeadline": "Until the onward flight, while remaining in the international transit area.",
+      "visaOnArrival": false,
+      "evisaRequired": false,
+      "additionalRequirements": "Ensure luggage is checked through to the final non-Schengen destination. Connecting onward to another Schengen airport (such as Berlin) is not airside transit and requires entering the Schengen Area. Refugee travel documents from the USA follow separate member-state rules.",
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://island.is/en/do-you-need-a-visa/airport-transit-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Ísland.is (Directorate of Immigration) > Immigration and visa > Check if you need a visa to travel to Iceland > Airport Transit Visa",
+        "exactQuote": "Third-country nationals holding a valid visa for a Member State which does not take part in the adoption of Regulation 1155/2019, or for a Member State which does not yet apply the provisions of the Schengen acquis in full, or for Canada, Japan or the United States of America,",
+        "supportingQuote": "when travelling to the issuing country or to any other third country, or when, having used the visa, returning from the issuing country.",
+        "confidence": "verified"
+      }
+    },
     {
       "country": "KR",
       "countryName": "South Korea",
