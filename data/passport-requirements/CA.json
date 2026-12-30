@@ -8732,14 +8732,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
-        "type": null,
+        "policy": "voa",
+        "type": "Tourist visa on arrival",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For tourism, the visitor visa is issued on arrival. For other purposes, obtain the appropriate visa before travel."
       },
       "documents": {
         "passport": {
@@ -8747,8 +8747,8 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -8756,7 +8756,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Show a return or onward ticket to a country you can enter and evidence that you can support yourself throughout the visit. Canada advises that a regular passport remain valid for at least six months after the planned departure from Tonga."
       },
       "transit": {
         "visaRequired": null,
@@ -8765,10 +8765,30 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-30",
+        "source": "Government of Canada and Embassy of the Kingdom of Tonga in China"
       },
-      "lastUpdated": "2026-01-19T04:04:01.270269"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/tonga",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "confidence": "verified",
+        "pageSection": "Regular Canadian passport, Visas and Other entry requirements",
+        "verificationPath": "Travel.gc.ca > Travel advice and advisories > Tonga > Entry and exit requirements > Other entry requirements",
+        "exactQuote": "proof of sufficient funds to cover your stay",
+        "supportingSources": [
+          {
+            "url": "https://www.tongaembassycn.gov.to/en/going-to-tonga-en/visas-en",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "confidence": "verified",
+            "pageSection": "Conditions for Visa Waiver Entries to Tonga and country list, item 9 (Canada)",
+            "verificationPath": "Tonga Embassy in China > Going to Tonga > Visas > Visa Waiver Countries",
+            "exactQuote": "A valid return ticket out of the Kingdom to a country which s/he shall be able to enter."
+          }
+        ]
+      }
     },
     {
       "to": {
