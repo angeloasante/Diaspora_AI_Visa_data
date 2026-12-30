@@ -6979,12 +6979,12 @@
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
-            "recommended": false,
-            "mandatory": false
+            "recommended": true,
+            "mandatory": true
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a standard short-stay tourist visa application, show travel medical insurance of at least EUR 30,000 across the Schengen area for the planned stay. For a multiple-entry application, show cover for the first intended visit."
       },
       "transit": {
         "visaRequired": true,
@@ -6996,7 +6996,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:09:43.815399"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.gov.pl/web/pakistan-en/c-type-schengen-visa",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "What documents do I need to submit?",
+        "verificationPath": "Poland in Pakistan > Consular information > Visas > C-Type Schengen Visa > What documents do I need to submit?",
+        "exactQuote": "Healthcare insurance valid across all countries of the Schengen area",
+        "confidence": "verified",
+        "notes": "Verified the travel medical insurance requirement for ordinary Schengen tourist visa applicants only. Other route fields have not been reverified."
+      }
     },
     {
       "to": {
