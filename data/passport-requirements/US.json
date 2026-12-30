@@ -2704,12 +2704,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 30,
-        "maxStay": 30,
+        "freeDays": null,
+        "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Micronesia visa-free for up to 30 days. Ensure your passport is valid for at least 6 months."
+        "notes": "Under the Compact of Free Association, U.S. citizens can stay in the Federated States of Micronesia without a visa or a fixed day limit. Admission remains subject to FSM authority. The standard passport validity period is six months beyond arrival."
       },
       "documents": {
         "passport": {
@@ -2738,7 +2738,26 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.4"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://uscode.house.gov/us/usc/t48/chapter18-subchapterI-partB.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "48 USC, chapter 18, subchapter I, part B > U.S.–FSM Compact > Article IV, Immigration > section 142(a)",
+        "exactQuote": "Any citizen or national of the United States may be admitted, to lawfully engage in occupations, and reside in the Federated States of Micronesia",
+        "confidence": "verified",
+        "notes": "The State Department explicitly identifies the stay as indefinite. Both day fields are null because there is no fixed cap. The Compact preserves admission controls. Verification covers visa status, stay duration and the passport validity period only.",
+        "supportingSources": [
+          {
+            "url": "https://travel.state.gov/en/international-travel/travel-advisories/federated-states-of-micronesia.html",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "verificationPath": "Travel.State.gov > Federated States of Micronesia > Travel requirements > Tourist visa requirements and Valid passport requirements",
+            "exactQuote": "U.S. citizens may remain in the FSM indefinitely consistent with the Compact of Free Association.",
+            "confidence": "verified"
+          }
+        ]
+      }
     },
     {
       "to": {
