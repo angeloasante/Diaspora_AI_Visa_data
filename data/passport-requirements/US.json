@@ -1341,16 +1341,16 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 180,
-        "maxStay": 180,
+        "freeDays": null,
+        "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Canada visa-free for up to 180 days. Ensure your passport is valid for at least 6 months."
+        "notes": "U.S. citizens visiting with a valid U.S. passport need neither a Canadian visa nor an eTA. Most visitors can stay for up to six months. A border officer may set a shorter or longer stay. Without a stamp or a separate departure date, the usual limit is six months from entry or the expiry of the passport or applicable biometrics, whichever comes first."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -1363,7 +1363,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a U.S. passport, validity is checked at entry. Zero extra months does not permit travel on an expired passport. Passport expiry can shorten the authorized stay."
       },
       "transit": {
         "visaRequired": null,
@@ -1375,7 +1375,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.399"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/canada.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "pageSection": "Travel requirements > Valid passport requirements",
+        "verificationPath": "U.S. Department of State > International Travel > Canada > Travel requirements > Valid passport requirements",
+        "exactQuote": "Your passport must be valid at time of entry.",
+        "confidence": "verified",
+        "notes": "Passport validity only on the State Department page. For U.S. citizens travelling with a valid U.S. passport, see IRCC https://ircc.canada.ca/english/helpcentre/answer.asp?qnum=1116 for the visa and eTA exemption. For the duration of ordinary visitor stays, see https://ircc.canada.ca/English/helpcentre/answer.asp?qnum=1016&top=16. Six calendar months is not a fixed number of days. Other document and transit fields were not reviewed."
+      }
     },
     {
       "to": {
