@@ -4269,7 +4269,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -4282,7 +4282,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Ordinary passports must cover the entire stay in Japan. No additional six-month buffer applies. Check airline and transit rules separately."
       },
       "transit": {
         "visaRequired": null,
@@ -4294,7 +4294,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:10:48.354708"
+      "lastUpdated": "2026-12-30",
+      "source": {
+        "url": "https://www.boston.us.emb-japan.go.jp/itpr_en/visa_faq.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-30",
+        "verificationPath": "Visiting Japan > How to Apply > Visa FAQ's > Q1",
+        "confidence": "verified",
+        "notes": "Only the passport validity interval was checked. See also the Passport Validity section at https://www.sydney.au.emb-japan.go.jp/itpr_en/visa_FAQ.html"
+      }
     },
     {
       "to": {
