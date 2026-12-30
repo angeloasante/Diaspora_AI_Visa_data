@@ -102,7 +102,7 @@
       },
       "transit": {
         "visaRequired": null,
-        "notes": null
+        "notes": "For a layover with a trip outside the airport, Botswana passport holders who have no other valid entry permission and do not qualify for visa-free entry or a visa on arrival need a transit visa approved before entry. UAE-based airlines sponsor 48-hour and 96-hour transit visas. This note does not determine the requirements for an airside-only transfer."
       },
       "meta": {
         "riskLevel": "medium",
@@ -110,7 +110,7 @@
         "lastChecked": "2026-11-11",
         "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
       },
-      "lastUpdated": "2026-11-11",
+      "lastUpdated": "2026-12-30",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
@@ -134,6 +134,15 @@
             "accessedDate": "2026-11-11",
             "pageSection": "Tourist visa; introductory guidance",
             "exactQuote": "A tourist visa is for those who are not eligible for visa on arrival or a visa-free entry to the UAE. You can apply for a tourist visa through airlines, hotels and travel agents."
+          },
+          {
+            "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/residence-visas/transit-visa",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-30",
+            "pageSection": "Transit visa — introduction and Who needs a transit visa?",
+            "verificationPath": "UAE Government portal > Visa and Emirates ID > Transit visa > Who needs a transit visa?",
+            "exactQuote": "and intend to step out of the airport, then you need a pre-arranged transit visa.",
+            "notes": "Conditional airport exit during transit only. The introduction lists 48 and 96 hours and UAE-based airline sponsorship."
           }
         ]
       }
