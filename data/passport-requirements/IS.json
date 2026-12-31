@@ -3538,7 +3538,7 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -3547,7 +3547,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Visitors need a ticket for their next destination or return journey, except when transiting Hong Kong to mainland China or Macao. They must be able to cover their stay without working."
       },
       "transit": {
         "visaRequired": null,
@@ -3559,7 +3559,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:10.463229"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://www.immd.gov.hk/eng/services/visas/visit-transit/visit-visa-entry-permit.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "confidence": "verified",
+        "pageSection": "Part II, paragraphs 5 and 12, row 90",
+        "verificationPath": "Hong Kong Immigration Department > Visit Visa / Entry Permit Requirements > Part II > paragraph 5 and row 90 (Iceland) in paragraph 12",
+        "exactQuote": "onward or return tickets",
+        "notes": "The funds condition does not specify universal documentary proof. Only the visitor ticket flag and the explanatory notes are updated. No change to transit visa rules."
+      }
     },
     {
       "to": {
