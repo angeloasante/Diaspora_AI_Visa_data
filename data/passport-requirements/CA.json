@@ -2251,20 +2251,20 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 180,
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "180 days visa-free stay"
+        "notes": "Canadian tourists may visit without a visa for up to six calendar months."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
+          "onwardTicket": true,
           "proofOfFunds": false,
           "accommodation": false,
           "travelInsurance": {
@@ -2273,7 +2273,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A regular Canadian passport must cover the entire planned stay. Show proof of onward travel or a return ticket on entry."
       },
       "transit": {
         "visaRequired": null,
@@ -2285,7 +2285,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.69881"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/dominica",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "verificationPath": "Entry and exit requirements > Regular Canadian passport, Visas, Other entry requirements",
+        "exactQuote": "valid for the expected duration of your stay",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
@@ -8832,12 +8840,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Tourism is visa-free for up to 90 days. The business limit is 30 days. Check the period granted on entry."
       },
       "documents": {
         "passport": {
@@ -8845,8 +8853,8 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -8854,7 +8862,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "A regular Canadian passport must remain valid at least six months past the planned stay. Bring a return or onward ticket and proof of funds. Complete the online card before each arrival and departure. The form opens 72 hours before each event."
       },
       "transit": {
         "visaRequired": null,
@@ -8866,7 +8874,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:01.270269"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://travel.gc.ca/destinations/trinidad-and-tobago",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "verificationPath": "Entry and exit requirements > Regular Canadian passport, Visas, Other entry requirements",
+        "exactQuote": "a return or onward ticket and proof of sufficient funds",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
