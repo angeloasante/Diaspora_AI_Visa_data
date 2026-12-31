@@ -7548,24 +7548,24 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "90 days visa-free stay"
+        "notes": "For ordinary tourist visits under the EU short-stay waiver, 90 days is a cumulative ceiling in any 180-day period. Obtain Electronic Travel Authorisation before departure. A visitor permit is issued on arrival subject to eligibility. Follow the period actually granted."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": null,
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Carry a return or onward ticket, confirmed accommodation and evidence of sufficient funds for the stay. The passport must remain valid through arrival back in the country of origin or residence."
       },
       "transit": {
         "visaRequired": null,
@@ -7574,10 +7574,37 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-31",
+        "source": "Seychelles Immigration and Civil Status and the EU-Seychelles short-stay visa waiver"
       },
-      "lastUpdated": "2026-01-19T04:04:42.121208"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://www.ics.gov.sc/index.php/permits/visitors-permit",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "pageSection": "Visitor Requirements for Entry to Seychelles",
+        "verificationPath": "Immigration and Civil Status > Permits > Visitors Permit > eligibility and Visitor Requirements for Entry to Seychelles",
+        "exactQuote": "All visitors to Seychelles must possess a valid Electronic Travel Authorisation (ETA) prior to departing from their country of origin.",
+        "supportingSources": [
+          {
+            "url": "https://www.ics.gov.sc/index.php/visa-and-travel/visiting-seychelles",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-31",
+            "pageSection": "Visiting Seychelles / visitor permit criteria",
+            "verificationPath": "Immigration and Civil Status > Visa and Travel > Visiting Seychelles",
+            "exactQuote": "has confirmed accommodation"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=oj%3AJOL_2019_018_R_0010",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-31",
+            "pageSection": "EU-Seychelles short-stay visa waiver amendment, Article 4(1) as amended",
+            "verificationPath": "EUR-Lex > 22019A0121(05) > Article 1(3)(a), replacing Article 4(1)",
+            "exactQuote": "90 days in any 180-day period"
+          }
+        ],
+        "notes": "Scope: pre-departure authorisation, general visitor evidence, passport validity and the EU short-stay ceiling for ordinary tourist visits. No transit or extension determination."
+      }
     },
     {
       "to": {
