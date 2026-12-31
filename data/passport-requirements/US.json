@@ -213,17 +213,17 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 360,
-        "maxStay": 360,
+        "freeDays": null,
+        "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United States citizens can visit Albania visa-free for up to 360 days. Ensure your passport is valid for at least 6 months."
+        "notes": "U.S. citizens visiting Albania may stay without a visa for up to one year from first entry. Short trips abroad do not restart that period. A fresh one-year period requires at least 90 days outside Albania. Work, study and stays beyond one year require a residence permit."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
-          "blankPagesRequired": 2
+          "minimumValidityMonths": 3,
+          "blankPagesRequired": 1
         },
         "requirements": {
           "onwardTicket": true,
@@ -235,7 +235,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Use a passport issued within the previous 10 years and valid for at least 3 months beyond intended departure from Albania. Allow one blank page per stamp."
       },
       "transit": {
         "visaRequired": null,
@@ -247,7 +247,39 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:12.399"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://travel.state.gov/en/international-travel/travel-advisories/albania.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "confidence": "verified",
+        "pageSection": "Entry and exit from Albania",
+        "verificationPath": "U.S. Department of State > Albania > Entry and exit from Albania",
+        "exactQuote": "stays of up to 1 year from the date of first entry.",
+        "supportingSources": [
+          {
+            "url": "https://punetejashtme.gov.al/en/regjimi-i-vizave-per-te-huajt/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-31",
+            "confidence": "verified",
+            "pageSection": "Validity of travel documents",
+            "verificationPath": "Albanian Ministry for Europe and Foreign Affairs > Visa regime for foreign citizens > Validity of travel documents",
+            "exactQuote": "at least 3 months beyond the intended date of departure",
+            "supportingQuote": "issued within the previous 10 years."
+          },
+          {
+            "url": "https://al.usembassy.gov/entering-and-residing/",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-31",
+            "confidence": "verified",
+            "pageSection": "Residing in Albania without a Residence Permit",
+            "verificationPath": "U.S. Embassy in Albania > Entering and Residing > Residing in Albania without a Residence Permit",
+            "exactQuote": "remain out of the country for at least 90 days"
+          }
+        ],
+        "supportingQuote": "Must have 1 blank page available per stamp.",
+        "supportingPageSection": "Travel requirements > Valid passport requirements"
+      }
     },
     {
       "to": {
