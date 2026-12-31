@@ -8,11 +8,11 @@
   "totalRoutes": 198,
   "summary": {
     "visa_free": 110,
-    "evisa": 27,
+    "evisa": 26,
     "visa_on_arrival": 36,
     "visa_required": 24,
     "total": 198,
-    "eta": 1
+    "eta": 2
   },
   "routes": [
     {
@@ -4635,14 +4635,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "evisa",
-        "type": null,
+        "policy": "eta",
+        "type": "Korea Electronic Travel Authorization (K-ETA)",
         "freeDays": null,
         "maxStay": null,
-        "evisa": true,
+        "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For short tourist visits, ordinary passport holders aged 18 to 64 generally need K-ETA approval before boarding for visa-free entry, unless otherwise exempt. Travelers aged 17 or younger or 65 or older on entry are exempt. A valid K-ETA can cover repeat visits on the same passport. A new passport requires a new authorization."
       },
       "documents": {
         "passport": {
@@ -4671,7 +4671,39 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:05:41.943322"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://overseas.mofa.go.kr/br-pt/brd/m_29446/view.do?page=1&seq=1",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "verificationPath": "Embassy of the Republic of Korea in Brazil > K-ETA > Orientações sobre Autorização Eletrônica de Viagem > first paragraph",
+        "confidence": "verified",
+        "exactQuote": "cidadãos brasileiros portadores de passaporte comum podem solicitar a K-ETA",
+        "notes": "Scope: K-ETA for visa-free tourist entry. Existing passport, document and transit fields were not assessed."
+      },
+      "additionalSources": [
+        {
+          "url": "https://overseas.mofa.go.kr/fi-en/brd/m_9574/view.do?page=1&seq=754918",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-31",
+          "verificationPath": "Korean Embassy in Finland > K-ETA implementation > K-ETA Required Countries/Regions > Americas (30) > Brazil",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://overseas.mofa.go.kr/au-brisbane-en/brd/m_26851/view.do?seq=5",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-31",
+          "verificationPath": "Korean Consulate in Brisbane > Visa Notice > Things to note when traveling to Korea > exemption 9 (age on entry)",
+          "confidence": "verified"
+        },
+        {
+          "url": "https://overseas.mofa.go.kr/sg-en/brd/m_2445/view.do?seq=738963",
+          "governmentDomain": true,
+          "accessedDate": "2026-12-31",
+          "verificationPath": "Korean Embassy in Singapore > Visa FAQ > K-ETA > question 4 on repeat visits and passport renewal",
+          "confidence": "verified"
+        }
+      ]
     },
     {
       "to": {
