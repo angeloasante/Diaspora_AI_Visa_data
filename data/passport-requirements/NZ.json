@@ -2800,12 +2800,12 @@
         "required": false,
         "policy": "visa_free",
         "type": null,
-        "freeDays": 120,
+        "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "120 days visa-free stay"
+        "notes": "For an ordinary holiday visit, no advance visitor visa is required. The visitor permit issued on arrival can be shorter than four months. Four calendar months is the initial maximum, not a fixed 120-day allowance."
       },
       "documents": {
         "passport": {
@@ -2813,16 +2813,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
             "mandatory": false
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Carry a return or onward ticket, confirmation of accommodation covering the visit and a copy of the latest bank statement. If travelling on to a country other than your own, carry the required entry or re-entry visa where applicable."
       },
       "transit": {
         "visaRequired": null,
@@ -2831,10 +2831,29 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "lastChecked": "2026-12-31",
+        "source": "Fiji High Commission in Wellington and Fiji Ministry of Immigration"
       },
-      "lastUpdated": "2026-01-19T04:10:45.211289"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://www.foreignaffairs.gov.fj/fiji-high-commission-new-zealand/visa-permits-waivers/",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "pageSection": "Visa-exempt countries / Visa exempted travellers must have on their person",
+        "verificationPath": "Fiji High Commission, Wellington > Visa/ Permits/ Waivers > after the list of exempt countries",
+        "exactQuote": "Return or Outbound tickets",
+        "supportingSources": [
+          {
+            "url": "https://www.immigration.gov.fj/visitors-permit",
+            "governmentDomain": true,
+            "accessedDate": "2026-12-31",
+            "pageSection": "Visitors Permit / New Application",
+            "verificationPath": "Ministry of Immigration > Visitors Permit > New Application",
+            "exactQuote": "The period issued may vary from several days up to a maximum of four months."
+          }
+        ],
+        "notes": "Covers ordinary holiday visitors, the documents to carry and the initial permit ceiling. No inference about transit, work or blank pages."
+      }
     },
     {
       "to": {
