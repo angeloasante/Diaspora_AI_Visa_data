@@ -3925,14 +3925,18 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "voa",
         "type": null,
         "freeDays": null,
-        "maxStay": null,
+        "maxStay": 60,
         "evisa": false,
         "onArrival": true,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "Ordinary passports only. A double-entry visa may be granted for up to 60 days in total, with no extension or conversion. Available at BLR, MAA, DEL, HYD, CCU and BOM for tourism, business, conferences or medical visits. The fee is per passenger, including children.",
+        "cost": {
+          "amount": 2000,
+          "currency": "INR"
+        }
       },
       "documents": {
         "passport": {
@@ -3940,8 +3944,8 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
           "accommodation": false,
           "travelInsurance": {
             "recommended": false,
@@ -3949,7 +3953,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "Carry a return or onward ticket and have sufficient funds for the visit. The applicant must neither reside nor work in India. The facility excludes applicants who, or whose parents or grandparents, were born in Pakistan or were permanent residents there. Check the official eligibility notes before travel."
       },
       "transit": {
         "visaRequired": null,
@@ -3961,7 +3965,15 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:08:25.78511"
+      "lastUpdated": "2026-12-31",
+      "source": {
+        "url": "https://indianvisaonline.gov.in/visa/visa-on-arrival.html",
+        "governmentDomain": true,
+        "accessedDate": "2026-12-31",
+        "verificationPath": "Visa on Arrival > Notes > Eligibility (items 1–4) > Validity > Entry Points > Fee for Visa-on-Arrival",
+        "exactQuote": "availability of sufficient money",
+        "confidence": "verified"
+      }
     },
     {
       "to": {
