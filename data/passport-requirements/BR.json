@@ -77,12 +77,12 @@
         "required": false,
         "policy": "visa_free",
         "type": "Visa-free entry",
-        "freeDays": null,
+        "freeDays": 90,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "The UAE Ministry of Foreign Affairs' visa information for entry to the UAE lists Federative Republic of Brazil as visa free. The official page does not state a stay duration, so this verification does not assert one. Travelers should confirm current entry conditions before departure."
+        "notes": "The visa waiver for tourists with ordinary Brazilian passports covers 90 days in the 12 months starting on first entry into the UAE. Earlier visits in that period count toward the same allowance."
       },
       "documents": {
         "passport": {
@@ -108,20 +108,34 @@
       "meta": {
         "riskLevel": "medium",
         "confidence": "verified",
-        "lastChecked": "2026-11-19",
-        "source": "UAE Ministry of Foreign Affairs and official UAE visa portal"
+        "lastChecked": "2027-01-01",
+        "source": "UAE Ministry of Foreign Affairs, Brazil–UAE visa waiver agreement and UAE Government Portal"
       },
-      "lastUpdated": "2026-11-19",
+      "lastUpdated": "2027-01-01",
       "source": {
         "url": "https://www.mofa.gov.ae/en/visa-exemptions-for-non-citizen/",
         "governmentDomain": true,
-        "accessedDate": "2026-11-19",
+        "accessedDate": "2027-01-01",
         "pageSection": "Visa information to enter the country > Visa Exemptions > Federative Republic of Brazil",
         "verificationPath": "UAE Ministry of Foreign Affairs > Visa Exemptions for Non Citizen > Federative Republic of Brazil",
         "exactQuote": "Federative Republic of Brazil | Visa Free",
         "confidence": "verified",
-        "notes": "The Ministry of Foreign Affairs page is explicitly visa information for entry to the UAE and lists Federative Republic of Brazil as visa free. It verifies visa.required, visa.policy, visa.evisa and visa.onArrival for ordinary Brazilian travelers; it does not state a permitted stay duration or verify work/residence rules.",
+        "notes": "The UAE Embassy in Brasília confirms the 90-day limit. Article 1(b) of the agreement covers ordinary Brazilian passports and Article 2(2) sets the start of the 12-month period.",
         "supportingSources": [
+          {
+            "url": "https://www.mofa.gov.ae/pt-BR/Missions/Brasilia/Contact-Form",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "pageSection": "FAQ on visas for Brazilians travelling to the UAE",
+            "exactQuote": "não precisa mais de visto por 90 dias a cada 12 meses."
+          },
+          {
+            "url": "https://concordia.itamaraty.gov.br/ApiConcordia/Documento/download/57218",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "pageSection": "Brazil–UAE ordinary passport agreement, Article 2(2)",
+            "exactQuote": "ninety (90) days per twelve (12) month period, following the date of first entry into the respective territory."
+          },
           {
             "url": "https://u.ae/en/information-and-services/visa-and-emirates-id/Visa-information/do-you-need-an-entry-permit-or-a-visa-to-enter-the-uae",
             "governmentDomain": true,
