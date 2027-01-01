@@ -7,9 +7,9 @@
   "lastUpdated": "2026-03-04",
   "totalRoutes": 198,
   "summary": {
-    "visa_free": 35,
+    "visa_free": 36,
     "evisa": 43,
-    "visa_on_arrival": 35,
+    "visa_on_arrival": 34,
     "visa_required": 85,
     "total": 198
   },
@@ -6666,14 +6666,14 @@
       ],
       "visa": {
         "required": false,
-        "policy": "visa_on_arrival",
+        "policy": "visa_free",
         "type": null,
-        "freeDays": null,
-        "maxStay": null,
+        "freeDays": 14,
+        "maxStay": 14,
         "evisa": false,
-        "onArrival": true,
+        "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Oman exempts qualifying Bolivian tourists from the entry visa for up to 14 days. This stay cannot be extended or converted to residence."
       },
       "documents": {
         "passport": {
@@ -6681,16 +6681,16 @@
           "blankPagesRequired": 2
         },
         "requirements": {
-          "onwardTicket": false,
-          "proofOfFunds": false,
-          "accommodation": false,
+          "onwardTicket": true,
+          "proofOfFunds": true,
+          "accommodation": true,
           "travelInsurance": {
             "recommended": false,
-            "mandatory": false
+            "mandatory": true
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For this exemption the passport must be valid for at least six months. A return ticket and a confirmed hotel booking are required. The insurance requirement is for health coverage. Visitors must have enough money for their stay. The ministry does not specify a balance or a particular document to prove this."
       },
       "transit": {
         "visaRequired": null,
@@ -6702,7 +6702,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:16:02.904616"
+      "lastUpdated": "2027-01-01",
+      "source": {
+        "url": "https://www.fm.gov.om/en/visitors/entry-visas/",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-01",
+        "pageSection": "First group (Bolivia) and Full text of the regulations, points 1 to 4",
+        "verificationPath": "Foreign Ministry of Oman > Visitors > Entry visas > First group > Bolivia. Then open Full text of the regulations.",
+        "exactQuote": "exempt from entry visas for stays up to 14 days.",
+        "confidence": "verified",
+        "notes": "Bolivia is in the first group. The additional visa or residence conditions in point 3 apply to the second group. This check covers the tourist exemption only. The ministry specifies sufficient funds without naming a balance or particular proof document."
+      }
     },
     {
       "to": {
