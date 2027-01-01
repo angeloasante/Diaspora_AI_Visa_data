@@ -9353,15 +9353,16 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Electronic visa (e-Visa)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "For general tourist entry on an ordinary Ukrainian passport, a visa is required unless a specific exemption applies. E-visas can be issued for up to 90 days with single or multiple entry, subject to the grant, and require authorized border gates. Qualifying Phu Quoc-only visits of up to 30 days are a separate exemption; the Ministry's Ukraine row also lists diplomatic, official and seaman passport exemptions, not ordinary passports.",
+        "applicationUrl": "https://evisa.gov.vn/"
       },
       "documents": {
         "passport": {
@@ -9386,11 +9387,36 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2027-01-01",
+        "source": "Viet Nam Immigration Department and Ministry of Foreign Affairs"
       },
-      "lastUpdated": "2026-01-19T04:15:12.897452"
+      "lastUpdated": "2027-01-01",
+      "source": {
+        "url": "https://vnembassy-kiev.mofa.gov.vn/web/guest/tin-chi-tiet/chi-tiet/viet-nam-39-s-visa-exemption-list-57163-172.html",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-01",
+        "verificationPath": "Embassy of Viet Nam in Ukraine > Viet Nam's visa exemption list > row 91 Ukraine and Note 2",
+        "exactQuote": "90 days for Diplomatic and Official Passport/30 days for Seaman Passport",
+        "confidence": "verified",
+        "notes": "The Ukraine row marks diplomatic, official and seaman passport columns only. Note 2 below the table provides the conditional Phu Quoc island exemption. The general entry condition and e-visa availability are described by the Immigration Department; unrelated passport, transit and document fields were not verified.",
+        "supportingSources": [
+          {
+            "url": "https://evisa.gov.vn/?sfnsn=scwspwa",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "verificationPath": "Viet Nam E-Visa > Entry Conditions > Article 20(1)(a)",
+            "exactQuote": "He/she possesses a passport or stateless person’s travel document and a visa, except for cases of visa-free entry as specified in this Law."
+          },
+          {
+            "url": "https://evisa.gov.vn/faq",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "verificationPath": "FAQs > What are the conditions to apply for an electronic visa, and how long can an electronic visa be granted for?",
+            "exactQuote": "according to the Law, the visa cannot exceed 90 days"
+          }
+        ]
+      }
     },
     {
       "to": {
