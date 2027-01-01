@@ -484,15 +484,16 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Visitor visa (subclass 600, Tourist stream)",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": null
+        "notes": "Ordinary Ukrainian passport holders need an appropriate visa granted before travel to Australia. A Visitor (subclass 600) Tourist stream application from outside Australia is an option; the subclass 601 ETA and subclass 651 eVisitor eligible-passport lists do not include Ukraine. Stay length and permitted entries depend on the grant.",
+        "applicationUrl": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas"
       },
       "documents": {
         "passport": {
@@ -517,11 +518,43 @@
       },
       "meta": {
         "riskLevel": "medium",
-        "confidence": "unverified",
-        "lastChecked": null,
-        "source": "passport-index-dataset"
+        "confidence": "verified",
+        "lastChecked": "2027-01-01",
+        "source": "Australian Department of Home Affairs"
       },
-      "lastUpdated": "2026-01-19T04:15:12.217485"
+      "lastUpdated": "2027-01-01",
+      "source": {
+        "url": "https://immi.homeaffairs.gov.au/entering-and-leaving-australia/entering-australia/can-i-go-to-australia",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-01",
+        "verificationPath": "Entering Australia > Can I go to Australia?",
+        "exactQuote": "All other passport holders need the right visa to come to Australia.",
+        "confidence": "verified",
+        "notes": "The source distinguishes Australian and New Zealand passport holders from all others. The linked subclass 600 Tourist stream page documents the offshore visitor visa. No fixed stay, entry count, fee, document requirements or transit rules are verified by this change.",
+        "supportingSources": [
+          {
+            "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/visitor-600/tourist-stream-overseas",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "verificationPath": "Visitor visa (subclass 600) > Tourist stream (apply outside Australia)",
+            "exactQuote": "This visa stream lets you visit Australia as a tourist, to go on a cruise or to visit family and friends."
+          },
+          {
+            "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/electronic-travel-authority-601",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "verificationPath": "Eligibility > Have an eligible passport",
+            "exactQuote": "You must hold a valid passport from one of these countries or jurisdictions to be eligible for an ETA."
+          },
+          {
+            "url": "https://immi.homeaffairs.gov.au/visas/getting-a-visa/visa-listing/evisitor-651",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "verificationPath": "Eligibility > Have an eligible passport",
+            "exactQuote": "You must be a citizen of and hold a valid passport from one of these countries to be eligible for the eVisitor:"
+          }
+        ]
+      }
     },
     {
       "to": {
