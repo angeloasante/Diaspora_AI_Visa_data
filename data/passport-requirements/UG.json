@@ -2169,7 +2169,7 @@
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 3,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -2182,7 +2182,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a short stay, check passport validity through at least three months after the intended departure from the Schengen area. For multiple entries, count from the final intended departure. The passport must also have been issued within the previous ten years on entry."
       },
       "transit": {
         "visaRequired": true,
@@ -2194,7 +2194,43 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:15:31.726281"
+      "lastUpdated": "2027-01-01",
+      "source": {
+        "url": "https://home-affairs.ec.europa.eu/policies/schengen/schengen-visas/applying-schengen-visa_en",
+        "pageSection": "What documents are needed to apply?",
+        "verificationPath": "European Commission > Applying for a Schengen visa > What documents are needed to apply?",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-01",
+        "confidence": "verified",
+        "supportingSources": [
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02009R0810-20240611",
+            "pageSection": "Article 12(a), travel document validity for several visits",
+            "verificationPath": "EUR-Lex > Visa Code > Article 12(a), travel document validity for several visits",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://europa.eu/youreurope/citizens/travel/entry-exit/non-eu-nationals/index_en.htm",
+            "pageSection": "Passport, entry and visa requirements",
+            "verificationPath": "Your Europe > Travel documents for non-EU nationals > Passport, entry and visa requirements",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "confidence": "verified"
+          },
+          {
+            "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:02018R1806-20251230",
+            "pageSection": "Annex I, Tanzania and Uganda",
+            "verificationPath": "EUR-Lex > Regulation (EU) 2018/1806 consolidated 30 December 2025 > Annex I, Tanzania and Uganda",
+            "governmentDomain": true,
+            "accessedDate": "2027-01-01",
+            "confidence": "verified"
+          }
+        ],
+        "notes": "Ordinary Tanzanian and Ugandan passports for short visitor trips to Germany. Checks concern the passport dates for a short-stay Schengen visa. The visa category, route summaries, blank-page count and other requirements have not been reverified or changed.",
+        "publisher": "European Commission and EUR-Lex"
+      }
     },
     {
       "to": {
