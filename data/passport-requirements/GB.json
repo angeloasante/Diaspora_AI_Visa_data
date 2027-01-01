@@ -8318,11 +8318,11 @@
         "evisa": false,
         "onArrival": false,
         "multipleEntry": false,
-        "notes": "United Kingdom citizens can visit Tunisia visa-free for up to 90 days. Ensure your passport is valid for at least 6 months."
+        "notes": "With a full British citizen passport, a visit of up to 90 days is generally visa-free. Crown Dependency passport holders may need a visa on arrival."
       },
       "documents": {
         "passport": {
-          "minimumValidityMonths": 6,
+          "minimumValidityMonths": 0,
           "blankPagesRequired": 2
         },
         "requirements": {
@@ -8335,7 +8335,7 @@
           },
           "yellowFeverCertificate": false
         },
-        "notes": null
+        "notes": "For a full British citizen passport, keep the passport valid throughout the planned stay. No additional whole months after departure are specified by the FCDO for this visit."
       },
       "transit": {
         "visaRequired": null,
@@ -8347,7 +8347,17 @@
         "lastChecked": "2026-01-19",
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2027-01-01",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/tunisia/entry-requirements",
+        "pageSection": "Passport validity requirements and Visa requirements",
+        "verificationPath": "GOV.UK > Tunisia travel advice > Entry requirements > Passport validity requirements and Visa requirements",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-01",
+        "confidence": "verified",
+        "notes": "Full British citizen passport, travel from the UK for an ordinary short visit. The note distinguishes Crown Dependency passports. No change to the visa category, stay-length fields, blank-page field or transit advice.",
+        "publisher": "UK Foreign, Commonwealth & Development Office"
+      }
     },
     {
       "to": {
