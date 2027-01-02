@@ -8169,15 +8169,15 @@
       "region": "asia",
       "popularFor": [],
       "visa": {
-        "required": false,
-        "policy": "voa",
+        "required": true,
+        "policy": "visa_required",
         "type": null,
         "freeDays": null,
         "maxStay": null,
-        "evisa": false,
+        "evisa": true,
         "onArrival": true,
         "multipleEntry": false,
-        "notes": "Visa on arrival available for United Kingdom citizens at Tajikistan ports of entry. Bring sufficient funds, return ticket, and hotel booking."
+        "notes": "British citizens travelling from the UK need a visa to enter Tajikistan. Apply for an e-visa before travel. A physical visa can be issued on arrival only with prior approval."
       },
       "documents": {
         "passport": {
@@ -8203,10 +8203,19 @@
       "meta": {
         "riskLevel": "low",
         "confidence": "verified",
-        "lastChecked": "2026-01-19",
-        "source": "passport-index-dataset"
+        "lastChecked": "2027-01-02",
+        "source": "UK Foreign, Commonwealth & Development Office"
       },
-      "lastUpdated": "2026-01-19T03:59:10.749"
+      "lastUpdated": "2027-01-02",
+      "source": {
+        "url": "https://www.gov.uk/foreign-travel-advice/tajikistan/entry-requirements",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-02",
+        "confidence": "verified",
+        "pageSection": "Visa requirements > Applying for a visa",
+        "verificationPath": "GOV.UK > Foreign travel advice > Tajikistan > Entry requirements > Visa requirements > Applying for a visa",
+        "exactQuote": "before travelling or for a physical visa on arrival (must be pre-approved)."
+      }
     },
     {
       "to": {
