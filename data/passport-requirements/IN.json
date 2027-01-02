@@ -9370,15 +9370,16 @@
         "tourism"
       ],
       "visa": {
-        "required": false,
+        "required": true,
         "policy": "evisa",
-        "type": null,
+        "type": "Vietnam e-visa",
         "freeDays": null,
         "maxStay": null,
         "evisa": true,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "For an ordinary tourist visit to mainland Vietnam, Indian passport holders generally need a visa before travel. Apply online or through a Vietnamese embassy or consulate. An e-visa can be valid for up to 90 days. Check the approved dates and whether it permits one or multiple entries.",
+        "applicationUrl": "https://evisa.gov.vn/"
       },
       "documents": {
         "passport": {
@@ -9407,7 +9408,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.347846"
+      "lastUpdated": "2027-01-02",
+      "source": {
+        "url": "https://www.indembassyhanoi.gov.in/page/information-for-indian-visitors-to-vietnam/",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-02",
+        "pageSection": "Information for Indian visitors to Vietnam, points 1 and 2",
+        "verificationPath": "Embassy of India, Hanoi > Information for Indian visitors to Vietnam > points 1 and 2",
+        "exactQuote": "For entry into Vietnam, Indian nationals should have a preapproved visa",
+        "confidence": "verified",
+        "notes": "The embassy confirms advance approval and the application options. The Vietnam Immigration Department describes the e-visa validity limit and entry options at https://evisa.immigration.gov.vn/web/guest/trang-chu-ttdt. Document and transit fields were outside this review."
+      }
     },
     {
       "to": {
