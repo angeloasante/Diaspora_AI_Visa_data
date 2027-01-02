@@ -9078,13 +9078,17 @@
       "visa": {
         "required": true,
         "policy": "visa_required",
-        "type": null,
+        "type": "Visitor visa (B-2 or B-1/B-2)",
         "freeDays": null,
         "maxStay": null,
         "evisa": false,
         "onArrival": false,
-        "multipleEntry": false,
-        "notes": null
+        "multipleEntry": true,
+        "notes": "The U.S. reciprocity schedule for India lists multiple entries and 120 months of validity for B-2 and B-1/B-2 visas. Check the visa issued to you. An immigration officer decides admission and the length of each visit. USD 185 is the standard application processing fee. The schedule lists no additional reciprocity fee for these categories.",
+        "cost": {
+          "amount": 185,
+          "currency": "USD"
+        }
       },
       "documents": {
         "passport": {
@@ -9113,7 +9117,17 @@
         "lastChecked": null,
         "source": "passport-index-dataset"
       },
-      "lastUpdated": "2026-01-19T04:04:00.347846"
+      "lastUpdated": "2027-01-02",
+      "source": {
+        "url": "https://travel.state.gov/content/travel/en/us-visas/Visa-Reciprocity-and-Civil-Documents-by-Country/India.html",
+        "governmentDomain": true,
+        "accessedDate": "2027-01-02",
+        "pageSection": "Visa Classifications, B-2 and B-1/B-2 rows",
+        "verificationPath": "U.S. Department of State > U.S. Visa Reciprocity and Civil Documents by Country > India > Visa Classifications > B",
+        "exactQuote": "B-2 | None | Multiple | 120 Months",
+        "confidence": "verified",
+        "notes": "The India schedule covers entries, validity and reciprocity fees. The B visitor application fee is listed at https://travel.state.gov/content/travel/en/us-visas/visa-information-resources/fees/fees-visa-services.html. Document and transit fields were outside this review."
+      }
     },
     {
       "to": {
